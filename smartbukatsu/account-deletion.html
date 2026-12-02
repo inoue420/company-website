@@ -333,7 +333,7 @@
         <section class="account-delete__step">
           <span class="account-delete__step-number">1</span>
           <h3>削除を申請</h3>
-          <p>下のフォームへ必要事項を入力し、登録メールアドレスから削除依頼メールを送信します。</p>
+          <p>下のフォームに入力し、返信を受け取れるメールアドレスから削除依頼を送信します。</p>
         </section>
         <section class="account-delete__step">
           <span class="account-delete__step-number">2</span>
@@ -370,12 +370,14 @@
         内容を確認し、メールアプリ側で送信してください。
       </p>
 
+      <p>Apple の「メールを非公開」で登録した方は、分かる場合は非公開メールアドレスを入力してください。分からない場合は登録メールアドレスを空欄にし、補足事項に Apple で登録した旨をご記入ください。本人確認の方法をご案内します。</p>
+
       <form id="accountDeletionForm" class="account-delete__form">
         <div class="account-delete__form-grid">
           <div class="account-delete__field">
             <label for="registeredEmail">
               Smart BUKATSU登録メールアドレス
-              <span class="account-delete__required">必須</span>
+              <span class="account-delete__required">分かる場合</span>
             </label>
             <input
               id="registeredEmail"
@@ -383,7 +385,6 @@
               type="email"
               autocomplete="email"
               inputmode="email"
-              required
               placeholder="example@example.com"
             >
           </div>
@@ -412,7 +413,7 @@
             id="note"
             name="note"
             maxlength="1000"
-            placeholder="ログインできない等、確認に必要な情報があればご記入ください。パスワードや招待コードは記載しないでください。"
+            placeholder="ログインできない等、確認に必要な情報があればご記入ください。パスワード・認証コード・招待コードは記載しないでください。"
           ></textarea>
         </div>
 
@@ -560,7 +561,7 @@
       '',
       '本人確認後、Smart BUKATSUの削除基準に従ったアカウントおよび関連データの削除を希望します。',
       '',
-      '※パスワード・招待コード等の機密情報は送信していません。'
+      '※パスワード・認証コード・招待コード等の機密情報は送信していません。'
     ].join('\n');
   }
 
@@ -569,10 +570,19 @@
     status.style.display = 'block';
   }
 
+  function validateRequest() {
+    if (!form.reportValidity()) return false;
+    const data = getRequestData();
+    if (data.email || data.note) return true;
+    showStatus('登録メールアドレスが分からない場合は、補足事項に登録方法をご記入ください。');
+    document.getElementById('note').focus();
+    return false;
+  }
+
   form.addEventListener('submit', function (event) {
     event.preventDefault();
 
-    if (!form.reportValidity()) {
+    if (!validateRequest()) {
       return;
     }
 
@@ -588,7 +598,7 @@
   });
 
   copyButton.addEventListener('click', async function () {
-    if (!form.reportValidity()) {
+    if (!validateRequest()) {
       return;
     }
 
