@@ -1,47 +1,102 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-P5JNF2R5VK"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-P5JNF2R5VK');
-    </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>北陸・石川県の法人向けDX研修事例｜生成AIとExcelで業務改善｜シャープライズ</title>
+  <meta name="description" content="北陸・石川県で実施した従業員向けDX研修の事例。現場職員3名が生成AIとExcel VBAを活用して作った、勤務表・備品使用量の集計・CSVからの提出資料作成の改善ツールを紹介します。">
+  <link rel="canonical" href="https://sharprise.jp/news/voice_y_hospital.html">
 
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    
-    <!-- SEO対策：タイトル・ディスクリプション -->
-    <title>【導入事例】石川県の病院向け生成AI研修｜Excel管理簿を自動化し業務改善を実現｜シャープライズ</title>
-    <meta name="description" content="石川県のY病院様における生成AI・DXスキルアップ研修の導入事例と受講生の声（専門職・SE・総務）をご紹介。Excelの物品管理簿や勤務表の作成自動化など、医療現場の具体的な業務改善・効率化の実績を掲載しています。">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SharpRise">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="北陸・石川県の法人向けDX研修事例｜生成AIとExcelで業務改善">
+  <meta property="og:description" content="勤務表・備品の使用量・CSV集計を題材に、現場職員が自分たちで業務改善ツールを作った従業員向けDX研修の事例です。">
+  <meta property="og:url" content="https://sharprise.jp/news/voice_y_hospital.html">
+  <meta property="og:image" content="https://sharprise.jp/img/dx-training-case.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="架空データで再現した勤務表、部署別の備品使用量、CSVから提出表を作る流れ">
+  <meta property="article:published_time" content="2026-08-16">
+  <meta property="article:modified_time" content="2026-12-04">
 
-    <link href="../reset.css" rel="stylesheet">
-    <link href="../style.css" rel="stylesheet">
-    <link rel="icon" href="../img/Logo2.png">
-    
-    <script src="https://ajax.googleapis.com/ajax/ajax/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
-    <script src="../style.js"></script>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="北陸・石川県の法人向けDX研修事例｜生成AIとExcelで業務改善">
+  <meta name="twitter:description" content="勤務表・備品の使用量・CSV集計を題材に、現場職員が自分たちで業務改善ツールを作った従業員向けDX研修の事例です。">
+  <meta name="twitter:image" content="https://sharprise.jp/img/dx-training-case.webp">
+  <meta name="twitter:image:alt" content="架空データで再現した勤務表、部署別の備品使用量、CSVから提出表を作る流れ">
+
+  <link rel="icon" href="../img/Logo2.png">
+  <link rel="stylesheet" href="../reset.css">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="dx-training-case.css">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P5JNF2R5VK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-P5JNF2R5VK');
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://sharprise.jp/#organization",
+        "name": "合同会社SharpRise",
+        "alternateName": "シャープライズ",
+        "url": "https://sharprise.jp/",
+        "logo": "https://sharprise.jp/img/Logo2.png"
+      },
+      {
+        "@type": "Article",
+        "@id": "https://sharprise.jp/news/voice_y_hospital.html#article",
+        "mainEntityOfPage": "https://sharprise.jp/news/voice_y_hospital.html",
+        "headline": "従業員向けDX研修事例｜現場職員が作った勤務表・備品管理の改善ツール",
+        "description": "北陸・石川県で実施した従業員向けDX研修の事例。生成AIとExcel VBAを活用した勤務表の作成、備品の使用量集計、CSVからの提出資料作成を紹介します。",
+        "datePublished": "2026-08-16",
+        "dateModified": "2026-12-04",
+        "inLanguage": "ja",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://sharprise.jp/img/dx-training-case.webp",
+          "width": 1200,
+          "height": 630
+        },
+        "author": { "@id": "https://sharprise.jp/#organization" },
+        "publisher": { "@id": "https://sharprise.jp/#organization" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://sharprise.jp/" },
+          { "@type": "ListItem", "position": 2, "name": "ニュース", "item": "https://sharprise.jp/news/news.html" },
+          { "@type": "ListItem", "position": 3, "name": "従業員向けDX研修事例", "item": "https://sharprise.jp/news/voice_y_hospital.html" }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-
-    <!-- ▼ サイト共通ヘッダー ▼ -->
+    <a class="case-skip-link" href="#main">本文へ移動</a>
     <header id="header" class="header">
         <div class="header-container" style="max-width: 1100px; margin: 0 auto; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center;">
             <div class="site-logo">
                 <a href="../index.html" style="text-decoration: none; display: flex; align-items: center; gap: 10px;">
-                    <img src="../img/Logo2.png" alt="シャープライズ" style="height: 40px; width: auto;">
+                    <img src="../img/Logo2.png" alt="シャープライズ" width="1024" height="630" style="height: 40px; width: auto;">
                 </a>
             </div>
-            <nav class="global-nav">
+            <nav class="global-nav" aria-label="サイトメニュー">
                 <ul style="display: flex; list-style: none; gap: 20px; margin: 0; padding: 0; align-items: center;">
                     <li><a href="../index.html" style="text-decoration: none; color: #333; font-weight: bold; font-size: 0.95rem;">TOP</a></li>
                     <li><a href="../company/company.html" style="text-decoration: none; color: #333; font-weight: bold; font-size: 0.95rem;">会社概要</a></li>
                     <li><a href="../business/business.html" style="text-decoration: none; color: #333; font-weight: bold; font-size: 0.95rem;">事業内容</a></li>
                     <li><a href="news.html" style="text-decoration: none; color: #0056b3; font-weight: bold; font-size: 0.95rem;">News</a></li>
                     <li>
-                        <!-- ★リンク修正：inquiry_top.html へ導線指定 -->
                         <a href="../inquiry/inquiry_top.html" style="text-decoration: none; background: #0056b3; color: #fff; padding: 8px 18px; border-radius: 20px; font-weight: bold; font-size: 0.9rem;">
                             お問い合わせ
                         </a>
@@ -50,84 +105,46 @@
             </nav>
         </div>
     </header>
-    <!-- ▲ サイト共通ヘッダー ▲ -->
 
-    <main class="news-detail-container" style="max-width: 900px; margin: 40px auto; padding: 0 20px;">
-        <article class="news-article">
-            
-            <!-- 記事タイトルヘッダー -->
+    <main id="main" class="news-detail-container" style="max-width: 900px; margin: 40px auto; padding: 0 20px;">
+        <article id="article" class="news-article">
             <header class="article-header" style="margin-bottom: 30px; border-bottom: 2px solid #0056b3; padding-bottom: 15px;">
-                <span class="category-tag" style="background: #e63946; color: #fff; padding: 6px 14px; border-radius: 4px; font-size: 0.9rem; font-weight: bold;">導入事例 / 受講生の声</span>
-                <time style="margin-left: 10px; color: #666; font-size: 0.95rem; font-weight: bold;">2026.08.16</time>
-                
+                <div class="case-article-meta">
+                    <span class="category-tag" style="background: #e63946; color: #fff; padding: 6px 14px; border-radius: 4px; font-size: 0.9rem; font-weight: bold;">導入事例 / DX研修</span>
+                    <span><time datetime="2026-08-16">2026.08.16</time> 公開</span>
+                    <span><time datetime="2026-12-04">2026.12.04</time> 更新</span>
+                </div>
                 <h1 style="font-size: 2.2rem; margin-top: 15px; line-height: 1.5; color: #1d3557; font-weight: 800;">
-                    「Excel管理簿がAIで一発作成！」<br>
-                    <span style="font-size: 1.6rem; color: #457b9d; display: block; margin-top: 8px; font-weight: 600;">石川県 Y病院様｜医療現場・バックオフィスを変える生成AI研修の業務改善事例</span>
+                    従業員向けDX研修事例
+                    <span style="font-size: 1.6rem; color: #457b9d; display: block; margin-top: 8px; font-weight: 600;">現場職員が作った勤務表・備品管理の<wbr><span class="case-title-term">改善ツール</span></span>
                 </h1>
             </header>
 
-            <!-- 導入文 -->
             <div class="article-intro" style="margin-bottom: 50px; line-height: 1.8; color: #333; font-size: 1.05rem;">
-                <p style="margin-bottom: 1em;">
-                    シャープライズでは、石川県の<strong>Y病院様</strong>にて、医療現場およびバックオフィス向けの「生成AI・DXスキルアップ初回研修」を実施いたしました。
-                </p>
-                <p style="padding: 15px; background-color: #f1faee; border-left: 4px solid #1d3557; font-weight: 600; color: #1d3557;">
-                    「AIって難しそう…」そんな不安を払拭し、受講生様ご自身の手で日々の業務を効率化するツールやプロンプト（指示文）を作成する実践型ワークショップです。
-                </p>
-                <p style="margin-top: 1em;">
-                    今回は、実際に研修を受講された<strong>専門職・SE（システムエンジニア）・総務担当</strong>の皆様からいただいた、「医療現場のリアルな業務改善の成果」を物語るご感想をご紹介します。
-                </p>
+                <p style="margin-bottom: 1em;">シャープライズは、北陸・石川県の<strong>Y病院</strong>で、現場職員を対象に「DX人材育成 初級」研修を実施しました。</p>
+                <p style="padding: 15px; background-color: #f1faee; border-left: 4px solid #1d3557; font-weight: 600; color: #1d3557;">2日間・約15時間の研修で、受講者3名全員が、普段の業務を題材に生成AIとExcel VBAで改善ツールを作りました。</p>
+                <p style="margin-top: 1em;">勤務表の作成、備品の使用量集計、CSVからの提出資料作成という、企業の現場にも共通する3つの業務改善事例を紹介します。</p>
             </div>
 
-            <!-- 受講生の声セクション -->
-            <h2 style="font-size: 1.8rem; color: #1d3557; border-bottom: 3px solid #e63946; padding-bottom: 10px; margin-bottom: 30px;">
-                生成AI研修 受講生の声（石川県 Y病院様）
-            </h2>
-
-            <section class="voices-wrapper" style="display: flex; flex-direction: column; gap: 40px;">
-                
-                <!-- ① 専門職からの声 -->
-                <div class="voice-box" style="background: #ffffff; border: 1px solid #e0e0e0; box-shadow: 0 4px 12px rgba(0,0,0,0.05); padding: 30px; border-radius: 12px; position: relative;">
-                    <div style="position: absolute; top: -20px; left: 20px; background: #e63946; color: white; padding: 8px 16px; border-radius: 20px; font-weight: bold; font-size: 1rem; box-shadow: 0 2px 8px rgba(230,57,70,0.4);">
-                        🩺 専門職様の声
+            <section aria-labelledby="case-results">
+                <h2 id="case-results" class="case-section-heading">従業員向けDX研修で作った成果物</h2>
+                <div class="voices-wrapper case-results">
+                    <div class="voice-box case-result-card case-result-schedule">
+                        <span class="case-result-tag">勤務表作成</span>
+                        <h3>現場の配置ルールを勤務表に反映</h3>
+                        <p>連続勤務や職位別の配置など、月ごとに確認していた条件を整理し、Excelで勤務表を作るツールに反映しました。</p>
                     </div>
-                    <h3 style="font-size: 1.4rem; margin-top: 15px; margin-bottom: 15px; color: #1d3557; font-weight: 700; border-bottom: 2px dashed #a8dadc; padding-bottom: 10px;">
-                        「自分たちの業務に合った物品管理簿・勤務表が、AIで一発作成！」
-                    </h3>
-                    <blockquote style="margin: 0; font-size: 1.05rem; line-height: 1.8; color: #444; font-style: normal;">
-                        「まず生成AIへの正確なプロンプト（指示）入力の手法を学べたことで、マクロ作成のみならず、様々な場面で応用が効くことを実感しました。<br><br>
-                        これまでExcelファイルで手動管理していた業務（物品管理簿や勤務表など）も、<strong style="color: #e63946; font-size: 1.1rem;">自分たちの業務内容に合った管理簿が一発で作成可能</strong>になり、その後のアップデートも劇的に容易になりました！」
-                    </blockquote>
-                </div>
-
-                <!-- ② SEからの声 -->
-                <div class="voice-box" style="background: #ffffff; border: 1px solid #e0e0e0; box-shadow: 0 4px 12px rgba(0,0,0,0.05); padding: 30px; border-radius: 12px; position: relative;">
-                    <div style="position: absolute; top: -20px; left: 20px; background: #457b9d; color: white; padding: 8px 16px; border-radius: 20px; font-weight: bold; font-size: 1rem; box-shadow: 0 2px 8px rgba(69,123,157,0.4);">
-                        💻 SE（システム担当）様の声
+                    <div class="voice-box case-result-card case-result-supplies">
+                        <span class="case-result-tag">備品管理</span>
+                        <h3>消耗品の使用量を部署別・月別に集計</h3>
+                        <p>日々の記録から部署ごとの使用量をまとめ、問い合わせ時に参照できる一覧や印刷用レポートを作りました。</p>
                     </div>
-                    <h3 style="font-size: 1.4rem; margin-top: 15px; margin-bottom: 15px; color: #1d3557; font-weight: 700; border-bottom: 2px dashed #a8dadc; padding-bottom: 10px;">
-                        「現場主導のDXが加速。システム部の開発負荷が大きく軽減。」
-                    </h3>
-                    <blockquote style="margin: 0; font-size: 1.05rem; line-height: 1.8; color: #444; font-style: normal;">
-                        「現場のスタッフ自身が主導でマクロや簡易ツールを作成できるようになったことで、<strong style="color: #457b9d;">私たちシステム部への細かな開発・改修依頼の負荷が大きく軽減されました。</strong><br><br>
-                        また、研修内容が単なるツールの使い方だけでなく、セキュリティやガバナンス面についても配慮されたものだったため、社内SEの立場からも非常に安心して導入を進められると感じています。」
-                    </blockquote>
-                </div>
-
-                <!-- ③ 総務からの声 -->
-                <div class="voice-box" style="background: #ffffff; border: 1px solid #e0e0e0; box-shadow: 0 4px 12px rgba(0,0,0,0.05); padding: 30px; border-radius: 12px; position: relative;">
-                    <div style="position: absolute; top: -20px; left: 20px; background: #2a9d8f; color: white; padding: 8px 16px; border-radius: 20px; font-weight: bold; font-size: 1rem; box-shadow: 0 2px 8px rgba(42,157,143,0.4);">
-                        📋 総務担当様の声
+                    <div class="voice-box case-result-card case-result-csv">
+                        <span class="case-result-tag">CSV集計</span>
+                        <h3>毎月のCSVから提出用の表を作成</h3>
+                        <p>必要な情報を抜き出して表に整える工程を自動化しました。研修報告では、月次の表作成は約20分から約2分になりました。</p>
                     </div>
-                    <h3 style="font-size: 1.4rem; margin-top: 15px; margin-bottom: 15px; color: #1d3557; font-weight: 700; border-bottom: 2px dashed #a8dadc; padding-bottom: 10px;">
-                        「事務作業のスピードが格段に向上。組織全体のDXハードルが下がった。」
-                    </h3>
-                    <blockquote style="margin: 0; font-size: 1.05rem; line-height: 1.8; color: #444; font-style: normal;">
-                        「文書作成やデータ整理など、これまで多くの時間を費やしていた事務作業のスピードが格段に上がりました。<br><br>
-                        一般的なAIの研修ではなく、<strong style="color: #2a9d8f;">自院の実際の業務に合わせた形で具体的な活用イメージを掴むことができた</strong>ため、組織全体のDXに対する心理的ハードルが一気に下がったことを実感しています。」
-                    </blockquote>
                 </div>
-
             </section>
 
             <!-- スキルアップ研修事業のお問い合わせフォームへの導線 -->
@@ -140,7 +157,6 @@
                 <a href="../business/business_skillup.html" style="display: inline-block; background: #e63946; color: #fff; padding: 16px 40px; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 1.1rem; box-shadow: 0 4px 15px rgba(230,57,70,0.3); margin-right: 10px; margin-bottom: 10px;">
                     スキルアップ研修の詳細を見る ＞
                 </a>
-                <!-- ★リンク修正：inquiry_top.html へ導線指定 -->
                 <a href="../inquiry/inquiry_top.html" style="display: inline-block; background: #0056b3; color: #fff; padding: 16px 40px; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 1.1rem; box-shadow: 0 4px 15px rgba(0,86,179,0.3); margin-bottom: 10px;">
                     研修のお問い合わせ・お申し込み ＞
                 </a>

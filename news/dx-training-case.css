@@ -1,0 +1,90 @@
+.case-skip-link {
+    position: absolute;
+    z-index: 1;
+    top: 8px;
+    left: 8px;
+    padding: 8px 12px;
+    background: #fff;
+    color: #0056b3;
+    transform: translateY(-150%);
+}
+
+.case-skip-link:focus { transform: none; }
+
+.header a:focus-visible,
+.news-article a:focus-visible {
+    outline: 2px solid #0056b3;
+    outline-offset: 3px;
+}
+
+.case-article-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px 10px;
+    color: #666;
+    font-size: .95rem;
+    font-weight: bold;
+}
+
+.case-title-term { display: inline-block; }
+
+.case-section-heading {
+    margin: 0 0 30px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #e63946;
+    color: #1d3557;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.case-results {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.case-result-card {
+    position: relative;
+    padding: 30px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .05);
+}
+
+.case-result-schedule { --result-accent: #e63946; }
+.case-result-supplies { --result-accent: #457b9d; }
+.case-result-csv { --result-accent: #2a9d8f; }
+
+.case-result-tag {
+    position: absolute;
+    top: -20px;
+    left: 20px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    background: var(--result-accent);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+    box-shadow: 0 2px 8px color-mix(in srgb, var(--result-accent) 40%, transparent);
+}
+
+.case-result-card h3 {
+    margin: 15px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px dashed #a8dadc;
+    color: #1d3557;
+    font-weight: 700;
+}
+
+.case-result-card h3 { font-size: 1.4rem; }
+.case-result-card p { color: #444; font-size: 1.05rem; line-height: 1.8; }
+
+@media (max-width: 620px) {
+    .header .header-container,
+    .header .global-nav ul { flex-wrap: wrap; }
+
+    .header .header-container { gap: 10px; }
+    .case-result-card { padding: 24px 18px 18px; }
+}
