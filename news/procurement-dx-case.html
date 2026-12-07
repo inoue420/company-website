@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>購買業務の効率化事例｜現場ヒアリングから始めた購買管理システム開発 | シャープライズ</title>
+  <meta name="description" content="購買管理システムIEPpurchaseの開発事例。現場ヒアリングから見積業務を効率化した過程、Firebase・楽天API・freee APIの技術構成、機能別の外注費試算と生成AIを活用した開発コスト削減を紹介します。">
+  <link rel="canonical" href="https://sharprise.jp/news/procurement-dx-case.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SharpRise">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="購買業務の効率化事例｜現場ヒアリングから始めた購買管理システム開発">
+  <meta property="og:description" content="現場ヒアリングから購買業務を設計。Firebase・楽天API・freee APIの連携図と、機能別の外注費試算、生成AIで開発工数を削減した工程を紹介します。">
+  <meta property="og:url" content="https://sharprise.jp/news/procurement-dx-case.html">
+  <meta property="og:image" content="https://sharprise.jp/img/procurement-dx-case.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="見積書、資材サンプル、ノートパソコンが並ぶ調達業務のイメージ">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="../img/Logo2.png">
+  <link rel="stylesheet" href="../reset.css">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="procurement-dx-case.css">
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+  <script defer src="../style.js"></script>
+  <script defer src="article-list.js"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P5JNF2R5VK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-P5JNF2R5VK');
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://sharprise.jp/#organization",
+        "name": "合同会社SharpRise",
+        "alternateName": "シャープライズ",
+        "url": "https://sharprise.jp/company/company.html",
+        "logo": "https://sharprise.jp/img/Logo2.png"
+      },
+      {
+        "@type": "BlogPosting",
+        "@id": "https://sharprise.jp/news/procurement-dx-case.html#article",
+        "mainEntityOfPage": "https://sharprise.jp/news/procurement-dx-case.html",
+        "headline": "購買業務の効率化事例｜現場ヒアリングから始めた購買管理システム開発",
+        "description": "購買管理システムIEPpurchaseの開発事例。現場ヒアリングから見積業務を効率化した過程、Firebase・楽天API・freee APIの技術構成、機能別の外注費試算と生成AIを活用した開発コスト削減を紹介します。",
+        "image": "https://sharprise.jp/img/procurement-dx-case.jpg",
+        "datePublished": "2026-12-07",
+        "inLanguage": "ja",
+        "author": {"@id": "https://sharprise.jp/#organization"},
+        "publisher": {"@id": "https://sharprise.jp/#organization"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://sharprise.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "ニュース", "item": "https://sharprise.jp/news/news.html"},
+          {"@type": "ListItem", "position": 3, "name": "購買業務の効率化事例", "item": "https://sharprise.jp/news/procurement-dx-case.html"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<div class="wrapper">
+  <header class="l-header">
+    <div class="s-headPrimary">
+      <p class="c-primaryLogo"><a href="../"><img src="../img/Logo2.png" alt="シャープライズのホーム"></a></p>
+      <nav class="c-globalNav" aria-label="メインナビゲーション">
+        <ul class="c-globalNav_list">
+          <li><a href="../company/company.html" class="m-globalNav_listLink u-flxAlign_c">会社概要</a></li>
+          <li>
+            <a href="../business/business.html" class="m-globalNav_listLink u-flxAlign_c">事業内容<span class="m-arrow"></span></a>
+            <ul class="m-dropMenu">
+              <li><a href="../business/business_consult.html">業務コンサルティング事業</a></li>
+              <li><a href="../business/business_skillup.html">スキルアップ研修事業</a></li>
+              <li><a href="../business/business_iotsolution.html">自社開発事業</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div class="c-navIcon"><span></span></div>
+      <div class="c-primarySub">
+        <div class="c-urgeInquiry"><a href="../inquiry/inquiry_top.html" class="m-urgeInquiry_btn">お問い合わせ</a></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="procurement-case">
+    <nav class="procurement-breadcrumb" aria-label="パンくずリスト">
+      <ol>
+        <li><a href="../">ホーム</a></li>
+        <li><a href="news.html">ニュース</a></li>
+        <li aria-current="page">購買業務の効率化事例</li>
+      </ol>
+    </nav>
+
+    <article class="c-article" id="article">
+      <header class="c-articleHeader">
+        <h1 class="c-articleTitle">購買業務の効率化事例｜現場ヒアリングから始めた購買管理システム開発</h1>
+        <p class="c-articleMeta"><time datetime="2026-12-07">2026年12月7日</time> 執筆 <a href="../company/company.html">合同会社SharpRise</a></p>
+      </header>
+
+      <div class="c-articleContent">
+        <p class="procurement-lead">一つの見積依頼に複数の資材が並ぶと、どこから仕入れるかは品目ごとに変わります。ある品目はいつもの仕入先へ、別の品目はECで探す。送料を確かめ、必要な数量をそろえ、決めた単価を顧客向けの見積書へ反映する。その途中で担当が替われば、どの候補を見比べているのかも伝える必要があります。</p>
+        <p>富山を拠点に北陸の企業を支援するシャープライズは、こうした資材調達のために購買管理システム「IEPpurchase」を開発しました。案件と品目を起点に、仕入先の回答、ECの購入候補、販売見積をつなげ、同じ情報を後の工程で使えるようにしました。設計段階から現場と話し合い、画面のデモと実案件での操作確認を重ねた事例を紹介します。</p>
+
+        <figure class="procurement-photo">
+          <img src="../img/procurement-dx-case.jpg" width="1200" height="630" alt="見積書、資材サンプル、ノートパソコンが並ぶ調達業務のイメージ" fetchpriority="high">
+          <figcaption>資材調達業務のイメージ画像</figcaption>
+        </figure>
+
+        <nav class="procurement-toc" aria-labelledby="article-contents">
+          <p id="article-contents"><strong>目次</strong></p>
+          <ol>
+            <li><a href="#purchasing-work">購買業務のどこに手間がかかるのか</a></li>
+            <li><a href="#requirements">画面を見ながら、見積の計算ルールを詰める</a></li>
+            <li><a href="#live-case">実案件で確認したPDF取り込みと引き継ぎ</a></li>
+            <li><a href="#results">候補探し・比較・転記はどう変わったか</a></li>
+            <li><a href="#architecture">Firebase・楽天API・freee APIの技術構成</a></li>
+            <li><a href="#development-cost">開発費の目安と生成AIで工数を削減した工程</a></li>
+            <li><a href="#practice">自社のシステム開発・DX研修への活かし方</a></li>
+          </ol>
+        </nav>
+
+        <section aria-labelledby="purchasing-work">
+          <h2 id="purchasing-work">購買業務のどこに手間がかかるのか</h2>
+          <p>顧客から見積依頼を受けると、まず品番と数量を確かめます。仕入先から届く回答にも品番と単価がありますが、依頼と同じ順番で並んでいるとは限りません。ECでは、商品名が似ていても型番や付属品の構成が違うことがあります。商品価格が安くても、送料や必要数量まで含めると条件は変わります。担当者は、案件の明細と仕入れ情報を照らし合わせながら、どの数字を使うかを一行ずつ判断します。</p>
+          <p>仕入れ条件が固まったら、顧客に提示する販売単価を算出し、見積書の明細にします。このとき、仕入先からの回答単価と、そこから計算した販売単価には別の役割があります。両方を同じ品目にひもづけておけば、後から価格を確かめるときに、まず仕入先の資料を探し直す手間を減らせます。</p>
+          <p>そこで本システムでは、見積依頼を<strong>案件</strong>として受け付け、比較や選定は<strong>品目</strong>ごとに行う設計にしました。案件単位では顧客・期限・進捗を確認できます。品目単位ではどの仕入先が回答し、どんな購入候補があり、何を見積に使ったかをたどれます。案件のまとまりを保ったまま、品目ごとに違う判断を扱うための設計です。</p>
+        </section>
+
+        <section aria-labelledby="requirements">
+          <h2 id="requirements">画面を見ながら、見積の計算ルールを詰める</h2>
+          <p>9月の打ち合わせでは、担当者と同じ画面を見ながら、候補の選択から購入金額や販売単価の反映、freeeでの見積書作成までを確認しました。そこで具体的な論点になったのが、税込・税抜の金額をどのように扱うか、販売単価の端数をどう処理するかです。見積画面に数字が出ると、担当者は自分が普段作る見積書と見比べながら、違いを指摘できます。</p>
+          <p>たとえば「端数を丸める」という説明だけでは仕様は決まりません。原価と販売単価のどちらを丸めるのか、明細一行ごとか見積全体か、どの時点で計算するのかを決めて初めて、同じ入力から同じ結果を出せます。税込・税抜についても、仕入先の資料に書かれた金額と、販売見積に載せる金額をどう扱うかをそろえる必要があります。この打ち合わせでは、<strong>担当者が普段どう計算するかを画面上で確かめ、追加する計算ルールを協議</strong>しました。</p>
+          <p>要件定義で役立つのは、実際の見積明細を使って「この数字を入れると、いくらになれば正しいか」まで聞くことです。通常の明細に加えて、送料が未確定の明細や、数量が一つではない明細も置いてみる。操作する人と開発する人が同じ例を見ながら話すと、仕様書の表現だけでは気づきにくい違いを早い段階で拾えます。</p>
+
+          <figure class="procurement-figure">
+            <figcaption>図1　現場で確認したことと、設計・運用への反映</figcaption>
+            <table class="procurement-decisions">
+              <thead>
+                <tr><th scope="col">現場で確認したこと</th><th scope="col">設計・運用への反映</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">同じ案件でも品目によって仕入先が変わる</th><td>回答・購入候補・選定を品目にひもづける</td></tr>
+                <tr><th scope="row">見積では税の扱いや端数処理にルールがある</th><td>実際の操作画面で計算方法を協議する</td></tr>
+                <tr><th scope="row">帳票の形式や品番表記によって取り込み結果が変わる</th><td>抽出結果を品番で照合し、担当者が確認して反映する</td></tr>
+                <tr><th scope="row">依頼の取り込みと見積回答以降で担当が替わる</th><td>同じ案件と品目を使い、回答工程へ引き継ぐ</td></tr>
+              </tbody>
+            </table>
+          </figure>
+        </section>
+
+        <section aria-labelledby="live-case">
+          <h2 id="live-case">実案件で確認したPDF取り込みと引き継ぎ</h2>
+          <h3>帳票を読み取った後に、どこを確認するか</h3>
+          <p>11月には、実際の見積依頼を使って案件登録から試しました。そこでPDFの暗号化、文字認識時のずれ、型番の不一致といった問題が出ました。画面が操作できるかを確かめるだけでは見つかりにくく、普段受け取る資料を通して初めて見える課題です。</p>
+          <p>仕入先から届く回答PDFでも、後日の検証で帳票の構造が影響する例がありました。画面上では正しい向きで読めるのに、PDF内のページ座標が回転していたため、システムが単価を抽出できなかったのです。ページの向きを補正して照合したところ、検証に使った実際のPDFでは<strong>全12行で品番と仕切単価が一致</strong>しました。仕切単価は、仕入先から提示された取引単価です。この値を案件の品番と照らし合わせ、取り込む行を担当者が確認してから反映できるようにしています。</p>
+          <p>帳票取り込みを依頼するときは、きれいなサンプルに加えて、列の並びが異なる帳票や読み取りに失敗した帳票も用意すると、受け入れの条件を具体化できます。「対象の品番と単価が何行一致したか」「照合できなかった場合に担当者が判断できるか」まで確かめると、導入時に必要な手作業も見通しやすくなります。</p>
+
+          <h3>担当が替わる地点と、渡す情報を決める</h3>
+          <p>同じ11月の打ち合わせで、見積依頼の取り込みまでを一人が担当し、見積回答以降を別の担当者が引き継ぐ運用に合意しました。引き継ぎの地点が決まると、前の担当者がどこまでデータをそろえ、次の担当者がどの情報から作業を始めるかを考えられます。品番と数量を登録した案件に、次の担当者が仕入先の回答や購入候補を追加していく流れです。</p>
+          <p>この役割分担は、操作マニュアルの前提にもなります。前の担当者が品番を確認して渡すのか、照合できない明細を次の担当者が判断するのかで、引き継ぎ先に必要な情報は変わります。業務フローを決める際は、担当者名の横に<strong>「次の人が作業を始められる状態」</strong>を書き添えると、役割の境目が明確になります。</p>
+
+          <figure class="procurement-figure">
+            <figcaption>図2　見積依頼の受付から販売見積まで</figcaption>
+            <ol class="procurement-flow">
+              <li><strong>依頼を受け付ける</strong><span>受付担当が依頼を取り込み、案件に品番と数量を登録</span></li>
+              <li class="procurement-flow-handoff"><strong>案件を引き継ぐ</strong><span>回答以降の担当者が同じ案件の品目を確認</span></li>
+              <li><strong>回答を確認し、候補を比べる</strong><span>システムが単価の抽出と候補検索を支援し、担当者が照合・選定</span></li>
+              <li><strong>販売見積を作る</strong><span>明細に金額を反映し、担当者が確認してfreeeへ転記</span></li>
+            </ol>
+          </figure>
+        </section>
+
+        <section aria-labelledby="results">
+          <h2 id="results">候補探し・比較・転記はどう変わったか</h2>
+          <h3>品目を見ながら、仕入先の回答とEC商品を比較</h3>
+          <p>楽天市場の候補をシステム内で検索し、価格順の結果から商品を購入候補に追加できます。ほかのストアで見つけた商品も、URLを登録すれば同じ案件の品目で扱えます。候補を並べた後は、担当者が品番や送料などの条件を確かめます。たとえば商品価格が安い候補でも、少量購入で送料が加わると総額で逆転し得ます。検索結果と最終的な仕入れ判断の間に、条件を見直せる工程を置いています。</p>
+
+          <h3>選定した金額を販売見積に活かし、提出時の内容を残す</h3>
+          <p>選んだ候補の金額を販売見積の明細に反映できるため、同じ数字を打ち直す手間を減らせます。担当者は反映された金額を確認し、顧客向けの見積書作成に進みます。freeeへの転記も確認済みです。さらに、転記後に新しい購入候補が見つかった場合は、転記時の見積内容を保持したまま候補を追加できます。後から仕入れ条件を調整しながら、顧客に提示した金額と当時の候補を確認できるようにしました。</p>
+
+          <h3>効果を測るなら、比較できる案件を選ぶ</h3>
+          <p>自社で効果を測る際は、品目数や仕入先数が近い案件で、<strong>依頼を受けてから見積を提出するまでの時間</strong>と、<strong>担当者が実際に作業した時間</strong>を分けて記録すると、回答待ちと転記の手間を区別できます。たとえば提出までの時間が変わらなくても、担当者の作業時間と手入力した明細数が減っていれば、転記の負担が軽くなったと判断できます。引き継ぎで差し戻した件数も記録すれば、受付時にどの情報をそろえるべきか見直せます。</p>
+        </section>
+
+        <section aria-labelledby="architecture">
+          <h2 id="architecture">Firebase・楽天API・freee APIで、候補検索から見積書作成までつなぐ</h2>
+          <p>IEPpurchaseは、Web画面の配信とサーバー処理にFirebaseを使っています。Firebase Hostingで画面を配信し、Firebase Authenticationでログインを管理します。案件、品目、採用した購入候補、販売見積の保存版はCloud Firestoreで管理し、外部APIへの通信はCloud Functionsが担います。</p>
+
+          <figure id="architecture-diagram" class="procurement-figure procurement-architecture">
+            <figcaption>図3　IEPpurchaseの技術構成と外部API連携</figcaption>
+            <div class="procurement-architecture-browser">
+              <strong>購買担当者のブラウザ</strong>
+              <span>候補検索・選定・見積内容の確認</span>
+            </div>
+            <div class="procurement-architecture-connection">
+              <span aria-hidden="true">↕</span> 画面配信・ログイン・案件操作
+            </div>
+            <div class="procurement-architecture-firebase">
+              <div class="procurement-architecture-platform">
+                <strong>Firebase</strong>
+                <span>IEPpurchaseのクラウド基盤</span>
+              </div>
+              <dl class="procurement-architecture-services">
+                <div>
+                  <dt>Hosting・Authentication</dt>
+                  <dd>Web画面の配信・ログイン管理</dd>
+                </div>
+                <div>
+                  <dt>Cloud Firestore</dt>
+                  <dd>案件・品目・候補・見積履歴を保存</dd>
+                </div>
+              </dl>
+              <div class="procurement-architecture-functions">
+                <strong>Cloud Functions</strong>
+                <span>外部APIをサーバー側から呼び出す</span>
+              </div>
+            </div>
+            <ul class="procurement-architecture-apis" aria-label="Cloud Functionsからつなぐ外部API">
+              <li>
+                <div class="procurement-architecture-connection">
+                  <span aria-hidden="true">↕</span> 検索語を送信・商品情報を取得
+                </div>
+                <div class="procurement-architecture-endpoint">
+                  <strong>楽天市場商品検索API</strong>
+                  <span>商品名・価格・商品URLを取得</span>
+                </div>
+              </li>
+              <li>
+                <div class="procurement-architecture-connection">
+                  <span aria-hidden="true">↕</span> 見積明細を送信・登録結果を取得
+                </div>
+                <div class="procurement-architecture-endpoint">
+                  <strong>freee請求書API</strong>
+                  <span>見積書を作成・見積書IDを返却</span>
+                </div>
+              </li>
+            </ul>
+          </figure>
+
+          <h3>購入候補から見積書まで、品目情報を再利用できる</h3>
+          <p>前工程では、楽天市場商品検索APIで取得した商品名・価格・URLを比較し、担当者が採用した候補を案件の品目に登録します。後工程では、確認済みの販売見積から取引先・数量・単価などをfreee請求書APIに渡して見積書を作成します。二つの連携を同じ案件と品目につなぐことで、候補を比べたときの情報を販売見積に活かし、freeeへの再入力を減らせます。</p>
+
+          <h3>連携の認証情報を管理し、登録結果を追跡できる</h3>
+          <p>楽天のAPIキーとfreeeの認可トークンはサーバー側のSecret Managerで管理します。freeeに登録する際は担当者が画面で明細を確認し、登録後はどの保存版を送ったか、どの見積書IDが返ったかを記録します。通信の結果が不明な場合は、既に作成されていないか照合する手順を用意し、二重登録を防ぐ設計にしています。</p>
+
+          <h3>業務データと外部連携の役割を分け、改修しやすくする</h3>
+          <p>購買業務の記録はCloud Firestoreに保持し、外部サービスとの接点はCloud Functionsに置いています。たとえば商品検索APIの応答形式が変わった場合は、検索結果を取り込む処理を調整するところから着手できます。案件や提出済み見積のデータを引き継ぎながら、連携先の仕様変更に対応しやすい構成です。</p>
+          <p class="procurement-architecture-references">公式技術資料　<a href="https://firebase.google.com/docs/functions?hl=ja">Cloud Functions for Firebase</a>、<a href="https://webservice.rakuten.co.jp/documentation/ichiba-item-search">楽天市場商品検索API</a>、<a href="https://developer.freee.co.jp/invoice/invoice-improvement/6670">freee請求書API</a></p>
+        </section>
+
+        <section aria-labelledby="development-cost">
+          <h2 id="development-cost">購買管理システムの開発費｜外注費の目安と生成AIの活用</h2>
+          <p>本記事で紹介した範囲を国内の受託開発会社に依頼した場合、<strong>開発費の目安は約550万〜770万円（税別）</strong>と当社では試算しました。設計・実装・検証にかかる工数を作業別に見積もり、計5.5〜7.7人月に100万円の人月単価を掛けています。1人月は、一人が一か月働く工数です。人月単価は国内事業者が公開している一括請負の料金例（80万〜120万円／人月）を参考にしました。<a href="https://www.iandl.co.jp/business/contract/contact.html">ソフトウェア受託開発の公開料金</a></p>
+
+          <table class="procurement-decisions procurement-cost-table">
+            <caption>IEPpurchaseと同等の機能範囲を外注する場合の当社試算</caption>
+            <thead>
+              <tr><th scope="col">開発する機能・工程</th><th scope="col">想定工数<span>（人月）</span></th><th scope="col">外注費<span>（万円）</span></th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">要件定義・業務フロー設計</th><td>0.7〜1.0</td><td>70〜100</td></tr>
+              <tr><th scope="row">Firebase基盤・ログイン・案件と品目の管理</th><td>1.1〜1.5</td><td>110〜150</td></tr>
+              <tr><th scope="row">見積PDFの取り込み・品番照合・明細翻訳</th><td>0.9〜1.3</td><td>90〜130</td></tr>
+              <tr><th scope="row">仕入先と購入候補の比較・楽天API連携</th><td>0.7〜1.0</td><td>70〜100</td></tr>
+              <tr><th scope="row">販売見積・履歴管理・freee API連携</th><td>1.3〜1.8</td><td>130〜180</td></tr>
+              <tr><th scope="row">全体の動作検証・本番環境への反映</th><td>0.8〜1.1</td><td>80〜110</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><th scope="row">合計（税別）</th><td>5.5〜7.7</td><td>550〜770</td></tr>
+            </tfoot>
+          </table>
+          <p class="procurement-cost-note">2026年12月時点の参考試算です。初期開発を対象とし、既存データの移行、クラウド・外部APIの利用料、リリース後の保守費は対象外です。</p>
+
+          <p class="procurement-cost-result">今回の開発では、同等範囲を外注する場合の想定額に対し、<strong>開発費をおおむね20〜30％の水準</strong>に抑えました（当社比較）。</p>
+
+          <h3>生成AIで短縮した工程と、開発者が確かめたこと</h3>
+          <p>費用を抑えられた主な要因は、生成AIを開発工程に組み込み、実装とテスト準備にかかる工数を大幅に削減したことです。既存コードから変更箇所を洗い出す、仕様をもとに実装案を作る、入力の違いやエラーを想定したテストのたたき台を用意する、といった作業に活用しました。担当者は、見積金額の計算や、外部サービスへ送る情報の扱いなど、業務に直結する判断と検証に時間を使いました。</p>
+          <p>たとえばPDF取り込みでは、対応すべき帳票の違いを現場の資料から特定し、修正後は実際のPDFで品番と単価の一致を確かめました。生成AIで実装と検証準備を進め、担当者と開発者が実案件で確認する進め方を取ることで、現場のルールを保ちながら開発工数を抑えています。</p>
+        </section>
+
+        <section aria-labelledby="practice">
+          <h2 id="practice">自社のシステム開発・DX研修への活かし方</h2>
+          <p>システム開発を検討する企業では、まず普段の案件を一件選び、依頼の受付から成果物の提出まで順に再現すると、必要な機能を具体的に話せます。用意するものは、受け取った依頼、途中で参照する資料、実際に提出した帳票の三つです。見積業務なら、次のように聞くと要件を整理しやすくなります。</p>
+          <ul>
+            <li><strong>比較の単位は何か。</strong> 案件で一つに決めるのか、品目ごとに決めるのか。</li>
+            <li><strong>合っていると誰が判断するか。</strong> 照合できない品番や追加の送料があったとき、誰がどの資料を見て決めるのか。</li>
+            <li><strong>いつ、何を引き継ぐか。</strong> 次の担当者が確認する情報と、提出後も残すべき記録は何か。</li>
+          </ul>
+          <p>研修担当者は、同じ問いを自社業務の演習に使えます。たとえば、受講者が各部署の定型業務を持ち寄り、実際の資料を使って手順を描きます。次に、二重入力している情報、担当者しか知らない判断基準、引き継ぎで不足しやすい情報に印を付けます。最後に、システムに任せる処理と担当者が確認する処理を決め、想定どおりに動いたと判断するための具体例を一つ作ります。演習の結果を、そのまま自部署の改善提案や開発会社への相談に使える形にできます。</p>
+        </section>
+
+        <section class="procurement-cta" aria-labelledby="consultation">
+          <h2 id="consultation">北陸・富山で業務改善やDX研修をご検討の方へ</h2>
+          <figure class="procurement-photo">
+            <img src="../img/procurement-dx-consultation.webp" width="1200" height="675" alt="業務フローの資料を一緒に見ながら話し合う現場担当者とDXコンサルタント" loading="lazy" decoding="async">
+            <figcaption>業務改善の打ち合わせ風景（イメージ）</figcaption>
+          </figure>
+          <p>シャープライズでは、日々使っている帳票や実際の作業手順を見ながら、業務の整理からシステム開発まで支援しています。<strong>システム開発のお見積もりは無料です。</strong> 要件が固まっていない段階でも、確認や転記に時間がかかっている工程や、今お使いのシステムをお聞かせください。お問い合わせフォームからお気軽にご相談ください。</p>
+          <p class="procurement-cta-actions"><a href="../inquiry/inquiry_top.html">無料見積もりを相談する</a><a href="planprice_DX.html">DX丸投げプランの内容・料金を見る</a></p>
+          <p>課題の整理から開発・自動化までまとめて相談したい企業には、取り組みの規模に合わせて選べるDX丸投げプランをご用意しています。研修では、受講者が自社の仕事を題材に改善を考え、職場に持ち帰れる演習を組み立てます。</p>
+          <ul>
+            <li><a href="../business/business_consult.html">北陸・富山の企業向けDXコンサルティング</a></li>
+            <li><a href="voice_y_hospital.html">現場の業務を題材にした法人向けDX研修の事例</a></li>
+          </ul>
+        </section>
+      </div>
+    </article>
+
+    <aside class="sidebar right-sidebar procurement-sidebar" aria-labelledby="procurement-archive-heading">
+      <h2 id="procurement-archive-heading">バックナンバー</h2>
+      <ul id="procurement-back-issues" class="procurement-back-issues">
+        <li><a href="smartbukatsu-dx.html">北陸・富山のDXコンサルティングを部活動へ｜SMARTBUKATSU開発事例</a><time datetime="2026-12-02">2026年12月2日</time></li>
+        <li><a href="voice_y_hospital.html">北陸・石川県の法人向けDX研修事例｜生成AIとExcelで業務改善</a><time datetime="2026-08-16">2026年8月16日</time></li>
+      </ul>
+      <a class="procurement-archive-link" href="news.html">ニュース記事一覧を見る</a>
+    </aside>
+  </main>
+
+  <footer class="l-footer">
+    <div class="s-footContent">
+      <nav class="c-footSitemap" aria-label="フッターナビゲーション">
+        <p class="c-footLogo"><a href="../"><img src="../img/Logo2.png" alt="シャープライズのホーム"></a></p>
+        <section>
+          <h3>会社について</h3>
+          <ul>
+            <li><a href="../company/company.html">会社概要</a></li>
+            <li><a href="../business/business.html">事業内容</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>お問い合わせ</h3>
+          <ul>
+            <li><a href="../inquiry/inquiry_top.html">業務コンサルティング事業</a></li>
+            <li><a href="../inquiry/inquiry_iotskill.html">スキルアップ研修事業</a></li>
+            <li><a href="../inquiry/inquiry_iotsolution.html">自社開発事業</a></li>
+            <li><a href="../privacypolicy/privacypolicy.html">プライバシーポリシー</a></li>
+          </ul>
+        </section>
+      </nav>
+      <div class="c-footMeta"><p class="c-footMeta_copy"><small>&copy;2024 sharprise</small></p></div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

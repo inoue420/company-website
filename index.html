@@ -24,8 +24,8 @@
   <!-- メタキーワード（任意） -->
   <meta name="keywords" content="シャープライズ, SharpRise, 富山, 生成AI, IoT, DX, コンサルティング, 研修, 業務改善, AI">
 
-  <link href="../reset.css" rel="stylesheet">
-  <link href="../style.css" rel="stylesheet">
+  <link href="reset.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
   <link rel="preconnect" href="https://fonts.gstatic.com">
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400&display=swap" rel="stylesheet">
   
@@ -36,7 +36,8 @@
   <!-- jQueryを先に読み込み -->
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
   <!-- 外部JSファイルの読み込み -->
-  <script src="/style.js"></script>
+  <script src="style.js"></script>
+  <script defer src="news/article-list.js"></script>
 
 </head>
 
@@ -107,9 +108,40 @@
     <!-- お知らせセクション追加開始 -->
     <section id="news-section" class="l-innerJustify u-mbLrg">
       <h2 class="m-emphasisHead" style="font-size: 80px;">News</h2>
-      <ul id="news-list" class="p-postList -type-simple"></ul>
+      <ul id="news-list" class="article-cards">
+        <li class="p-postList__item">
+          <a href="news/procurement-dx-case.html" class="p-postList__link">
+            <img src="img/procurement-dx-case.jpg" width="1200" height="630" alt="" loading="lazy" decoding="async">
+            <div class="p-postList__body">
+              <time class="p-postList__times" datetime="2026-12-07">2026年12月7日</time>
+              <h3 class="p-postList__title">購買業務の効率化事例｜現場ヒアリングから始めた購買管理システム開発</h3>
+              <p class="p-postList__summary">見積業務をどう効率化したか。現場との打ち合わせ、API連携、開発費の目安を紹介します。</p>
+            </div>
+          </a>
+        </li>
+        <li class="p-postList__item">
+          <a href="news/smartbukatsu-dx.html" class="p-postList__link">
+            <img src="img/smartbukatsu-dx.jpg" width="1200" height="630" alt="" loading="lazy" decoding="async">
+            <div class="p-postList__body">
+              <time class="p-postList__times" datetime="2026-12-02">2026年12月2日</time>
+              <h3 class="p-postList__title">北陸・富山のDXコンサルティングを部活動へ｜SMARTBUKATSU開発事例</h3>
+              <p class="p-postList__summary">試合映像を見たい場面から再生し、戦術ノートで共有。動画や連絡の記録を次の指導に活かす、部活動アプリの開発事例です。</p>
+            </div>
+          </a>
+        </li>
+        <li class="p-postList__item">
+          <a href="news/voice_y_hospital.html" class="p-postList__link">
+            <img src="img/dx-training-case.webp" width="1200" height="630" alt="" loading="lazy" decoding="async">
+            <div class="p-postList__body">
+              <time class="p-postList__times" datetime="2026-08-16">2026年8月16日</time>
+              <h3 class="p-postList__title">北陸・石川県の法人向けDX研修事例｜生成AIとExcelで業務改善</h3>
+              <p class="p-postList__summary">石川県の現場職員が、生成AIとExcel VBAで勤務表、備品使用量の集計、提出資料づくりを効率化した法人研修の事例です。</p>
+            </div>
+          </a>
+        </li>
+      </ul>
       <div class="u-mtMid">
-        <a href="news/news.html" class="m-btnUrge m-btnSmall">くわしく見る<span></span></a>
+        <a href="news/news.html" class="m-btnUrge m-btnSmall">ニュース記事一覧を見る</a>
       </div>
     </section>
     <!-- お知らせセクション追加終了 -->

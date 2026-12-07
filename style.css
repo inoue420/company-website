@@ -1715,53 +1715,93 @@ a:hover {
   text-align: left;
 }
 
-/* リストのリセットと中央揃え */
-#news-list {
-  list-style: none;
-  padding: 0;
+.news-index {
+  width: min(100% - 3.2rem, 80rem);
+  margin: 3.2rem auto 5.6rem;
+}
+
+.news-index .page-title {
+  margin-bottom: 1.8rem;
+  color: #18343e;
+  font-size: clamp(2.6rem, 4vw, 3.6rem);
+  font-weight: 700;
+}
+
+.article-cards {
+  display: grid;
+  gap: 1.2rem;
+  max-width: 80rem;
   margin: 0 auto;
-  max-width: 800px;
+  padding: 0;
+  list-style: none;
   text-align: left;
 }
 
-/* 各記事項目のスタイル */
-#news-list li.p-postList__item {
-  padding: 1em 0;
-  border-bottom: 1px solid #ccc;
-}
-
-/* 最初の記事の上に境界線を追加 */
-#news-list li.p-postList__item:first-child {
-  border-top: 1px solid #ccc;
-}
-
-/* 最後の記事には追加の処理は不要（既に下線あり） */
-
-/* 記事リンク全体のスタイル */
-#news-list a.p-postList__link {
+.article-cards .p-postList__link {
+  display: grid;
+  grid-template-columns: minmax(0, 21rem) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.6rem;
+  padding: 1.4rem;
+  border: 1px solid #c5dce1;
+  border-radius: 8px;
+  background: #f4f9fa;
+  color: #18343e;
   text-decoration: none;
-  color: inherit;
+}
+
+.article-cards .p-postList__link--text {
   display: block;
 }
 
-/* 記事内のタイトルと日付の中央揃え */
-.p-postList__body {
-  text-align: center;
-}
-
-/* 日付を小さく、薄い色で表示 */
-.p-postList__times {
-  font-size: 0.8em;
-  color: #666;
-  margin-bottom: 0.5em;
+.article-cards img {
   display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 5px;
 }
 
-/* タイトルを大きめに協調して表示 */
-.p-postList__title {
-  font-size: 1.5em;
-  font-weight: bold;
-  margin: 0.5em 0;
+.article-cards .p-postList__body {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.article-cards .p-postList__times {
+  display: block;
+  color: #4b626b;
+  font-size: 1.25rem;
+}
+
+.article-cards .p-postList__title {
+  margin: .4rem 0;
+  font-size: clamp(1.75rem, 2.6vw, 2.1rem);
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.article-cards .p-postList__summary {
+  font-size: 1.45rem;
+  line-height: 1.65;
+}
+
+.article-cards .p-postList__link:hover .p-postList__title,
+.article-cards .p-postList__link:focus-visible .p-postList__title {
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+.article-cards .p-postList__link:focus-visible {
+  outline: 2px solid #15556a;
+  outline-offset: 3px;
+}
+
+@media (max-width: 620px) {
+  .article-cards .p-postList__link {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
 }
 
 

@@ -1,52 +1,123 @@
 [
   {
+    "title": "購買業務の効率化事例｜現場ヒアリングから始めた購買管理システム開発",
+    "date": "2026-12-07",
+    "link": "/news/procurement-dx-case.html",
+    "image": {
+      "src": "/img/procurement-dx-case.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "summary": "見積業務をどう効率化したか。現場との打ち合わせ、API連携、開発費の目安を紹介します。"
+  },
+  {
     "title": "北陸・富山のDXコンサルティングを部活動へ｜SMARTBUKATSU開発事例",
     "date": "2026-12-02",
-    "link": "/news/smartbukatsu-dx.html"
+    "link": "/news/smartbukatsu-dx.html",
+    "image": {
+      "src": "/img/smartbukatsu-dx.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "summary": "試合映像を見たい場面から再生し、戦術ノートで共有。動画や連絡の記録を次の指導に活かす、部活動アプリの開発事例です。"
   },
   {
     "title": "北陸・石川県の法人向けDX研修事例｜生成AIとExcelで業務改善",
     "date": "2026-08-16",
-    "link": "/news/voice_y_hospital.html"
+    "link": "/news/voice_y_hospital.html",
+    "image": {
+      "src": "/img/dx-training-case.webp",
+      "width": 1200,
+      "height": 630
+    },
+    "summary": "石川県の現場職員が、生成AIとExcel VBAで勤務表、備品使用量の集計、提出資料づくりを効率化した法人研修の事例です。"
   },
   {
     "title": "【2025年】北陸地方の人材育成に役立つ補助金まとめ｜石川・富山・福井・長野・新潟",
     "date": "2025-03-18",
-    "link": "/news/2025_subsidy.html"
+    "link": "/news/2025_subsidy.html",
+    "image": {
+      "src": "/img/2025_subsidy.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "summary": "2025年版の人材育成・リスキリング支援を地域別に整理。国の助成金と、石川・富山・福井・長野・新潟の制度を紹介します。"
   },
   {
     "title": "【弊社活用例】月単位で柔軟にプランを組み替え！DXをスモールスタートしましょう",
     "date": "2025-02-25",
-    "link": "/news/plan_usecase.html"
+    "link": "/news/plan_usecase.html",
+    "image": {
+      "src": "/img/TOP2.webp",
+      "width": 1024,
+      "height": 1024
+    },
+    "summary": "生成AI活用の相談から小規模な試行、社員の育成まで。必要な支援を月ごとに組み替えながらDXを進める例を紹介します。"
   },
   {
     "title": "【DX丸投げプラン対応事例】DXって本当に難しい？マイクロ法人様の業務改善に貢献しました",
     "date": "2025-02-21",
-    "link": "/news/DXconsult_stripe.html"
+    "link": "/news/DXconsult_stripe.html",
+    "image": {
+      "src": "/img/stripe_X_auto.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "summary": "Stripeの決済情報をExcelに連携し、Xの投稿管理も自動化。小規模な法人が日々の作業からDXを始めた事例です。"
   },
   {
     "title": "【DX成功事例】代理店業務の自動化で大幅な業務改善を実現",
     "date": "2025-02-17",
-    "link": "/news/contributor_imp.html"
+    "link": "/news/contributor_imp.html",
+    "image": {
+      "src": "/img/dairiten_imp.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "summary": "見積書の作成や商品データの管理をExcel VBAで自動化。担当者が確認に集中できるようにした代理店業務の改善事例です。"
   },
   {
     "title": "AI研修プランの価格について",
     "date": "2025-02-14",
-    "link": "/news/planprice_education_company.html"
+    "link": "/news/planprice_education_company.html",
+    "image": {
+      "src": "/img/kensyu.jpg",
+      "width": 1024,
+      "height": 1024
+    },
+    "summary": "生成AIでExcelマクロを作る基礎研修から、IoT・Web開発、実務に合わせた伴走育成まで。各プランの内容と料金を紹介します。"
   },
   {
     "title": "DX丸投げプランの価格について",
     "date": "2025-02-13",
-    "link": "/news/planprice_DX.html"
+    "link": "/news/planprice_DX.html",
+    "image": {
+      "src": "/img/procurement-dx-consultation.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "summary": "AI活用の相談、小規模な試行、本格的な開発、個別支援。取り組みの段階に合わせて選べる4つのDX支援プランを紹介します。"
   },
   {
     "title": "業務改善コンサルティング事業について",
     "date": "2025-01-27",
-    "link": "/news/GPTimprovement.html"
+    "link": "/news/GPTimprovement.html",
+    "image": {
+      "src": "/img/consultimage.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    "summary": "現場で仕事の流れを把握し、課題を整理。業務に合った自動化ツールの導入や研修、効果測定までの支援内容を紹介します。"
   },
   {
     "title": "弊社のご紹介",
     "date": "2025-01-25",
-    "link": "/news/introduction.html"
+    "link": "/news/introduction.html",
+    "image": {
+      "src": "/img/TOP1.webp",
+      "width": 1792,
+      "height": 1024
+    },
+    "summary": "富山を拠点に、企業の業務改善と社員のスキルアップを支援するシャープライズの事業と、企業での生成AI活用例を紹介します。"
   }
 ]

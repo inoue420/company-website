@@ -15,20 +15,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ニュース記事一覧 | シャープライズ</title>
-  <meta name="description" content="シャープライズの最新ニュース記事一覧です。北陸・富山地域における生成AIソリューションに関する最新情報をご覧ください。">
+  <meta name="description" content="北陸・富山のシャープライズによる業務改善・システム開発・法人向けDX研修の事例や、サービスの案内を画像と要約で紹介します。">
+  <link rel="canonical" href="https://sharprise.jp/news/news.html">
 
   <!-- Open Graph メタタグ（ソーシャルメディア共有用） -->
   <meta property="og:title" content="ニュース記事一覧 | シャープライズ">
-  <meta property="og:description" content="シャープライズの最新ニュース記事一覧です。北陸・富山地域における生成AIソリューションに関する最新情報をご覧ください。">
-  <meta property="og:image" content="../img/company-intro.jpg">
-  <meta property="og:url" content="https://yourdomain.com/news/index.html">
+  <meta property="og:description" content="北陸・富山のシャープライズによる業務改善・システム開発・法人向けDX研修の事例や、サービスの案内を画像と要約で紹介します。">
+  <meta property="og:image" content="https://sharprise.jp/img/TOP1.webp">
+  <meta property="og:url" content="https://sharprise.jp/news/news.html">
   <meta property="og:type" content="website">
 
   <!-- Twitterカードメタタグ -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="ニュース記事一覧 | シャープライズ">
-  <meta name="twitter:description" content="シャープライズの最新ニュース記事一覧です。北陸・富山地域における生成AIソリューションに関する最新情報をご覧ください。">
-  <meta name="twitter:image" content="../img/company-intro.jpg">
+  <meta name="twitter:description" content="北陸・富山のシャープライズによる業務改善・システム開発・法人向けDX研修の事例や、サービスの案内を画像と要約で紹介します。">
+  <meta name="twitter:image" content="https://sharprise.jp/img/TOP1.webp">
 
   <!-- CSSファイルへのリンク -->
   <link href="../reset.css" rel="stylesheet">
@@ -45,6 +46,7 @@
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
   <!-- 外部JSファイルの読み込み -->
   <script src="../style.js"></script>
+  <script defer src="article-list.js"></script>
 
   <!-- 構造化データ（Schema.org） -->
   <script type="application/ld+json">
@@ -61,74 +63,6 @@
     }
   }
   </script>
-  
-  <!-- カスタムCSSの追加 -->
-  <style>
-    /* 記事一覧のスタイル */
-    .c-articleList {
-        display: flex;
-        flex-direction: column;
-        gap: 20px; /* 記事間のスペース */
-        padding: 20px;
-    }
-
-
-
-    .c-summaryContent {
-        padding: 20px 10px; /* クリック可能エリアの拡大 */
-        cursor: pointer; /* ポインターを表示 */
-        transition: background-color 0.3s ease;
-    }
-
-    .c-summaryContent:hover {
-        background-color: #f9f9f9; /* ホバー時の背景色 */
-    }
-
-    .c-summaryTitle {
-        font-size: 1.5em; /* 初期フォントサイズ */
-        color: #333; /* 初期フォントカラー */
-        margin: 5px 0;
-    }
-
-    .c-summaryTitle a {
-        text-decoration: none;
-        color: inherit; /* 親要素の色を継承 */
-        display: block; /* タイトル全体をリンクエリアに */
-    }
-
-    .c-summaryTitle a:hover {
-        color: #007BFF; /* ホバー時の色 */
-        text-decoration: underline;
-    }
-
-    .c-summaryDate {
-        font-size: 1em; /* 初期フォントサイズ */
-        color: #777; /* 初期フォントカラー */
-        margin: 0 0 10px 0;
-    }
-
-
-    /* 最上部の仕切り線のスタイル */
-    .c-articleList::before {
-        content: "";
-        display: block;
-        width: 100%;
-        height: 1px;
-        background-color: #ddd;
-        margin-bottom: 20px; /* 仕切り線と最初の記事とのスペース */
-    }
-
-    /* レスポンシブデザイン */
-    @media (max-width: 768px) {
-        .c-summaryTitle {
-            font-size: 1.3em;
-        }
-
-        .c-summaryDate {
-            font-size: 0.9em;
-        }
-    }
-  </style>
 </head>
 
 <body>
@@ -137,11 +71,11 @@
 
   <header class="l-header">
     <div class="s-headPrimary">
-      <h1 class="c-primaryLogo">
+      <p class="c-primaryLogo">
         <a href="../">
           <img src='../img/Logo2.png' alt="シャープライズのロゴ">
         </a>
-      </h1>
+      </p>
       <nav class="c-globalNav" aria-label="メインナビゲーション">
         <ul class="c-globalNav_list">
           <li>
@@ -186,32 +120,120 @@
     </div>
   </header><!-- /.l-header -->
 
-  <main id="main" role="main" class="container">
-    <!-- 左サイドバー -->
-    <aside class="sidebar left-sidebar">
-      <nav class="left-sidebar-nav" aria-label="サイドナビゲーション">
-        <!-- 必要に応じてナビゲーションを追加 -->
-      </nav>
-    </aside>
-
-    <!-- メインコンテンツ -->
-    <section class="content">
-      <h1 class="page-title">ニュース記事一覧</h1>
-      
-      <!-- 記事一覧コンテナ -->
-      <div class="c-articleList" id="article-list">
-        <!-- 最上部の仕切り線はCSSで追加 -->
-        <!-- 記事がここに挿入されます -->
-      </div>
-    </section>
-
-    <!-- 右サイドバー -->
-    <aside class="sidebar right-sidebar">
-      <h3>バックナンバー</h3>
-      <ul id="back-issues">
-        <!-- バックナンバーがここに挿入されます -->
-      </ul>
-    </aside>
+  <main id="main" class="news-index">
+    <h1 class="page-title">ニュース記事一覧</h1>
+    <ul id="article-list" class="article-cards">
+        <li class="p-postList__item">
+          <a href="procurement-dx-case.html" class="p-postList__link">
+            <img src="../img/procurement-dx-case.jpg" width="1200" height="630" alt="" loading="lazy" decoding="async">
+            <div class="p-postList__body">
+              <time class="p-postList__times" datetime="2026-12-07">2026年12月7日</time>
+              <h2 class="p-postList__title">購買業務の効率化事例｜現場ヒアリングから始めた購買管理システム開発</h2>
+              <p class="p-postList__summary">見積業務をどう効率化したか。現場との打ち合わせ、API連携、開発費の目安を紹介します。</p>
+            </div>
+          </a>
+        </li>
+        <li class="p-postList__item">
+          <a href="smartbukatsu-dx.html" class="p-postList__link">
+            <img src="../img/smartbukatsu-dx.jpg" width="1200" height="630" alt="" loading="lazy" decoding="async">
+            <div class="p-postList__body">
+              <time class="p-postList__times" datetime="2026-12-02">2026年12月2日</time>
+              <h2 class="p-postList__title">北陸・富山のDXコンサルティングを部活動へ｜SMARTBUKATSU開発事例</h2>
+              <p class="p-postList__summary">試合映像を見たい場面から再生し、戦術ノートで共有。動画や連絡の記録を次の指導に活かす、部活動アプリの開発事例です。</p>
+            </div>
+          </a>
+        </li>
+        <li class="p-postList__item">
+          <a href="voice_y_hospital.html" class="p-postList__link">
+            <img src="../img/dx-training-case.webp" width="1200" height="630" alt="" loading="lazy" decoding="async">
+            <div class="p-postList__body">
+              <time class="p-postList__times" datetime="2026-08-16">2026年8月16日</time>
+              <h2 class="p-postList__title">北陸・石川県の法人向けDX研修事例｜生成AIとExcelで業務改善</h2>
+              <p class="p-postList__summary">石川県の現場職員が、生成AIとExcel VBAで勤務表、備品使用量の集計、提出資料づくりを効率化した法人研修の事例です。</p>
+            </div>
+          </a>
+        </li>
+        <li class="p-postList__item">
+          <a href="2025_subsidy.html" class="p-postList__link">
+            <img src="../img/2025_subsidy.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+            <div class="p-postList__body">
+              <time class="p-postList__times" datetime="2025-03-18">2025年3月18日</time>
+              <h2 class="p-postList__title">【2025年】北陸地方の人材育成に役立つ補助金まとめ｜石川・富山・福井・長野・新潟</h2>
+              <p class="p-postList__summary">2025年版の人材育成・リスキリング支援を地域別に整理。国の助成金と、石川・富山・福井・長野・新潟の制度を紹介します。</p>
+            </div>
+          </a>
+        </li>
+        <li class="p-postList__item">
+          <a href="plan_usecase.html" class="p-postList__link">
+            <img src="../img/TOP2.webp" width="1024" height="1024" alt="" loading="lazy" decoding="async">
+            <div class="p-postList__body">
+              <time class="p-postList__times" datetime="2025-02-25">2025年2月25日</time>
+              <h2 class="p-postList__title">【弊社活用例】月単位で柔軟にプランを組み替え！DXをスモールスタートしましょう</h2>
+              <p class="p-postList__summary">生成AI活用の相談から小規模な試行、社員の育成まで。必要な支援を月ごとに組み替えながらDXを進める例を紹介します。</p>
+            </div>
+          </a>
+        </li>
+        <li class="p-postList__item">
+          <a href="DXconsult_stripe.html" class="p-postList__link">
+            <img src="../img/stripe_X_auto.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+            <div class="p-postList__body">
+              <time class="p-postList__times" datetime="2025-02-21">2025年2月21日</time>
+              <h2 class="p-postList__title">【DX丸投げプラン対応事例】DXって本当に難しい？マイクロ法人様の業務改善に貢献しました</h2>
+              <p class="p-postList__summary">Stripeの決済情報をExcelに連携し、Xの投稿管理も自動化。小規模な法人が日々の作業からDXを始めた事例です。</p>
+            </div>
+          </a>
+        </li>
+        <li class="p-postList__item">
+          <a href="contributor_imp.html" class="p-postList__link">
+            <img src="../img/dairiten_imp.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+            <div class="p-postList__body">
+              <time class="p-postList__times" datetime="2025-02-17">2025年2月17日</time>
+              <h2 class="p-postList__title">【DX成功事例】代理店業務の自動化で大幅な業務改善を実現</h2>
+              <p class="p-postList__summary">見積書の作成や商品データの管理をExcel VBAで自動化。担当者が確認に集中できるようにした代理店業務の改善事例です。</p>
+            </div>
+          </a>
+        </li>
+        <li class="p-postList__item">
+          <a href="planprice_education_company.html" class="p-postList__link">
+            <img src="../img/kensyu.jpg" width="1024" height="1024" alt="" loading="lazy" decoding="async">
+            <div class="p-postList__body">
+              <time class="p-postList__times" datetime="2025-02-14">2025年2月14日</time>
+              <h2 class="p-postList__title">AI研修プランの価格について</h2>
+              <p class="p-postList__summary">生成AIでExcelマクロを作る基礎研修から、IoT・Web開発、実務に合わせた伴走育成まで。各プランの内容と料金を紹介します。</p>
+            </div>
+          </a>
+        </li>
+        <li class="p-postList__item">
+          <a href="planprice_DX.html" class="p-postList__link">
+            <img src="../img/procurement-dx-consultation.webp" width="1200" height="675" alt="" loading="lazy" decoding="async">
+            <div class="p-postList__body">
+              <time class="p-postList__times" datetime="2025-02-13">2025年2月13日</time>
+              <h2 class="p-postList__title">DX丸投げプランの価格について</h2>
+              <p class="p-postList__summary">AI活用の相談、小規模な試行、本格的な開発、個別支援。取り組みの段階に合わせて選べる4つのDX支援プランを紹介します。</p>
+            </div>
+          </a>
+        </li>
+        <li class="p-postList__item">
+          <a href="GPTimprovement.html" class="p-postList__link">
+            <img src="../img/consultimage.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+            <div class="p-postList__body">
+              <time class="p-postList__times" datetime="2025-01-27">2025年1月27日</time>
+              <h2 class="p-postList__title">業務改善コンサルティング事業について</h2>
+              <p class="p-postList__summary">現場で仕事の流れを把握し、課題を整理。業務に合った自動化ツールの導入や研修、効果測定までの支援内容を紹介します。</p>
+            </div>
+          </a>
+        </li>
+        <li class="p-postList__item">
+          <a href="introduction.html" class="p-postList__link">
+            <img src="../img/TOP1.webp" width="1792" height="1024" alt="" loading="lazy" decoding="async">
+            <div class="p-postList__body">
+              <time class="p-postList__times" datetime="2025-01-25">2025年1月25日</time>
+              <h2 class="p-postList__title">弊社のご紹介</h2>
+              <p class="p-postList__summary">富山を拠点に、企業の業務改善と社員のスキルアップを支援するシャープライズの事業と、企業での生成AI活用例を紹介します。</p>
+            </div>
+          </a>
+        </li>
+    </ul>
   </main>
 
   <footer class="l-footer">
@@ -248,77 +270,6 @@
   </footer><!-- /.l-footer -->
 
 </div><!-- /.wrapper -->
-
-<!-- バックナンバーを読み込むためのスクリプト -->
-<script>
-  $(document).ready(function() {
-    $.getJSON('../news/articles.json', function(data) {
-      var backIssues = $('#back-issues');
-      $.each(data, function(index, article) {
-        // 日付をフォーマット（例: YYYY-MM-DD を YYYY年MM月DD日に変換）
-        var formattedDate = new Date(article.date).toLocaleDateString('ja-JP', {
-          year: 'numeric',
-          month: 'long',
-          day: 'numeric'
-        });
-
-        // リストアイテムにタイトルと日付を追加
-        var listItem = '<li>' +
-                         '<a href="' + article.link + '">' + article.title + '</a>' +
-                         '<br>' +
-                         '<span class="issue-date">' + formattedDate + '</span>' +
-                       '</li>';
-        backIssues.append(listItem);
-      });
-    }).fail(function() {
-      $('#back-issues').append('<li>バックナンバーの読み込みに失敗しました。</li>');
-    });
-  });
-</script>
-
-<!-- 記事一覧を読み込むためのスクリプト -->
-<script>
-  $(document).ready(function() {
-    $.getJSON('../news/articles.json', function(data) {
-      var articleList = $('#article-list');
-
-      $.each(data, function(index, article) {
-        // 日付をフォーマット
-        var formattedDate = new Date(article.date).toLocaleDateString('ja-JP', {
-          year: 'numeric',
-          month: 'long',
-          day: 'numeric'
-        });
-
-        // 記事の概要を生成（クリック可能エリア）
-        var articleItem = '<article class="c-articleSummary">' +
-                           '  <div class="c-summaryContent">' +
-                           '    <p class="c-summaryDate custom-date">' + formattedDate + '</p>' +
-                           '    <h2 class="c-summaryTitle custom-title"><a href="' + article.link + '">' + article.title + '</a></h2>' +
-                           '  </div>' +
-                           '</article>';
-
-        articleList.append(articleItem);
-      });
-
-      // クリック可能なエリアを設定
-      $('.c-summaryContent').on('click', function() {
-        var link = $(this).find('a').attr('href');
-        if (link) {
-          window.location.href = link;
-        }
-      });
-
-      // リンククリック時に親のクリックイベントを無効化
-      $('.c-summaryContent a').on('click', function(event) {
-        event.stopPropagation();
-      });
-
-    }).fail(function() {
-      $('#article-list').append('<p>記事の読み込みに失敗しました。</p>');
-    });
-  });
-</script>
 
 </body>
 </html>
