@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="/style.css">
   <link rel="stylesheet" href="/smartbukatsu-lp.css">
   <link rel="stylesheet" href="invite.css">
-  <script src="invite.js" defer></script>
+  <script src="/smartbukatsu/invite/invite.js?v=2" defer></script>
 </head>
 <body>
   <header class="l-header sb-site-header">
@@ -31,38 +31,24 @@
       <div class="sb-wrap">
         <div class="sb-section-head">
           <p class="sb-kicker">Smart BUKATSU</p>
-          <h1 id="invite-title">チームへの招待が<br>届いています。</h1>
-          <p id="invite-intro">はじめての方は、アプリの取得とチーム参加の2段階で進めます。アプリをお持ちの方は②へ。</p>
+          <h1 id="invite-title">チームに参加する</h1>
+          <p id="invite-intro">下のボタンでアプリを開くと、招待コードが自動入力されます。</p>
         </div>
-        <p id="invite-error" role="alert" hidden>招待コードを確認できませんでした。送信者から届いた招待リンクを開き直してください。本文のコードを使って参加することもできます。</p>
-        <noscript><p>リンクからの自動入力にはJavaScriptが必要です。アプリ取得後、招待文のコードをコピーして「新規登録」または「招待コードで参加」へ入力してください。</p></noscript>
-        <div class="sb-invite__steps">
-          <section class="sb-invite__step" aria-labelledby="download-title">
-            <h2 id="download-title">① アプリをインストール</h2>
-            <p>お使いのスマートフォンのストアを選んでください。</p>
-            <div class="sb-invite__actions">
-              <a class="sb-btn sb-btn--primary" id="android-store" href="https://play.google.com/store/apps/details?id=com.sharprise.smartbukatsu">Android：Google Play</a>
-              <a class="sb-btn sb-btn--primary" id="ios-store" href="https://apps.apple.com/jp/app/smart-bukatsu/id6764191653">iPhone：App Store</a>
-            </div>
-            <p>インストールが終わったら、このページへ戻って②へ進んでください。元のLINE・メールの参加リンクをもう一度押しても進めます。</p>
-          </section>
-          <section class="sb-invite__step" id="join-step" aria-labelledby="join-title">
-            <h2 id="join-title">② アプリを開いてチームに参加</h2>
-            <p>下のボタンから開くと、招待コードが自動入力されます。</p>
-            <div class="sb-invite__actions"><a class="sb-btn sb-btn--primary" id="open-app" hidden>アプリを開いて参加する</a></div>
-            <p>初めての方は、ログイン画面に表示されるGoogle・Apple・メールから登録方法を選べます。Google・Appleは初回登録を終えたあと、コードが入力されたチーム参加画面で「参加する」を押します。メールは「メールアドレスで続ける」を開き、「新規登録」で「部員として参加」を選びます。自動入力されたコードを確認して登録し、メール確認を求められたら画面の案内に従ってください。</p>
-            <p>アカウントをお持ちの方は、以前と同じ方法・アカウントでログインし、「参加する」を押してください。</p>
-            <p>Androidでコードが引き継がれている場合は、そのまま登録できます。iPhoneは、取得後にこのページのボタンか元の参加リンクを押してください。</p>
-          </section>
-        </div>
+        <p id="invite-error" role="alert" hidden>招待コードを確認できませんでした。送信者から届いた参加リンクを開き直すか、招待メッセージのコードをアプリに入力してください。</p>
+        <noscript><p>リンクからの自動入力にはJavaScriptが必要です。招待メッセージのコードをアプリに入力してください。</p></noscript>
+        <section class="sb-invite__step" aria-label="アプリでチームに参加">
+          <div class="sb-invite__actions" id="join-step" hidden><a class="sb-btn sb-btn--primary" id="open-app" hidden>アプリを開いて参加する</a></div>
+          <p><a id="install-link" href="/smartbukatsu/install/">アプリをお持ちでない方はインストール</a></p>
+          <p>初めての方は、ログイン画面に表示されるGoogle・Apple・メールから登録方法を選べます。Google・Appleは初回登録を終えたあと、コードが入力されたチーム参加画面で「参加する」を押します。メールは「メールアドレスで続ける」を開き、「新規登録」で「部員として参加」を選びます。自動入力されたコードを確認して登録し、メール確認を求められたら画面の案内に従ってください。</p>
+          <p>アカウントをお持ちの方は、以前と同じ方法・アカウントでログインし、「参加する」を押してください。</p>
+        </section>
         <section class="sb-invite__step" aria-labelledby="fallback-title">
-          <h2 id="fallback-title">自動入力されないとき</h2>
-          <p>アプリを最新版に更新してください。LINEの画面内で開けない場合は、メニューからSafariやChromeなどの外部ブラウザで開いてください。</p>
+          <h2 id="fallback-title">アプリが開かない・コードが入らないとき</h2>
+          <p>LINEなどのアプリ内ブラウザで開けない場合は、メニューからSafariやChromeなどの外部ブラウザで開き直してください。アプリの更新がある場合は最新版に更新してください。</p>
           <p id="code-row" hidden>招待コード：<strong id="invite-code"></strong></p>
-          <button class="sb-btn sb-btn--primary" type="button" id="copy-code" hidden>招待コードをコピー</button>
+          <button class="sb-btn sb-btn--ghost" type="button" id="copy-code" hidden>招待コードをコピー</button>
           <p id="copy-status" role="status" aria-live="polite"></p>
           <p>メールで新規登録する方は「新規登録」→「部員として参加」で入力します。Google・Appleで登録する方は、初回登録後の「招待コードで参加」欄に入力します。ログイン済みの方はホーム上部のチーム名から「招待コードで参加」を開けます。英字の大文字・小文字を区別します。</p>
-          <p>このページを開いただけではチームへの参加は確定しません。</p>
           <p><a href="/smartbukatsu/guide/#members">参加手順の詳しい説明を見る</a></p>
         </section>
       </div>
