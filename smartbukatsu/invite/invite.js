@@ -4,15 +4,30 @@
   const codes = params.getAll('code');
   const code = codes.length === 1 && /^[A-Za-z0-9]{6}$/.test(codes[0]) ? codes[0] : '';
   const byId = id => document.getElementById(id);
-  if (code) {
+  const installLink = byId('install-link');
+  const installUrl = code ? '/smartbukatsu/install/?code=' + encodeURIComponent(code) : '/smartbukatsu/install/';
+
+  if (installLink && code && params.get('step') === 'download') {
+    window.location.replace(installUrl);
+    return;
+  }
+
+  const androidStore = byId('android-store');
+  if (androidStore && code) {
+    const store = new URL(androidStore.href);
+    store.searchParams.set('referrer', 'invite_code=' + code);
+    androidStore.href = store.toString();
+  }
+
+  const openApp = byId('open-app');
+  if (openApp && code) {
+    if (installLink) installLink.href = installUrl;
+    openApp.href = 'smartbukatsu://invite?code=' + encodeURIComponent(code);
+    openApp.hidden = false;
+    byId('join-step').hidden = false;
     byId('invite-code').textContent = code;
     byId('code-row').hidden = false;
     byId('copy-code').hidden = false;
-    byId('open-app').href = 'smartbukatsu://invite?code=' + encodeURIComponent(code);
-    byId('open-app').hidden = false;
-    const store = new URL(byId('android-store').href);
-    store.searchParams.set('referrer', 'invite_code=' + code);
-    byId('android-store').href = store.toString();
     byId('copy-code').addEventListener('click', async function () {
       try {
         if (!navigator.clipboard) throw new Error('Clipboard unavailable');
@@ -22,12 +37,13 @@
         byId('copy-status').textContent = 'コピーできませんでした。表示された招待コードを長押ししてコピーしてください。';
       }
     });
-  } else {
+  } else if (openApp) {
     byId('invite-error').hidden = false;
     byId('invite-title').textContent = '招待リンクを確認してください';
-    byId('invite-intro').textContent = '招待文のリンクを開き直すか、本文の招待コードを使って参加してください。';
+    byId('invite-intro').hidden = true;
     byId('join-step').hidden = true;
   }
+
   const menu = document.querySelector('.c-navIcon');
   const nav = document.querySelector('.c-globalNav_list');
   menu?.addEventListener('click', function () {
