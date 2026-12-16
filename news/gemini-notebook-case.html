@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>税理士事務所のGemini Notebook導入支援事例｜所内の知識共有からセキュリティ設計まで | シャープライズ</title>
+  <meta name="description" content="税理士事務所のGemini Notebook導入支援事例。既存資料の移行負担、端末とブラウザの利用制限、共有・監査の要件を整理し、SharpRiseが受託した初期構築と引き継ぎの範囲を紹介します。">
+  <link rel="canonical" href="https://sharprise.jp/news/gemini-notebook-case.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SharpRise">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="税理士事務所のGemini Notebook導入支援事例｜所内の知識共有からセキュリティ設計まで">
+  <meta property="og:description" content="税理士事務所のGemini Notebook導入支援事例。既存資料の移行負担、端末とブラウザの利用制限、共有・監査の要件を整理し、SharpRiseが受託した初期構築と引き継ぎの範囲を紹介します。">
+  <meta property="og:url" content="https://sharprise.jp/news/gemini-notebook-case.html">
+  <meta property="og:image" content="https://sharprise.jp/img/gemini-notebook-consultation.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="事務所の打ち合わせで、机上のチェックリストを見ながら話す二人">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="../img/Logo2.png">
+  <link rel="stylesheet" href="../reset.css">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="gemini-notebook-case.css">
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+  <script defer src="../style.js"></script>
+  <script defer src="article-list.js"></script>
+  <script defer src="article-sharing.js"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P5JNF2RSVK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-P5JNF2RSVK');
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://sharprise.jp/#organization",
+        "name": "合同会社SharpRise",
+        "alternateName": "シャープライズ",
+        "url": "https://sharprise.jp/company/company.html",
+        "logo": "https://sharprise.jp/img/Logo2.png"
+      },
+      {
+        "@type": "BlogPosting",
+        "@id": "https://sharprise.jp/news/gemini-notebook-case.html#article",
+        "mainEntityOfPage": "https://sharprise.jp/news/gemini-notebook-case.html",
+        "headline": "税理士事務所のGemini Notebook導入支援事例｜所内の知識共有からセキュリティ設計まで",
+        "description": "税理士事務所のGemini Notebook導入支援事例。既存資料の移行負担、端末とブラウザの利用制限、共有・監査の要件を整理し、SharpRiseが受託した初期構築と引き継ぎの範囲を紹介します。",
+        "image": "https://sharprise.jp/img/gemini-notebook-consultation.jpg",
+        "datePublished": "2026-12-16",
+        "inLanguage": "ja",
+        "author": {"@id": "https://sharprise.jp/#organization"},
+        "publisher": {"@id": "https://sharprise.jp/#organization"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://sharprise.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "ニュース", "item": "https://sharprise.jp/news/news.html"},
+          {"@type": "ListItem", "position": 3, "name": "Gemini Notebook導入支援事例", "item": "https://sharprise.jp/news/gemini-notebook-case.html"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<div class="wrapper">
+  <header class="l-header">
+    <div class="s-headPrimary">
+      <p class="c-primaryLogo"><a href="../"><img src="../img/Logo2.png" alt="シャープライズのホーム"></a></p>
+      <nav class="c-globalNav" aria-label="メインナビゲーション">
+        <ul class="c-globalNav_list">
+          <li><a href="../company/company.html" class="m-globalNav_listLink u-flxAlign_c">会社概要</a></li>
+          <li>
+            <a href="../business/business.html" class="m-globalNav_listLink u-flxAlign_c">事業内容<span class="m-arrow"></span></a>
+            <ul class="m-dropMenu">
+              <li><a href="../business/business_consult.html">業務コンサルティング事業</a></li>
+              <li><a href="../business/business_skillup.html">スキルアップ研修事業</a></li>
+              <li><a href="../business/business_iotsolution.html">自社開発事業</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div class="c-navIcon"><span></span></div>
+      <div class="c-primarySub">
+        <div class="c-urgeInquiry"><a href="../inquiry/inquiry_top.html" class="m-urgeInquiry_btn">お問い合わせ</a></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="gemini-case">
+    <nav class="gemini-breadcrumb" aria-label="パンくずリスト">
+      <ol>
+        <li><a href="../">ホーム</a></li>
+        <li><a href="news.html">ニュース</a></li>
+        <li aria-current="page">Gemini Notebook導入支援事例</li>
+      </ol>
+    </nav>
+
+    <article class="c-article" id="article">
+      <header class="c-articleHeader">
+        <h1 class="c-articleTitle">税理士事務所の<span class="gemini-title-phrase">Gemini Notebook</span><span class="gemini-title-phrase">導入支援事例</span><span class="gemini-title-separator">｜</span><span class="gemini-title-subtitle">所内の知識共有からセキュリティ設計まで</span></h1>
+        <p class="c-articleMeta"><time datetime="2026-12-16">2026年12月16日</time> 執筆 <a href="../company/company.html">合同会社SharpRise</a></p>
+      </header>
+
+      <div class="c-articleContent">
+        <p class="gemini-lead">顧客から支出が経費に当たるかを聞かれたとき、経験の浅い職員は何を確認して、税理士に引き継げばよいでしょうか。ある税理士事務所から、先輩が似た相談で何を聞き、どう対応したかを、職員が自分で探せるようにしたいと相談を受けました。</p>
+        <p>SharpRiseは、検索したい記録と職員ごとの利用範囲を整理し、アプリとブラウザの利用条件を比較しました。そのうえで、Google WorkspaceとGemini Notebookの初期構築を受託しました。</p>
+        <p class="gemini-case-summary"><strong>受託した支援範囲</strong> 独自ドメインの取得手続き、Workspaceの初期設定、ノートブックの権限設定とひな型、職員向けの利用説明。Gemini Notebookは所内手順の確認と職員教育に使い、個別の税務判断は担当税理士が行う前提です。 <a href="https://support.google.com/gemininotebook/answer/16206563?hl=ja">Googleの専門分野での利用に関する注意事項</a></p>
+
+        <figure class="gemini-photo">
+          <img src="../img/gemini-notebook-consultation.jpg" width="1200" height="630" alt="事務所の打ち合わせで、机上のチェックリストを見ながら話す二人" fetchpriority="high">
+          <figcaption>導入相談の打ち合わせ風景（AIで作成したイメージ写真）</figcaption>
+        </figure>
+
+        <nav class="gemini-contents" aria-label="記事の目次">
+          <p><strong>目次</strong></p>
+          <ul>
+            <li><a href="#consultation">導入相談で見えた課題</a></li>
+            <li><a href="#design">職員が使うノートと教材の設計</a></li>
+            <li><a href="#access">利用者・編集者・管理者の権限</a></li>
+            <li><a href="#setup">独自ドメインとSharpRiseの初期構築支援</a></li>
+            <li><a href="#pilot">少人数で試すときの確認項目</a></li>
+            <li><a href="#contact">北陸・富山の事業者向けの導入相談</a></li>
+            <li><a href="#references">参考資料</a></li>
+          </ul>
+        </nav>
+
+        <section aria-labelledby="consultation">
+          <h2 id="consultation">導入相談｜職員が自分で調べたいことを聞く</h2>
+          <p>打ち合わせでSharpRiseは、既存のシステムから記録を取り出せる形式と、扱う資料のおおよその量を伺いました。所長は、当時試したCSVが思うように読み取れず、PDFへの変換にも手間がかかると話しました。現行のGemini NotebookはCSVに対応しています。試す際は、実際の出力と同じ列構成のテスト用データを用意し、必要な項目を読み取れるか確認します。 <a href="https://support.google.com/gemininotebook/answer/16215270?hl=ja">Googleの対応ファイル形式</a></p>
+          <p>話を聞く中で、顧客ごとに残した記録を、別の職員がどう探すかが論点になりました。新しい相談を受けた職員には、以前どの顧客から似た質問があったかは分かりません。相談の内容を手がかりに、先輩が聞き取ったことや、担当税理士に引き継いだ情報を探せるようにしたいという要望でした。</p>
+          <p>所内で培った知見が外に出ることへの懸念もありました。打ち合わせでは、所長がご自身のアカウントで先に試し、その後で共有先を増やす案が出ました。SharpRiseは、初めに使う資料と、職員へ共有する段階で与える閲覧・編集権限を確認事項にしました。その後の初期構築契約では、アカウントの設定対象を3名と定めました。</p>
+
+          <figure class="gemini-flow" id="consultation-flow">
+            <figcaption>導入相談から初期構築の範囲を決めるまで</figcaption>
+            <ol role="list">
+              <li>
+                <strong>業務の聞き取り</strong>
+                <span>既存の記録の形式と、職員が探したい情報を聞く</span>
+              </li>
+              <li>
+                <strong>資料と共有先の設計</strong>
+                <span>参照資料、職員の権限、利用する端末を検討する</span>
+              </li>
+              <li>
+                <strong>初期構築の範囲を決定</strong>
+                <span>ドメイン手続き、アカウント設定、ひな型、利用説明の範囲を合意する</span>
+              </li>
+            </ol>
+          </figure>
+        </section>
+
+        <section aria-labelledby="design">
+          <h2 id="design">導入設計｜過去の相談から、職員が参照できる教材を作る</h2>
+          <p>Gemini Notebookは、登録した資料をもとに質問に答え、引用から回答の根拠を確認できるGoogleのサービスです。新人向けのノートを作るなら、どの資料を正式な業務手順として扱うかを決めます。同じ業務の手順書が複数ある場合は、事務所で承認した版と更新担当を先に決めておくと、回答を確認する職員もどの資料に戻るべきか分かります。 <a href="https://support.google.com/gemininotebook/answer/16179559?hl=ja">Googleのチャットと引用のガイド</a></p>
+
+          <h3>短い相談記録を、次の職員が探せる教材にする</h3>
+          <p>記録を1件ずつ別のファイルにすると、登録するファイルが増えます。打ち合わせでは、一つのノートでどの程度の記録を扱いたいかを伺い、短い記録をいくつかまとめて一つのファイルにする方法をSharpRiseから提案しました。</p>
+          <p>例えば、面談記録に「領収書は次回。担当税理士に確認」とだけ残っていたとします。当日対応した職員は支出の内容や次に聞くことを覚えていても、後で似た相談を受けた新人はメモだけでは判断に迷うかもしれません。先輩に「何が分かれば担当税理士に引き継げますか」と聞き、検索に使う言葉と確認すべき項目を書き足すと、教材にできます。</p>
+
+          <figure class="gemini-photo">
+            <img src="../img/gemini-notebook-intake-materials.webp" width="1200" height="675" alt="机の上で面談メモとチェックリストを見比べ、確認事項を書き込む手元" loading="lazy" decoding="async">
+            <figcaption>面談記録から所内教材に残す確認事項を整理する場面（AIで作成したイメージ写真）</figcaption>
+          </figure>
+
+          <figure class="gemini-diagram" id="record-example">
+            <figcaption>相談記録を所内教材に整える例</figcaption>
+            <div class="gemini-illustrated-layout gemini-record-comparison">
+              <div class="gemini-diagram-card">
+                <p class="gemini-example-label">整理前の面談メモ</p>
+                <blockquote>領収書は次回。担当税理士に確認。</blockquote>
+              </div>
+              <div class="gemini-diagram-card">
+                <p class="gemini-example-label">職員が探して使える教材</p>
+                <dl class="gemini-detail-list">
+                  <div><dt>検索に使う言葉</dt><dd>領収書が手元にない、後日提出、支払先が分からない。</dd></div>
+                  <div><dt>聞き取りと記録</dt><dd>支払日、支払先、支出の目的、手元の資料を聞く。領収書が手元にない場合と紛失した場合を区別し、分からない項目は未確認とする。</dd></div>
+                  <div><dt>引き継ぎ先と根拠</dt><dd>担当税理士へ引き継ぐ。根拠は所内手順書「初回受付」第2項。</dd></div>
+                </dl>
+              </div>
+            </div>
+          </figure>
+
+          <p>一つのファイルにまとめるときは、相談ごとに見出しを付け、どの相談で何を確かめたかが分かるようにします。試行で複数の相談の内容が混ざる場合は、見出しや記録の分け方を見直します。参照先に正式な手順書を残しておけば、先輩が不在の日も、新人が次に何を聞き、どこから担当税理士に相談するかを確かめられます。</p>
+
+          <figure class="gemini-diagram" id="design-flow">
+            <figcaption>初回相談の聞き取りを支える流れ（例）</figcaption>
+            <img class="gemini-illustration" src="../img/gemini-notebook-design-flow.webp" width="1440" height="490" alt="" fetchpriority="low" decoding="async">
+            <ol class="gemini-steps gemini-design-steps" role="list">
+              <li>
+                <strong>教材を登録する</strong>
+                <span>承認済みの手順書、空欄のチェックリスト、相談例</span>
+              </li>
+              <li>
+                <strong>職員が質問する</strong>
+                <span>「領収書が手元にないとき、何を聞き取り、税理士に何を伝える？」</span>
+              </li>
+              <li>
+                <strong>引用で根拠を確かめる</strong>
+                <span>引用先の手順を確認し、聞き取った内容と未確認事項を担当税理士に引き継ぐ</span>
+              </li>
+            </ol>
+          </figure>
+
+          <h3 id="intake-example">教材を使って質問から引き継ぎまで試す</h3>
+          <p>承認済みの所内手順書、空欄のチェックリスト、練習用の相談例を一つのノートに入れます。以下は、手順書の抜粋から引き継ぎメモまでを示した説明用のサンプルです。過去のやり取りを教材にする場合は、顧客を特定できる情報を除き、そのときの対応が当てはまる条件と、税理士に引き継ぐ基準を残します。</p>
+          <dl class="gemini-detail-list gemini-practice">
+            <div>
+              <dt>所内手順書「初回受付」第2項（例）</dt>
+              <dd>支出について相談を受けたら、支払日、支払先、支出の目的、手元にある資料を確認する。分からない項目は未確認と記録し、担当税理士へ引き継ぐ。</dd>
+            </div>
+            <div>
+              <dt>職員が入力する質問例</dt>
+              <dd>「支出について初めて相談を受けました。領収書は手元にないそうです。所内手順書に沿って、今聞くことと担当税理士に引き継ぐことを分け、根拠の箇所も示してください」</dd>
+            </div>
+            <div>
+              <dt>回答例</dt>
+              <dd>
+                <p><strong>聞き取ること</strong><br>いつ、どこに、何のために支払いましたか。領収書以外に、お手元で確認できる資料はありますか。</p>
+                <p><strong>担当税理士へ引き継ぐこと</strong><br>聞き取った内容と未確認の項目を分けて記録します。領収書は相談時点で手元にないと伝えます。</p>
+                <p><strong>引用元</strong><br>所内手順書「初回受付」第2項。</p>
+              </dd>
+            </div>
+            <div>
+              <dt>引き継ぎメモの記入例</dt>
+              <dd>
+                <p>お客様から「先週、仕事用の備品を買いました。お店の名前は確認して折り返します」と返事があったとします。</p>
+                <blockquote>ご本人によると、先週、仕事用の備品を購入。正確な支払日と支払先は未確認。支払先はご本人から折り返し予定。領収書は相談時点で手元になく、ほかの資料の有無も未確認。経費に該当するかは担当税理士に確認のうえ回答する。</blockquote>
+              </dd>
+            </div>
+            <div>
+              <dt>先輩職員が確認すること</dt>
+              <dd>回答の引用を第2項と照らし合わせます。メモでは、正確な支払日と支払先が未確認のまま残っているか、領収書は手元にないと記録されているかを確認します。担当税理士が、聞き取り済みの情報と次に確認することを区別できるところまでを試します。</dd>
+            </div>
+          </dl>
+
+          <h3>会員制の法令・実務資料を取り込む前に確認する</h3>
+          <p>機能確認表では、会員制の法令データベースや実務Q&amp;Aも検討しました。外部サービスへの取り込みと所内共有が利用規約や契約で許されているかを、最初に確認します。ウェブページからの取り込みはHTMLの本文が対象で、有料会員に閲覧が限られるページなどは対象外です。取り込みや共有の許可を確認できない資料は、所内の手順書に元サービスへのリンクと検索手順を記載し、本文は契約先のサービスで確認します。 <a href="https://support.google.com/gemininotebook/answer/16215270?hl=ja">Googleのソース取り込み条件</a>・<a href="https://support.google.com/gemininotebook/answer/16206563?hl=ja">Googleの共有と著作権の案内</a></p>
+        </section>
+
+        <section aria-labelledby="access">
+          <h2 id="access">共有設計｜資料を見られる人と、変更できる人を決める</h2>
+          <p>この案件で話題になった閲覧と編集の役割は、元資料を管理する役割、事務所全体の外部共有ルールを管理する役割とも関係します。例えば、職員からノートブックの内容に誤りの指摘があったときは、資料担当が原本を直し、ノートの担当が反映状況を確かめる運用にすると、版の管理を続けやすくなります。</p>
+
+          <figure class="gemini-diagram" id="sharing-map">
+            <figcaption>共有前に確認する場所と担当者</figcaption>
+            <div class="gemini-illustrated-layout gemini-sharing-layout">
+              <img class="gemini-illustration" src="../img/gemini-notebook-sharing-flow.webp" width="960" height="640" alt="" fetchpriority="low" decoding="async">
+              <dl class="gemini-detail-list">
+                <div>
+                  <dt>Googleドライブの元資料</dt>
+                  <dd>資料担当が原本を更新し、変更を職員に伝える。原本を閲覧できる人も確認する。</dd>
+                </div>
+                <div>
+                  <dt>Gemini Notebookの共有</dt>
+                  <dd>閲覧者は質問し、共有されたソースや引用を確認する。編集者にはソースの追加・削除や再共有の権限がある。登録する資料は所内で承認を取る運用とする。</dd>
+                </div>
+                <div>
+                  <dt>Workspace管理コンソール</dt>
+                  <dd>管理者が外部共有・一般公開の可否を設定し、職員の入退職時に権限を見直す。</dd>
+                </div>
+              </dl>
+            </div>
+            <p class="gemini-diagram-note"><strong>資料を書き出す場合</strong> 保存先のファイルでも共有権限を確認</p>
+          </figure>
+
+          <p>チャットビューのリンクで共有した場合も、閲覧者がノート内のソースにアクセスできる場合があります。Googleドライブから取り込んだ資料については、元ファイルが削除されたり、利用者がそのファイルへのアクセス権を失ったりした場合、ノート内での参照にも影響します。利用予定の職員ごとに、原本とノートブックの両方で見える内容を確認します。 <a href="https://support.google.com/gemininotebook/answer/16206563?hl=ja">Googleのノートブック共有ガイド</a>・<a href="https://support.google.com/gemininotebook/answer/16215270?hl=ja">Googleドライブのソースの取り扱い</a></p>
+
+          <h3>利用前のアクセス制限と、利用後に残る記録を確認する</h3>
+          <p>SharpRiseは、事務所が認めた端末や場所から使いたいという要望を受け、機能確認表でアプリとブラウザの利用条件を別の項目にしました。例えば管理対象のスマートフォンにアプリの利用を絞る場合も、私物のパソコンからブラウザで開く経路を確認する必要があります。</p>
+          <dl class="gemini-detail-list gemini-practice">
+            <div>
+              <dt>教材の共有を所内に絞りたい</dt>
+              <dd>管理画面では、組織外への共有を禁止する、指定ドメインに限る、外部全般に許可する、という設定を選べます。一般公開の許可も別途確認します。所内教材の試行なら、組織外共有をオフにして対象職員から始める方法があります。 <a href="https://knowledge.workspace.google.com/admin/generative-ai/gemini-notebook/manage-gemini-notebook-sharing-settings">Googleの外部共有の管理ガイド</a></dd>
+            </div>
+            <div>
+              <dt>使える端末や接続元を制限したい</dt>
+              <dd>コンテキストアウェア アクセスはEnterprise StandardやEnterprise Plusなどが対象です。導入手順書で例示したBusiness Standard単体は対象外です。Gemini Notebookで使える警告モードはブラウザ版に限られます。利用をブロックしたい場合は、実際の端末と利用経路で必要な制限がかかるかを確かめます。 <a href="https://knowledge.workspace.google.com/admin/security/create-context-aware-access-policies">Googleの対応エディションとアプリ別の仕様</a></dd>
+            </div>
+            <div>
+              <dt>誰がノートブックの共有権限を変えたか確かめたい</dt>
+              <dd>Gemini Notebookのログには、共有権限の変更などが記録されます。利用中のプランと管理者権限を確認し、必要な操作を誰が検索できるかを決めます。 <a href="https://knowledge.workspace.google.com/admin/reports/gemini-notebook-log-events?hl=ja">GoogleのGemini Notebookのログ項目</a></dd>
+            </div>
+          </dl>
+          <p>先に利用時の制限と事後に確認したい操作を整理すると、必要な機能と契約費用を照らし合わせて判断できます。</p>
+
+          <h3>入力する資料と、出力したファイルにも共有ルールを設ける</h3>
+          <p>Googleは、Gemini NotebookをWorkspaceのコアサービスとして利用する場合、アップロードした資料、質問、回答は人によるレビューや生成AIモデルの学習の対象外と案内しています。Googleドライブから取り込んだ資料のコピーはGemini Notebook側に保存され、Workspaceのデータ損失防止（DLP）との統合は現時点で対象外です。契約中のエディションで適用されるデータ保護条件と、取り込んでよい資料の範囲を確認します。 <a href="https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub">Google Workspace Privacy Hub</a></p>
+          <p>税理士事務所では、最初に練習用の相談例や空欄の帳票を使えば、顧客を特定できる情報を含めずに用途と権限を確認できます。顧客資料まで扱う場合は、守秘義務や個人情報の利用目的に加え、取り込んだ資料の保管先と閲覧できる人を確認します。 <a href="https://www.nichizeiren.or.jp/cpta/system/">日税連の税理士制度の解説</a>・<a href="https://www.nichizeiren.or.jp/2026/09/">日税連のAI・クラウド活用ガイドライン策定告知</a>・<a href="https://www.ppc.go.jp/all_fad_index/fad2-3-3-q1/">個人情報保護委員会のFAQ</a></p>
+          <p>生成したFAQやまとめをGoogleドキュメントやスプレッドシートに書き出した場合は、保存先のファイルに共有権限を設定します。書き出したファイルの編集は元のノートブックに同期されないため、正式な手順は原本で管理し、配布物には作成日と見直し担当を記録しておくと、どの版を参照すべきか分かります。 <a href="https://support.google.com/gemininotebook/answer/16206563?hl=ja">Googleの書き出しと共有権限の案内</a></p>
+
+          <h3 id="workspace-plans">監査ログと送信前の警告からGoogle Workspaceのプランを選ぶ</h3>
+          <p>SharpRiseでは、管理者が何を後から確認したいか、職員にどの場面で注意を促したいかを伺います。お客様がご利用中のプランと導入候補の仕様を当社で確認し、ご要望に応じて、使える機能、必要な管理者権限と設定、プラン変更が必要な項目を比較表にしてご提示できます。</p>
+
+          <figure class="gemini-photo" id="workspace-plan-photo">
+            <img src="../img/gemini-notebook-workspace-plan-review.webp" width="1200" height="675" alt="ノートパソコンの画面とチェックリストを見ながら設定項目を確認する二人" loading="lazy" decoding="async">
+            <figcaption>管理者が確認するログや、送信前に警告を出す条件をすり合わせる場面（AIで作成したイメージ写真）</figcaption>
+          </figure>
+
+          <dl class="gemini-detail-list gemini-practice">
+            <div>
+              <dt>職員のログイン記録を管理者が確認する</dt>
+              <dd>ドメイン確認済みのBusiness Standardでは、「監査と調査」の権限を持つ管理者が、職員のGoogle Workspaceアカウントのログイン記録を検索できます。例えば、不審なログインについて相談を受けた際に、対象の職員や日時で絞り込めます。 <a href="https://knowledge.workspace.google.com/admin/reports/user-log-events?hl=ja">Googleのユーザーログの案内</a></dd>
+            </div>
+            <div>
+              <dt>機密情報を含むメールに送信前の警告を出す</dt>
+              <dd>Enterprise StandardやEnterprise Plusでは、管理者がGmailのデータ損失防止（DLP）ルールを設定できます。ウェブ版やモバイル版のGmailで、本文や添付ファイルから条件に合う情報が検出されると、メールが送信される前に職員へ警告を表示できます。送信自体を止める必要があれば、ブロックするルールを検討します。 <a href="https://knowledge.workspace.google.com/admin/security/prevent-data-leaks-in-email-and-attachments-gmail-dlp?hl=ja">GoogleのGmail向けDLPの対応プランと設定</a></dd>
+            </div>
+          </dl>
+          <p>Google公式の比較表は、<a href="#workspace-plan-references">参考資料のGoogle Workspaceプラン比較</a>に掲載しています。</p>
+        </section>
+
+        <section aria-labelledby="setup">
+          <h2 id="setup">初期構築｜SharpRiseが支援範囲に含めたこと</h2>
+          <p>初期構築には、独自ドメインの取得手続きとDNSの基本設定、Google WorkspaceとGemini Notebookの利用開始設定、職員向けの利用説明を含めました。ドメイン費用は事務所が負担し、SharpRiseが取得の手続きを代行する分担です。</p>
+
+          <h3>独自ドメインの準備とメールの切り替え時期を確認する</h3>
+          <p>事務所から構築当日までに用意するものを聞かれたため、SharpRiseは独自ドメインが取得済みの場合と、これから取得する場合の2通りで手順書を作成しました。取得済みで、そのドメインでのメール運用がこれからの場合は、DNS設定を変更できる担当者と、利用する職員の氏名・希望メールアドレスを確認します。新規取得の場合は、希望するドメイン名と更新担当を決めてからWorkspaceの設定に進みます。</p>
+
+          <figure class="gemini-diagram" id="domain-map">
+            <figcaption>独自ドメインの有無で変わる導入準備</figcaption>
+            <div class="gemini-illustrated-layout">
+              <img class="gemini-illustration" src="../img/gemini-notebook-setup-flow.webp" width="960" height="640" alt="" fetchpriority="low" decoding="async">
+              <div>
+                <dl class="gemini-domain-branches">
+                  <div class="gemini-diagram-card">
+                    <dt>取得済み</dt>
+                    <dd>管理者とDNS設定を確認</dd>
+                  </div>
+                  <div class="gemini-diagram-card">
+                    <dt>未取得</dt>
+                    <dd>取得と更新担当の決定</dd>
+                  </div>
+                </dl>
+                <div class="gemini-diagram-card gemini-domain-common">
+                  <strong>Google Workspaceを設定</strong>
+                  <span>ドメインの所有権を確認し、職員のアカウントを準備</span>
+                </div>
+              </div>
+            </div>
+            <p class="gemini-diagram-note"><strong>Gmailへ切り替える場合</strong> 受信先を設定する日と送受信テストを別途計画</p>
+          </figure>
+
+          <p>手順書には、Gmailの有効化後に、事務所の外へ送れるかと外から受け取れるかを両方向でテストする手順を入れました。すでに業務用メールが稼働している場合は、Workspaceの利用開始と、受信先を指定するMXレコードの切り替えを別々に計画できます。現行メールと併用する期間、過去メールを移す範囲も先に確認します。 <a href="https://knowledge.workspace.google.com/admin/getting-started/google-workspace-setup-faq?hl=ja">Google Workspaceの設定に関するよくある質問</a></p>
+
+          <h3>この案件で定めた初期構築の支援範囲</h3>
+          <ol class="gemini-steps gemini-support-steps" role="list">
+            <li>
+              <strong>Google Workspaceの利用環境を準備</strong>
+              <span>事務所用の環境を作成し、対象3名のユーザー設定、グループ作成、ライセンスの割り当て、セキュリティの初期設定を行う。</span>
+            </li>
+            <li>
+              <strong>Gemini Notebookの利用と共有を設定</strong>
+              <span>利用権限とノートブックの共有を設定し、用途に合わせたひな型を最大5件用意する。</span>
+            </li>
+            <li>
+              <strong>引き継ぎと利用説明</strong>
+              <span>設定内容とユーザー・グループの一覧、基本操作メモを提示し、利用説明を1回60分で行う。</span>
+            </li>
+          </ol>
+
+          <h3 id="notebook-templates">誰が使い、誰が更新するかでノートを分ける（構成例）</h3>
+          <p>ひな型に入れる資料を選ぶ際は、同じ職員に見せてよいか、同じ担当者が更新するかを確認します。初回相談の受付と新人教育に使う場合は、例えば次のように分けられます。</p>
+          <dl class="gemini-detail-list gemini-practice">
+            <div>
+              <dt>初回受付の手順</dt>
+              <dd>受付担当者向け。承認済みの手順書と空欄の受付票を登録し、普段の聞き取りに使います。</dd>
+            </div>
+            <div>
+              <dt>新人向けの演習</dt>
+              <dd>新人と教育担当者向け。練習用の相談文、聞き取り例、引き継ぎメモの記入例を登録します。回答の引用元を確かめ、最後に税理士へ渡すメモまで作ります。</dd>
+            </div>
+            <div>
+              <dt>教材の見直し</dt>
+              <dd>承認・改訂担当者向け。職員から寄せられた疑問と手順の改訂案を集め、採用する案と適用日を検討します。</dd>
+            </div>
+          </dl>
+          <p>例えば、領収書を後日受け取る場合の連絡方法を変える案が出たら、改訂を担当する人が検討し、適用日を決めて正式な手順書に反映します。次に、日常の受付で参照する手順と新人向けの演習で使う見本を見直します。更新する人と適用日がそろっていれば、職員はいつから新しい方法を使うかを確かめられます。</p>
+
+          <p>設定内容の一覧は、事務所が後から設定を見直すときの基準になります。ユーザー・グループの一覧には原則としてパスワードを載せず、認証・復旧手段は事務所側が管理します。SharpRiseが初期構築に必要な管理権限を預かる場合は、作業に必要な範囲に絞り、完了後は原則として返還または削除する取り決めです。</p>
+          <p>この契約では、検収後の所定期間に判明したSharpRiseの設定ミスなど、自社に起因する不具合の無償是正も定めました。職員の追加、日々の資料投入、既存メールの移行、継続保守は必要に応じて別途相談する範囲です。</p>
+        </section>
+
+        <section aria-labelledby="pilot">
+          <h2 id="pilot">導入を広げる前に、少人数で確かめること</h2>
+          <p>小規模に試すなら、日常よくある質問と例外を合わせて3〜5件ほど用意し、いつもの資料の探し方とGemini Notebookを使う方法を同じ質問で比べます。正式な手順書の該当箇所にたどり着くまでの時間と、担当税理士に渡す情報をそろえられたかを記録します。</p>
+          <ol class="gemini-checks">
+            <li><strong>通常の対応</strong>。<a href="#intake-example">初回相談の例</a>を使い、領収書が手元にない場合の聞き取り事項と引き継ぐ情報を質問する。手順書の該当箇所にたどり着くまでの時間を記録する。</li>
+            <li><strong>資料にない例外</strong>。根拠を特定できない質問では、職員が上席や担当税理士に確認する流れを試す。</li>
+            <li><strong>改訂後の確認</strong>。教材の手順を修正して同じ質問をし、回答の引用先が最新版か確かめる。Googleドライブから追加したソースは自動同期の対象で、作成済みのレポートやスライドは生成時点の内容で残るため、配布物も見直す。 <a href="https://support.google.com/gemininotebook/answer/16215270?hl=ja">Googleのソース更新ガイド</a></li>
+            <li><strong>権限の確認</strong>。閲覧者と編集者で操作できる範囲を確認し、共有対象外のテスト用アカウントでもアクセスを試す。</li>
+          </ol>
+          <h3>答えに迷ったとき、何を直すか</h3>
+          <p>例えば「領収書はいつまでに提出してもらいますか」と質問します。掲載した手順書の例には提出期限の定めがありません。職員が期限を未確認と記録し、担当税理士に確認できれば、例外時の引き継ぎはできています。</p>
+          <p>試行結果には、根拠にたどり着けた件数と、確認や修正が必要だった件数を残します。迷った場面では、職員が最後に見た資料と、どの判断で止まったかも記録します。手順書に決まりがあるのに見つからなければ、見出しや検索に使う言葉を見直します。先輩によって案内する期限が違うなら、一律の期限を設けるか、案件ごとに税理士へ相談するかを事務所内で決め、手順書に反映します。</p>
+          <p>修正後は同じ質問でもう一度試し、職員が引用元を見て次の行動を選べるかを確認します。資料の更新担当と確認先が決まり、共有対象外の人から開けない設定も確認できた業務から、利用者を増やします。</p>
+        </section>
+
+        <section class="gemini-contact" aria-labelledby="contact">
+          <h2 id="contact">北陸・富山で生成AIの導入や業務改善をご相談の方へ</h2>
+          <p>SharpRiseは富山を拠点に、北陸の事業者の生成AI導入と業務改善を支援しています。まずは現場で繰り返される質問や、担当者しか場所を知らない資料を伺い、どの業務で試すか、導入に必要な設定や運用を一緒に整理します。<a href="#workspace-plans">Google Workspaceのプラン比較</a>から、初期構築や職員向けの利用説明までご相談いただけます。</p>
+          <p>ご相談の際は、「新人が初回相談で何を聞けばよいか、毎回先輩に確認している」など、よくある場面を一つお聞かせください。いま参照している資料の種類、利用予定の職員、必要な共有範囲が分かると、最初に試す範囲を具体化できます。相談内容は、顧客を特定できない形でお知らせください。</p>
+          <div class="gemini-contact-links">
+            <a href="../inquiry/inquiry_top.html">生成AI導入・業務改善について相談する</a>
+            <a href="../business/business_consult.html">業務改善コンサルティングの詳細</a>
+          </div>
+        </section>
+
+        <section class="gemini-references" aria-labelledby="references">
+          <h2 id="references">参考資料</h2>
+          <p><a href="https://kumamotocity-dx.jp/dx-case/%E3%80%90%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%E4%BA%8B%E6%A5%AD%E4%BA%8B%E4%BE%8B%EF%BD%9C%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99%E3%83%BB%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3/">熊本市中小企業DXポータル「生成AI活用とデータ標準化による業務効率化」</a>。面談の要点を抽出し、質問事項を一覧にした別業種の公開事例です。</p>
+          <h3 id="workspace-plan-references">Google Workspaceの公式プラン比較</h3>
+          <ul>
+            <li>Starter・Standard・Plusの違い。ログを確認できる範囲は「ユーザーと管理者のアクティビティに関するログイベント」の表で確認できます。 <a href="https://knowledge.workspace.google.com/admin/getting-started/editions/compare-business-editions?hl=ja">Google公式のBusinessエディション比較表</a></li>
+            <li>Enterprise StandardとEnterprise Plusの違い。送信前の警告に使うDLPは「メールのセキュリティとコンプライアンス」の表で確認できます。 <a href="https://knowledge.workspace.google.com/admin/getting-started/editions/compare-enterprise-editions?hl=ja">Google公式のEnterpriseエディション比較表</a></li>
+          </ul>
+          <p class="gemini-verification"><small>本事例は、打ち合わせ記録、当社作成の資料、初期構築の契約内容をもとに匿名で紹介しています。教材、回答、引き継ぎメモ、ノートの構成、試行手順は説明用の例です。製品名と仕様は2026年12月16日時点のものです。</small></p>
+        </section>
+      </div>
+
+      <footer class="c-articleFooter">
+        <section class="c-socialShare" aria-labelledby="article-share-heading">
+          <p class="c-socialShare_title" id="article-share-heading">この記事をシェアする：</p>
+          <ul class="c-socialShare_list">
+            <li class="c-socialShare_item">
+              <a href="https://x.com/intent/tweet?url=https%3A%2F%2Fsharprise.jp%2Fnews%2Fgemini-notebook-case.html" id="share-twitter" target="_blank" rel="noopener noreferrer" class="c-socialShare_link c-socialShare_link--twitter">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path d="M22.46,6c-0.77,0.35-1.6,0.58-2.46,0.69c0.88-0.53,1.56-1.37,1.88-2.38c-0.83,0.5-1.75,0.85-2.72,1.05C18.37,4.5,17.26,4,16,4c-2.35,0-4.27,1.92-4.27,4.29c0,0.34,0.04,0.67,0.11,0.98C8.28,9.09,5.11,7.38,3,4.79c-0.37,0.63-0.58,1.37-0.58,2.15c0,1.49,0.75,2.81,1.91,3.56c-0.71,0-1.37-0.2-1.95-0.5c0,0.02,0,0.03,0,0.05c0,2.08,1.48,3.82,3.44,4.21c-0.36,0.1-0.74,0.15-1.13,0.15c-0.27,0-0.54-0.03-0.8-0.08c0.54,1.69,2.11,2.95,4,2.98c-1.46,1.16-3.31,1.84-5.33,1.84c-0.34,0-0.68-0.02-1.02-0.06C3.44,20.29,5.7,21,8.12,21C16,21,20.33,14.46,20.33,8.79c0-0.19,0-0.37-0.01-0.56C21.22,7.78,21.9,6.96,22.46,6z" fill="currentColor"></path></svg>
+                <span class="c-socialShare_text">X（Twitter）</span>
+              </a>
+            </li>
+            <li class="c-socialShare_item">
+              <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fsharprise.jp%2Fnews%2Fgemini-notebook-case.html" id="share-facebook" target="_blank" rel="noopener noreferrer" class="c-socialShare_link c-socialShare_link--facebook">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path d="M20.9,2H3.1C2.5,2,2,2.5,2,3.1v17.8C2,21.5,2.5,22,3.1,22h9.58v-7.75h-2.6v-3h2.6V9c0-2.57,1.57-3.97,3.87-3.97c1.1,0,2.04,0.08,2.32,0.12v2.68l-1.59,0c-1.25,0-1.48,0.59-1.48,1.46v1.91h2.97l-0.39,3h-2.58V22h5.05c0.6,0,1.1-0.5,1.1-1.1V3.1C22,2.5,21.5,2,20.9,2z" fill="currentColor"></path></svg>
+                <span class="c-socialShare_text">Facebook</span>
+              </a>
+            </li>
+            <li class="c-socialShare_item">
+              <a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fsharprise.jp%2Fnews%2Fgemini-notebook-case.html" id="share-line" target="_blank" rel="noopener noreferrer" class="c-socialShare_link c-socialShare_link--line">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path d="M19.11,17.205c-0.372,0-0.713-0.144-0.969-0.404c-0.256-0.26-0.4-0.607-0.4-0.979c0-0.371,0.145-0.718,0.4-0.979c0.257-0.26,0.597-0.404,0.969-0.404s0.713,0.144,0.97,0.404c0.255,0.26,0.399,0.608,0.399,0.979c0,0.372-0.144,0.719-0.399,0.979C19.823,17.061,19.482,17.205,19.11,17.205 M12,2C6.486,2,2,5.589,2,10c0,2.908,1.898,5.515,5.153,6.923c0.425,0.188,0.95,0.468,1.076,1.095c0.103,0.578,0.045,1.148-0.011,1.597c-0.068,0.502-0.355,1.958,1.724,1.064c2.082-0.894,11.158-6.56,12.576-11.096C21.896,5.588,17.411,2,12,2 M6.412,10.925c0-1.699,1.377-3.078,3.078-3.078s3.078,1.379,3.078,3.078s-1.377,3.077-3.078,3.077S6.412,12.624,6.412,10.925 M13.188,14.002c-0.371,0-0.713-0.144-0.969-0.404c-0.256-0.26-0.399-0.607-0.399-0.979c0-0.371,0.144-0.718,0.399-0.978c0.256-0.261,0.598-0.405,0.969-0.405c0.372,0,0.713,0.144,0.97,0.405c0.255,0.26,0.399,0.607,0.399,0.978c0,0.372-0.144,0.719-0.399,0.979C13.901,13.858,13.56,14.002,13.188,14.002 M16.132,13.428h-2.566c-0.173,0-0.313-0.141-0.313-0.316v-0.319c0-0.174,0.141-0.315,0.313-0.315h2.566c0.174,0,0.314,0.142,0.314,0.315v0.319C16.446,13.287,16.307,13.428,16.132,13.428 M8.454,13.568c-0.172,0-0.312-0.14-0.312-0.315v-0.319c0-0.074,0.025-0.142,0.067-0.2l1.962-2.785L8.483,7.522c-0.043-0.056-0.068-0.126-0.068-0.2V7.002c0-0.174,0.14-0.316,0.312-0.316h1.924c0.172,0,0.312,0.142,0.312,0.316v0.319c0,0.075-0.026,0.145-0.07,0.201l-1.411,1.813L10.87,11.23c0.044,0.057,0.07,0.125,0.07,0.201v0.319c0,0.175-0.141,0.315-0.312,0.315L8.454,13.568z" fill="currentColor"></path></svg>
+                <span class="c-socialShare_text">LINE</span>
+              </a>
+            </li>
+            <li class="c-socialShare_item">
+              <button type="button" id="bookmark-page" class="c-socialShare_link c-socialShare_link--bookmark">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                  <path d="M17,3H7C5.9,3,5,3.9,5,5v16l7-3l7,3V5C19,3.9,18.1,3,17,3z M17,18l-5-2.2L7,18V5h10V18z" fill="currentColor"></path>
+                </svg>
+                <span class="c-socialShare_text">ブックマーク</span>
+              </button>
+            </li>
+            <li class="c-socialShare_item">
+              <button type="button" id="copy-link" class="c-socialShare_link c-socialShare_link--copy">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                  <path d="M3.9,12c0-1.71,1.39-3.1,3.1-3.1h4V7H7c-2.76,0-5,2.24-5,5s2.24,5,5,5h4v-1.9H7C5.29,15.1,3.9,13.71,3.9,12z M8,13h8v-2H8V13z M17,7h-4v1.9h4c1.71,0,3.1,1.39,3.1,3.1s-1.39,3.1-3.1,3.1h-4V17h4c2.76,0,5-2.24,5-5S19.76,7,17,7z" fill="currentColor"></path>
+                </svg>
+                <span class="c-socialShare_text">リンクコピー</span>
+              </button>
+            </li>
+          </ul>
+          <p class="c-copy-feedback" id="copy-link-status" role="status"></p>
+        </section>
+        <p class="c-articleTags">タグ：Gemini Notebook、Google Workspace、生成AI導入支援、所内ナレッジ共有、業務改善コンサルティング、北陸・富山</p>
+      </footer>
+    </article>
+
+    <aside class="sidebar right-sidebar gemini-archive" aria-labelledby="gemini-archive-heading">
+      <h2 id="gemini-archive-heading">バックナンバー</h2>
+      <ul data-article-archive>
+        <li><a href="generative-ai-pricing.html">ChatGPTの料金・利用上限が変わるとき、企業が確認したい3つのこと</a><time datetime="2026-12-09">2026年12月9日</time></li>
+        <li><a href="procurement-dx-case.html">購買業務の効率化事例｜現場ヒアリングから始めた購買管理システム開発</a><time datetime="2026-12-07">2026年12月7日</time></li>
+        <li><a href="voice_y_hospital.html">北陸・石川県の法人向けDX研修事例｜生成AIとExcelで業務改善</a><time datetime="2026-08-16">2026年8月16日</time></li>
+      </ul>
+      <a class="gemini-archive-link" href="news.html">ニュース記事一覧を見る</a>
+    </aside>
+  </main>
+
+  <footer class="l-footer">
+    <div class="s-footContent">
+      <nav class="c-footSitemap" aria-label="フッターナビゲーション">
+        <p class="c-footLogo"><a href="../"><img src="../img/Logo2.png" alt="シャープライズのホーム"></a></p>
+        <section>
+          <h3>会社について</h3>
+          <ul>
+            <li><a href="../company/company.html">会社概要</a></li>
+            <li><a href="../business/business.html">事業内容</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>お問い合わせ</h3>
+          <ul>
+            <li><a href="../inquiry/inquiry_top.html">業務コンサルティング事業</a></li>
+            <li><a href="../inquiry/inquiry_iotskill.html">スキルアップ研修事業</a></li>
+            <li><a href="../inquiry/inquiry_iotsolution.html">自社開発事業</a></li>
+            <li><a href="../privacypolicy/privacypolicy.html">プライバシーポリシー</a></li>
+          </ul>
+        </section>
+      </nav>
+      <div class="c-footMeta"><p class="c-footMeta_copy"><small>&copy;2024 sharprise</small></p></div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

@@ -2,7 +2,7 @@
   const source = new URL('articles.json', document.currentScript.src);
   const homeList = document.getElementById('news-list');
   const newsIndex = document.getElementById('article-list');
-  const archive = document.getElementById('procurement-back-issues');
+  const archive = document.querySelector('[data-article-archive]') ?? document.getElementById('procurement-back-issues');
   const dateFormat = new Intl.DateTimeFormat('ja-JP', { dateStyle: 'long', timeZone: 'Asia/Tokyo' });
 
   function setDate(time, date) {

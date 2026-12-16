@@ -1,5 +1,16 @@
 [
   {
+    "title": "税理士事務所のGemini Notebook導入支援事例｜所内の知識共有からセキュリティ設計まで",
+    "date": "2026-12-16",
+    "link": "/news/gemini-notebook-case.html",
+    "image": {
+      "src": "/img/gemini-notebook-consultation.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "summary": "税理士事務所のGemini Notebook導入支援事例。既存資料の移行負担、端末とブラウザの利用制限、共有・監査の要件を整理し、SharpRiseが受託した初期構築と引き継ぎの範囲を紹介します。"
+  },
+  {
     "title": "ChatGPTの料金・利用上限が変わるとき、企業が確認したい3つのこと",
     "date": "2026-12-09",
     "link": "/news/generative-ai-pricing.html",
