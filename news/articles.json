@@ -1,5 +1,16 @@
 [
   {
+    "title": "建設業のDXコンサルティング事例｜勤怠・工数管理アプリの開発と請求書出力の設計",
+    "date": "2026-12-17",
+    "link": "/news/construction-dx-consulting.html",
+    "image": {
+      "src": "/img/construction-dx-consulting.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "summary": "建設業のDXコンサルティング事例。スマホでの勤怠入力や現場別の工数集計で確認した動作と、取引先指定の請求書を出力するための設計を紹介します。"
+  },
+  {
     "title": "税理士事務所のGemini Notebook導入支援事例｜所内の知識共有からセキュリティ設計まで",
     "date": "2026-12-16",
     "link": "/news/gemini-notebook-case.html",

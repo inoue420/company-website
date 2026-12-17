@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>建設業のDXコンサルティング事例｜勤怠・工数管理アプリの開発と請求書出力の設計 | シャープライズ</title>
+  <meta name="description" content="建設業のDXコンサルティング事例。スマホでの勤怠入力や現場別の工数集計で確認した動作と、取引先指定の請求書を出力するための設計を紹介します。">
+  <link rel="canonical" href="https://sharprise.jp/news/construction-dx-consulting.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SharpRise">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="建設業のDXコンサルティング事例｜勤怠・工数管理アプリの開発と請求書出力の設計">
+  <meta property="og:description" content="建設業のDXコンサルティング事例。スマホでの勤怠入力や現場別の工数集計で確認した動作と、取引先指定の請求書を出力するための設計を紹介します。">
+  <meta property="og:url" content="https://sharprise.jp/news/construction-dx-consulting.html">
+  <meta property="og:image" content="https://sharprise.jp/img/construction-dx-consulting.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="建設現場の事務所脇で、ヘルメットを着けた二人がスマートフォンを確認するイメージ">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="../img/Logo2.png">
+  <link rel="stylesheet" href="../reset.css">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="construction-dx-consulting.css">
+  <link rel="stylesheet" href="article-headings.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@600&amp;display=swap">
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+  <script defer src="../style.js"></script>
+  <script defer src="article-list.js"></script>
+  <script defer src="article-sharing.js"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P5JNF2RSVK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-P5JNF2RSVK');
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://sharprise.jp/#organization",
+        "name": "合同会社SharpRise",
+        "alternateName": "シャープライズ",
+        "url": "https://sharprise.jp/company/company.html",
+        "logo": "https://sharprise.jp/img/Logo2.png"
+      },
+      {
+        "@type": "BlogPosting",
+        "@id": "https://sharprise.jp/news/construction-dx-consulting.html#article",
+        "mainEntityOfPage": "https://sharprise.jp/news/construction-dx-consulting.html",
+        "headline": "建設業のDXコンサルティング事例｜勤怠・工数管理アプリの開発と請求書出力の設計",
+        "description": "建設業のDXコンサルティング事例。スマホでの勤怠入力や現場別の工数集計で確認した動作と、取引先指定の請求書を出力するための設計を紹介します。",
+        "image": "https://sharprise.jp/img/construction-dx-consulting.jpg",
+        "datePublished": "2026-12-17",
+        "inLanguage": "ja",
+        "author": {"@id": "https://sharprise.jp/#organization"},
+        "publisher": {"@id": "https://sharprise.jp/#organization"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://sharprise.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "ニュース", "item": "https://sharprise.jp/news/news.html"},
+          {"@type": "ListItem", "position": 3, "name": "建設業のDXコンサルティング事例", "item": "https://sharprise.jp/news/construction-dx-consulting.html"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<div class="wrapper">
+  <header class="l-header">
+    <div class="s-headPrimary">
+      <p class="c-primaryLogo"><a href="../"><img src="../img/Logo2.png" alt="シャープライズのホーム"></a></p>
+      <nav class="c-globalNav" aria-label="メインナビゲーション">
+        <ul class="c-globalNav_list">
+          <li><a href="../company/company.html" class="m-globalNav_listLink u-flxAlign_c">会社概要</a></li>
+          <li>
+            <a href="../business/business.html" class="m-globalNav_listLink u-flxAlign_c">事業内容<span class="m-arrow"></span></a>
+            <ul class="m-dropMenu">
+              <li><a href="../business/business_consult.html">業務コンサルティング事業</a></li>
+              <li><a href="../business/business_skillup.html">スキルアップ研修事業</a></li>
+              <li><a href="../business/business_iotsolution.html">自社開発事業</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div class="c-navIcon"><span></span></div>
+      <div class="c-primarySub">
+        <div class="c-urgeInquiry"><a href="../inquiry/inquiry_top.html" class="m-urgeInquiry_btn">お問い合わせ</a></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="construction-case">
+    <nav class="construction-breadcrumb" aria-label="パンくずリスト">
+      <ol>
+        <li><a href="../">ホーム</a></li>
+        <li><a href="news.html">ニュース</a></li>
+        <li aria-current="page">建設業のDXコンサルティング事例</li>
+      </ol>
+    </nav>
+
+    <article class="c-article" id="article">
+      <header class="c-articleHeader">
+        <h1 class="c-articleTitle">建設業の<wbr>DXコンサルティング事例<span class="construction-title-separator">｜</span><span class="construction-title-subtitle">勤怠・工数管理アプリの開発と<wbr>請求書出力の設計</span></h1>
+        <p class="c-articleMeta"><time datetime="2026-12-17">2026年12月17日</time> 執筆 <a href="../company/company.html">合同会社SharpRise</a></p>
+      </header>
+
+      <div class="c-articleContent">
+        <p class="construction-lead">午前は現場A、午後は現場B。出勤簿には「8時間」と記録します。月末になると、現場ごとに何時間かかったか、その記録を請求の確認にどう使うかも知りたくなります。SharpRiseは、必要な情報を誰が記録し、どの段階で確かめるかを顧客と整理しました。</p>
+        <div class="construction-opening">
+          <figure class="construction-figure construction-screen">
+            <img src="../img/construction-dx-attendance-example.webp" width="840" height="765" fetchpriority="high" decoding="async" alt="出退勤履歴の再構成。架空の出勤08時00分は確定、退勤17時00分は未確定と表示されている。">
+            <figcaption>本人は履歴で承認状況を確認し、上司は一覧から承認する記録を選びます。説明会資料をもとに再構成した画面です。</figcaption>
+          </figure>
+          <aside class="construction-note" aria-label="受託開発の概要">
+            <dl class="construction-summary">
+              <div><dt>顧客が知りたかったこと</dt><dd>現場ごとに何人が入り、何時間かかったかを把握したい。</dd></div>
+              <div><dt>SharpRiseが設計したこと</dt><dd>スマホから入力した工数を案件にひも付け、請求明細を契約条件や出来高と照らし合わせる。</dd></div>
+              <div><dt>動作確認の結果</dt><dd>勤怠の修正を承認すると勤務時間と履歴が更新され、工数を訂正すると一覧と集計に反映される。</dd></div>
+            </dl>
+          </aside>
+        </div>
+        <p>本記事では、SharpRiseが受託開発した建設業向けの工数管理アプリを紹介します。請求書の編集方法は、実際の画面を見ながら顧客と確認しました。PDF・CSVでの出力は検収版仕様書に記載しています。月次の締め処理で使われた機能や、作業時間の変化は未確認です。</p>
+
+        <nav class="construction-toc" aria-label="記事の目次">
+          <p><strong>目次</strong></p>
+          <ol>
+            <li><a href="#consulting">打ち合わせで見えた、現場が欲しかった数字</a></li>
+            <li><a href="#entry">スマホで記録し、上司が確定する</a></li>
+            <li><a href="#allocation">1日2現場の工数をどう集計するか</a></li>
+            <li><a href="#billing">現場別集計を生かす請求書出力の設計</a></li>
+            <li><a href="#onboarding">初日のログインから上司の承認までを説明する</a></li>
+            <li><a href="#pilot">導入を検討する会社向け｜1現場で締め処理を1回試す</a></li>
+            <li><a href="#selection">Excel・既製アプリ・個別開発の選び方</a></li>
+            <li><a href="#questions">よくある質問</a></li>
+            <li><a href="#consultation">建設業のDXコンサルティングのご相談</a></li>
+          </ol>
+        </nav>
+
+        <section aria-labelledby="consulting">
+          <h2 id="consulting">打ち合わせで見えた、現場が欲しかった数字</h2>
+          <p>当時の打ち合わせ記録には、責任者がタブレットで現場への出勤を管理していたとあります。責任者が記録を続ける案と、本人がスマホで打刻する案を検討し、SharpRiseは本人の入力を上司が確認する流れを設計しました。</p>
+          <div class="construction-table" role="region" aria-label="出退勤を記録する役割の比較" tabindex="0">
+            <table>
+              <caption>出退勤を記録する人と確認する人</caption>
+              <thead><tr><th scope="col">打ち合わせ当時</th><th scope="col">SharpRiseが設計した運用</th></tr></thead>
+              <tbody><tr><td>責任者がタブレットで現場への出勤を管理する。</td><td>本人が出退勤を打刻し、上司が承認する。本人は履歴で承認の状況を確認できる。</td></tr></tbody>
+            </table>
+          </div>
+          <h3>なぜ、現場の工数をそのまま請求額に結び付けなかったのか</h3>
+          <p>打ち合わせで顧客が重視したのは、工事ごとに何人が入り、何時間かかったかを社内で振り返れることです。議事録には、人件費を請求額に直接連動させない方針も記されています。人数と時間は、工事にかかった手間を把握するために使います。経理が請求額を決める際は、契約金額や出来高、すでに請求した額などを照合します。そこでSharpRiseは、勤怠と工数を工事案件にひも付け、経理が案件情報を参照しながら、契約条件に沿って請求明細を確認できるように設計しました。</p>
+          <h3>既存帳票を並べると、同じ「現場」でも見ているものが違う</h3>
+          <p>案件資料には、出勤簿、資材の積込表、請求書のひな型が残っています。勤怠の担当者は出勤簿で従業員と勤務日を、資材の担当者は積込表で何をどの現場へ運んだかを確認します。請求担当者が見るのは、取引先、対象期間、契約上の明細です。三つの帳票に同じ工事名が載っていても、担当者が確かめたい項目は異なります。</p>
+          <p>例えば、現場では通称、経理では契約書上の工事名を使う場合、まず両方の名前を同じ案件に結び付けます。現場ごとに共通の案件コードを設け、入力時に案件を選べるようにすると、事務担当は締め日に表記の違いを一件ずつ照合する手間を減らせます。DXコンサルティングでは、実際の帳票を並べ、次の担当者が何を確認するために使うのかを聞くところから始めます。</p>
+          <p>クラフトバンク総研の2024年調査は、従業員5〜100名の建設工事会社の経営者・事務員・職人1,488人から回答を得ています。紙・タイムカード・Excelで勤怠を管理する割合は85％と報告されています。自社の業務を見直すときは、出勤の記録を一件選び、月末の集計までどの帳票に転記し、誰が確かめているかをたどると、手間が集中する箇所を見つけやすくなります。<a href="https://prtimes.jp/main/html/rd/p/000000025.000080019.html">クラフトバンク総研の2024年調査</a></p>
+          <figure class="construction-figure construction-diagram">
+            <picture>
+              <source media="(max-width: 600px)" srcset="../img/construction-dx-workflow-mobile.webp" width="720" height="950">
+              <img src="../img/construction-dx-workflow.webp" width="960" height="720" loading="lazy" decoding="async" alt="現場担当者が出退勤と工数を入力し、上司が確認と差戻しを行う。集計担当が現場別にまとめ、請求担当が契約・数量・出来高・既請求分を確認する。">
+            </picture>
+            <figcaption>案件の仕様をもとに、入力した情報を次の担当者がどう使うかを図解しました。</figcaption>
+          </figure>
+          <figure class="construction-figure construction-hero">
+            <img src="../img/construction-dx-consulting.jpg" width="1200" height="630" loading="lazy" decoding="async" alt="建設現場の事務所脇で、ヘルメットを着けた二人がスマートフォンを確認するイメージ">
+            <figcaption>現場で作業記録を確認する場面のイメージ。記事用に生成した写真です。</figcaption>
+          </figure>
+        </section>
+
+        <section aria-labelledby="entry">
+          <h2 id="entry">スマホで記録し、上司が確定する</h2>
+          <p>出勤・退勤の時刻は本人がスマホで記録します。作業内容や時間は、対象の案件を選んで入力する設計です。上司の承認が済むと、本人の出退勤履歴が「未確定」から「確定」に変わります。打刻できたことと、勤務記録として確認が済んだことを、本人も履歴で見分けられます。</p>
+          <h3>打刻漏れと、工数を登録した現場の誤りを直す</h3>
+          <p>退勤時に打刻を忘れた場合は、勤怠記録を修正します。勤務時刻は合っていて、午後の作業を別の現場に登録してしまった場合は、工数の登録先を直します。修正内容に確認が必要な場合は、承認者が理由を添えて差し戻し、本人が内容を直して再申請できる仕様にしました。</p>
+          <p>厚生労働省のガイドラインでは、始業・終業の時刻は、使用者が直接確認する方法や客観的な記録を基礎に把握する方法が原則です。自己申告で把握する場合にも、実態とのずれが疑われるときの調査・補正などが求められます。建設業への時間外労働の上限規制は2024年4月から適用され、一部の災害復旧・復興事業には例外があります。導入時には、スマホで時間を集める手順に加え、現場の実態と照合できる記録や、確認を担当する人も決めておきます。<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/roudouzikan/070614-2.html">厚生労働省の労働時間把握ガイドライン</a>、<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyosyu/topics/01.html">時間外労働の上限規制</a></p>
+          <h3>承認する人と、案件を見られる人を決める</h3>
+          <p>その後の打ち合わせでは、役員が従業員の勤務記録を直接承認できるようにしたい、外注として登録した作業者の記録は役員が確認したい、という要望がありました。従業員と外注では、承認を担当する人が異なることがあります。説明会では、役割に応じて閲覧できる案件を限定する方法も案内しました。</p>
+          <p>権限を設定する際は、勤務記録を承認できる人と、工事案件を閲覧できる人をそれぞれ決めます。従業員には自分の工数を登録する権限が必要で、管理者には担当する記録の一覧を確認する権限が必要です。承認する人を増やしたときは、その人が閲覧できる案件の範囲も点検します。</p>
+          <div class="construction-table" role="region" aria-label="限定公開案件の役割別表示" tabindex="0">
+            <table>
+              <caption>限定公開案件の閲覧範囲</caption>
+              <thead><tr><th scope="col">従業員</th><th scope="col">権限のある管理者</th></tr></thead>
+              <tbody><tr><td>一般ユーザーの権限では限定公開案件へのアクセスが制限される。</td><td>管理者の権限では該当する一覧を確認できる。</td></tr></tbody>
+            </table>
+          </div>
+          <p>動作確認で確かめたのは、表に示した一般ユーザーと管理者の閲覧範囲です。役員が承認する運用については、その後の打ち合わせに変更要望として記録されています。</p>
+
+          <h3>この案件で実際に確かめた3つの動作</h3>
+          <p>動作確認表では、17項目の結果が「OK」でした。そのうち、勤怠や工数の修正、案件への登録に関わる3項目を紹介します。</p>
+          <div class="construction-table" role="region" aria-label="確認した操作と結果" tabindex="0">
+            <table>
+              <caption>動作確認チェックシートの抜粋</caption>
+              <thead><tr><th scope="col">操作</th><th scope="col">確認結果</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">勤怠修正</th><td>本人が修正を申請し、管理者が承認すると、勤務時間が更新され、履歴に反映された。</td></tr>
+                <tr><th scope="row">工数の訂正</th><td>登録済みの工数を編集・削除すると、工数の一覧と集計に反映された。</td></tr>
+                <tr><th scope="row">案件への登録</th><td>対象案件を選んで工数を保存すると、その案件に工数がひも付いた。</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section aria-labelledby="allocation">
+          <h2 id="allocation">1日2現場の工数をどう集計するか</h2>
+          <p>勤怠は「いつ働いたか」、作業工数は「どの案件に何時間使ったか」を示す記録です。現場別労務費は、例えば工数に社内で定めた原価計算用の単価を掛けて算出します。出来高は、契約した工事のうちどれだけ施工が進んだか、または施工済みの部分がいくらに相当するかを表します。画面や帳票では、何を示す数字なのかが分かるように表示します。</p>
+          <figure class="construction-figure">
+            <img src="../img/construction-dx-site-plans.webp" width="1280" height="533" loading="lazy" decoding="async" alt="現場事務所の机に異なる工事図面を2枚並べて見比べる作業員">
+            <figcaption>2現場の資料を見比べる（生成画像）</figcaption>
+          </figure>
+          <h3>説明例｜勤務8時間のうち、現場作業は6時間</h3>
+          <p>ある従業員が8時に出勤し、休憩を1時間取って17時に退勤したとします。この例では、準備・移動・内勤はいずれも会社の指示による業務です。現場Aで3時間、現場Bで3時間作業し、会社での準備に30分、移動に1時間、内勤に30分かかりました。勤務8時間のうち、現場で直接作業したのは6時間です。残り2時間の内訳を記録しておけば、月末に勤怠と工数の差を確かめられます。</p>
+          <div class="construction-table" role="region" aria-label="一人が二現場を回った日の工数例" tabindex="0">
+            <table>
+              <caption>勤怠と現場工数を照合する架空の1日</caption>
+              <thead><tr><th scope="col">記録</th><th scope="col">時間</th><th scope="col">集計での扱い</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">現場Aの作業</th><td>3時間</td><td>現場Aの工数</td></tr>
+                <tr><th scope="row">現場Bの作業</th><td>3時間</td><td>現場Bの工数</td></tr>
+                <tr><th scope="row">準備・移動・内勤</th><td>2時間</td><td>この例では共通業務として記録</td></tr>
+                <tr><th scope="row">合計</th><td>8時間</td><td>08:00〜17:00から休憩1時間を控除</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>この例では、移動時間を共通業務として記録します。現場ごとの採算を見るために移動時間も工事ごとに割り振る場合は、配分の担当者と基準を先に決めます。なお、移動が労働時間に当たるかどうかは、会社の指示や移動中の拘束など、実態に沿って判断します。<a href="https://jsite.mhlw.go.jp/nagano-roudoukyoku/content/contents/kensetsu_jyougenkisei-tsuiho20250304.pdf#page=5">厚生労働省の建設業向けQ&amp;A</a></p>
+          <h3>現場Aを選ぶと、工数と資材が同じ工事につながる</h3>
+          <p>この案件では、工事を表す「プロジェクト」を工数と資材貸出の共通の登録先にしました。動作確認表では、案件を選んで工数を保存できることと、部資材をプロジェクトへ登録できることを、それぞれ確かめています。「誰が何時間作業したか」と「何を現場に貸し出したか」を、同じ工事として追える設計です。</p>
+          <figure class="construction-figure construction-evidence" aria-labelledby="project-example-caption">
+            <p class="construction-evidence-center"><strong>プロジェクト　現場A</strong></p>
+            <dl class="construction-project-records">
+              <div><dt>工数の記録</dt><dd><strong>足場の点検　<span>3時間</span></strong><small>作業内容と時間を現場Aへ登録</small></dd></div>
+              <div><dt>資材貸出の記録</dt><dd><strong>足場用の部材　<span>12点</span></strong><small>貸し出した資材を現場Aへ登録</small></dd></div>
+            </dl>
+            <figcaption id="project-example-caption">工数と資材の登録先をそろえるイメージ。作業内容・数量は架空の例です。</figcaption>
+          </figure>
+          <p>例えば、締め日に現場Bの集計が2時間少なければ、承認待ちの記録や、別の案件に登録された工数がないかを日報で調べます。集計表に手で2時間を足しても、元の記録から集計し直すと同じ結果にはなりません。締め処理を試す際は、元の記録を訂正し、再集計に反映されることまで確かめます。</p>
+          <p>集計表を設計する際は、受け取る人がその数字を何に使うかも確認します。現場責任者が翌週の人員を決めるときは、作業ごとに何人入ったかが参考になります。経営者が工事の採算を見るときは、現場別の延べ時間と社内の労務費単価を使います。同じ6時間でも、1人が6時間作業した場合と、3人が2時間ずつ作業した場合では、人員配置を考えるための情報が違います。集計結果から作業者と作業日を確認できれば、どちらの判断にも同じ記録を使えます。</p>
+        </section>
+
+        <section aria-labelledby="billing">
+          <h2 id="billing">現場別集計を生かす請求書出力の設計</h2>
+          <p>請求書の打ち合わせでは、顧客と編集画面を見ながら、元の明細からどの項目を請求書に引き継ぐかを確認しました。また、取引先ごとの指定様式を使いたい、請求書の作成を社内で完結させたい、という要望もありました。SharpRiseは、足場工事ではアプリで案件情報を呼び出して明細に使い、別部門では既存のExcelへの転記を自動化する案を示しました。部門ごとに使う帳票を確認すると、アプリに取り込む作業の範囲が見えてきます。</p>
+          <figure class="construction-figure">
+            <img src="../img/construction-dx-billing-review.webp" width="1280" height="533" loading="lazy" decoding="async" alt="建設会社の事務所で、二人の担当者が電卓を手元に置き、机に広げた書類を照合している">
+            <figcaption>請求明細と元の書類を照合する（生成画像）</figcaption>
+          </figure>
+          <p>見積書を案件にひも付けて管理する案も話し合いました。取引先から見積もりどおりの請求を求められたとき、顧客は合意済みの見積書をすぐ参照できるようにしたいと考えていました。受注前の案件も扱えるよう、SharpRiseは、人員を割り当てる前から案件情報を保存できる方法を提案しました。請求書の項目を検討したことで、見積もりの段階から案件を管理する必要があると分かりました。</p>
+          <h3>時間精算と出来高請求では、同じ工数表の使い方が変わる</h3>
+          <p><strong>時間精算の例。</strong> 現場Aの契約では、実際に作業した時間のうち、取引先が認めた時間で精算するとします。その月の対象が30時間、契約単価が1時間4,000円なら、税抜の請求額は12万円です。準備や移動など、共通業務に割り振った時間を請求に含めるかは契約で確認します。台帳では、原価計算に使う単価と取引先に請求する単価を別の欄に記録します。</p>
+          <p><strong>出来高請求の例。</strong> 現場Bは税抜100万円の請負契約で、確認済みの出来高が累計60万円、前回までに支払われた額が40万円だったとします。累計出来高に相当する額から既支払額を差し引く契約なら、今回の部分払は20万円です。現場Bの作業時間は工事原価や進捗を見直す材料にし、請求明細は契約条件に沿って確定します。国土交通省の民間建設工事標準請負契約約款（甲）にも、既支払額を差し引く部分払の例があります。実際の計算方法や請求時期は、個別の契約書で確認します。<a href="https://www.mlit.go.jp/totikensangyo/const/content/001499465.pdf#page=2">国土交通省「民間建設工事標準請負契約約款（甲）」</a></p>
+          <h3>取引先指定の請求書を一枚見ながら、元の記録を特定する</h3>
+          <p>検収版仕様書には、請求書の画面で案件、期間、品目、単価、数量、税の扱いを指定し、帳票の様式を選んでPDFやCSVで出力する設計を記載しています。例えば現場Aの明細を指定様式に載せる場合は、工数表で請求対象の時間を確かめ、単価・品目を契約書や注文書と照合します。</p>
+          <figure class="construction-figure construction-evidence" aria-labelledby="invoice-example-caption">
+            <p class="construction-invoice-heading"><strong>請求書の明細例</strong><span>税抜小計 <strong>120,000円</strong></span></p>
+            <dl class="construction-invoice-fields">
+              <div><dt>案件</dt><dd><strong>現場A</strong><small>案件台帳の工事名・工事番号と照合</small></dd></div>
+              <div><dt>対象期間</dt><dd><strong>11/1〜11/30</strong><small>取引先の締め日と対象期間を確認</small></dd></div>
+              <div><dt>品目</dt><dd><strong>足場点検作業</strong><small>注文書の明細と表記をそろえる</small></dd></div>
+              <div><dt>単価</dt><dd><strong><span>4,000円</span>／時間</strong><small>取引先と合意した契約単価を参照</small></dd></div>
+              <div><dt>数量</dt><dd><strong>30時間</strong><small>取引先が認めた精算対象時間を確認</small></dd></div>
+              <div><dt>税</dt><dd><strong>10％・<span>12,000円</span></strong><small>この例の税率と計算額。実務では税区分や端数の扱いを確認</small></dd></div>
+            </dl>
+            <figcaption id="invoice-example-caption">照合する箇所を示した架空の請求書です。実際の請求先や帳票の様式は使っていません。</figcaption>
+          </figure>
+          <p>確認や送付に使うPDFと、別のシステムに取り込むCSVでは、点検する項目が異なります。PDFでは取引先指定の項目が正しい位置に表示されるか、CSVでは取引先コードや税区分が正しく出力されるかを確認します。本件ではCSVでデータを受け渡す仕様とし、会計ソフトとの直接連携は将来の構想としました。</p>
+          <p>請求書は、案件・対象期間、品目と数量、契約単価、税と合計額の順に確かめると、どこで数字が食い違ったかを見つけやすくなります。別の月に実績が32時間あり、そのうち取引先が認めた請求対象が24時間なら、工事の実績には32時間を残し、請求明細には24時間を載せます。元の記録から転記する欄と、経理が確認して確定する欄を決めておけば、工数が修正されたときも、請求額への影響を判断しやすくなります。</p>
+          <p>適格請求書を発行する事業者は、登録番号や税率ごとの対価・消費税額など、必要な項目を帳票で確認します。また、電子メール等で請求書を送受信する運用では、取引データの保存方法も決めます。送った請求書と訂正版の扱いや、後から検索して見つけられるかまで、経理の担当者と実物を一枚使って確かめると、出力後の作業が明確になります。<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6625.htm">国税庁「適格請求書等の記載事項」</a>、<a href="https://www.nta.go.jp/law/joho-zeikaishaku/sonota/jirei/r0807denshi/01.htm">国税庁「電子帳簿保存法一問一答・電子取引関係」</a></p>
+        </section>
+
+        <section aria-labelledby="onboarding">
+          <h2 id="onboarding">初日のログインから上司の承認までを説明する</h2>
+          <p>従業員向けのログイン手順書と、本人と上司それぞれの操作を示す説明会資料を用意しました。社内では、まず少人数でインストールと入力を試し、その後に打刻と承認、請求書の出力と記載項目を順に点検する計画を立てました。</p>
+          <ol class="construction-steps">
+            <li><strong>初回ログイン。</strong> 従業員が自分の端末でアプリを開き、案内に沿ってログインします。上司には、従業員の初回ログインをサポートするよう伝えました。</li>
+            <li><strong>最初の打刻。</strong> 従業員は出退勤の画面で打刻し、自分の履歴に記録が入り、承認前は「未確定」と表示されることを確かめます。</li>
+            <li><strong>上司の確認。</strong> 上司は承認対象の一覧から本人の記録を確認します。承認後に本人の履歴が「確定」に変わるところまでを、一続きの操作として伝えました。</li>
+          </ol>
+          <p>説明資料では、日々の打刻と承認に加え、操作で困ったことや改善してほしい点を知らせてもらうよう案内しました。初日に勤務記録が確定しない場合は、本人が打刻できていないのか、上司の承認を待っているのかで対応が変わります。本人の履歴と上司の一覧を照らし合わせると、次に誰が対応すべきかを判断しやすくなります。</p>
+        </section>
+        <section aria-labelledby="pilot">
+          <h2 id="pilot">導入を検討する会社向け｜1現場で締め処理を1回試す</h2>
+          <p>まずは現場を一つ選び、従業員が入力した記録を上司が承認し、事務担当が集計するところまで試します。従来の集計結果と見比べると、足りない入力項目や、承認手順で見直す点が分かります。</p>
+          <figure class="construction-figure">
+            <img src="../img/construction-dx-pilot-session.webp" width="1280" height="533" loading="lazy" decoding="async" alt="現場事務所のテーブルを囲み、スマートフォンと紙のチェックリストで操作手順を確認する3人">
+            <figcaption>現場と事務で操作を試す（生成画像）</figcaption>
+          </figure>
+          <ol class="construction-steps">
+            <li><strong>使う帳票と担当者を決める。</strong> 入力・承認・集計を誰が担当するかを決め、現場名、対象期間、作業区分をそろえます。比較に使う出勤簿、現場別集計表、請求書も用意します。</li>
+            <li><strong>通常の操作と例外への対応を試す。</strong> 1日に2現場を回った場合の入力や、打刻漏れ、現場の選択ミスを訂正する手順を確かめます。通信できない場合の記録先と、承認者が不在の場合の代行者も決めておきます。</li>
+            <li><strong>締め日に同じ記録で照合する。</strong> 同じ期間の同じ記録を使って、従来の集計結果と新しい集計結果を比較します。差があれば、休憩や移動の扱い、締め日をまたいだ入力、未承認の記録を確かめます。請求書を出す案件では、出力した明細を契約書や前回までの明細と照合します。</li>
+          </ol>
+          <h3>現場・上司・事務それぞれの作業時間を測る</h3>
+          <p>事務の作業が減ったかを調べるときは、現場で増えた作業も含めて測ります。例えば記録50件を対象に、入力、承認、照合にかかった時間を担当別に合計します。</p>
+          <ul class="construction-checks">
+            <li><strong>入力と確認の実作業時間</strong>　現場の入力、上司の確認、事務の集計、請求準備にかかった時間を担当別に記録します。</li>
+            <li><strong>転記回数</strong>　ファイルの取り込みで済んだものと、別の帳票へ手入力したものを区別し、手入力で転記した回数を数えます。</li>
+            <li><strong>締め時点で確認が必要な記録の件数</strong>　未承認、打刻漏れ、工数の登録先が未確定の記録、訂正・差し戻しの対象を数えます。集計単位を決めて二重計上を防ぎます。</li>
+            <li><strong>現場や事務からの問い合わせ</strong>　操作方法の質問と、元の記録に不足があって担当者に確認した件数を分けて控えます。説明を見直すべきか、入力項目や分担を変えるべきかを判断する材料になります。</li>
+          </ul>
+          <p>天候や工期で稼働現場数が変わる場合は、期間と一緒に記録件数や請求件数を控えます。月末の総時間に加え、記録1件あたりの確認時間があれば、繁忙月と閑散月でも比べやすくなります。</p>
+        </section>
+
+        <section aria-labelledby="selection">
+          <h2 id="selection">Excel・既製アプリ・個別開発の選び方</h2>
+          <p>まずは、いま最も手間がかかっている工程を見ます。現場から記録が予定どおり届き、月次集計に時間がかかるなら、先に案件コードと集計表をそろえる方法があります。集計のたびに打刻漏れや作業した現場を聞き直しているなら、入力と承認の段階で確認できるようにすると、月末の問い合わせを減らせます。</p>
+          <div class="construction-table" role="region" aria-label="導入方法の比較表" tabindex="0">
+            <table>
+              <caption>いま負担が大きい工程から、導入方法を選ぶ</caption>
+              <thead><tr><th scope="col">方法</th><th scope="col">合う状況</th><th scope="col">最初に確かめること</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Excelを整える</th><td>元の入力は揃っており、集計や転記を見直したい。</td><td>案件コード、締め期間、原本と集計表の担当者。</td></tr>
+                <tr><th scope="row">既製アプリを使う</th><td>スマホ入力・標準的な承認や集計を早く試したい。</td><td>一日に複数現場を選べるか、訂正の履歴とデータ出力を確認できるか。</td></tr>
+                <tr><th scope="row">個別開発する</th><td>現場と事務が使う項目、承認経路、取引先指定様式に合わせたい。</td><td>例外時の権限、指定帳票の検証、運用後の変更や保守の担当。</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>既製品を試すなら、サンプルデータのまま触るだけでなく、自社で実際に困った一日を架空データで再現します。複数現場を回り、打刻漏れがあり、担当者が休みだった日を入力し直してみると、機能一覧では分からない差が見えます。取引先指定の帳票がある会社では、標準出力に数項目を足せば対応できるのか、帳票自体の調整が必要なのかも確かめます。</p>
+          <p>個別開発では、自社の案件区分や例外時の手順に合わせて設計できます。納品時にどの動作を確かめるかは、発注側と開発側で早めに決めておきます。請求書なら、PDFが開くことに加え、複数行の明細、端数処理、前回までの請求との照合も確認項目にできます。担当者や帳票の様式が変わったとき、社内で設定を変えられる範囲と、開発側に依頼する範囲も決めておくと安心です。</p>
+        </section>
+
+        <section aria-labelledby="questions">
+          <h2 id="questions">よくある質問</h2>
+          <h3>勤怠を紙で管理したまま、現場別の工数管理を始められますか？</h3>
+          <p>始められます。正式な勤怠記録に使う帳票を決め、工数は案件コード、作業者、作業日、時間を現場別に記録します。締め日に両方を照合し、毎日転記する手間が増えるようなら、最初にどちらへ記録するかを見直します。</p>
+          <h3>締め後に誤りが見つかった場合はどう扱いますか？</h3>
+          <p>訂正できる担当者を決め、どの記録を、誰が、いつ、なぜ変えたかを残します。すでに請求済みなら、再出力する前に、既発行の帳票と訂正後の差を経理が確認します。締めを解除して再承認するのか、訂正分として扱うのかは、社内の会計処理と契約条件に合わせます。</p>
+          <h3>相談の時点で、仕様書や全社のデータは必要ですか？</h3>
+          <p>初回は、出勤簿・現場別集計表・請求書のうち一つをもとに、どの作業でお困りかをお聞かせください。帳票の氏名や取引先名は、架空の名称に置き換えて構いません。</p>
+        </section>
+
+        <p class="construction-source-note">この事例は、当時の打ち合わせ記録、検収版仕様書、動作確認表、説明会資料をもとに、顧客名を伏せて紹介しています。図解の時刻や計算例は説明用です。</p>
+
+        <section class="construction-contact" aria-labelledby="consultation">
+          <h2 id="consultation">建設業のDXコンサルティングのご相談</h2>
+          <p>同じ会社でも、部門ごとに扱う帳票や仕事の進め方は違います。今回も、案件情報を請求明細に使う方法と、いまのExcelを生かして手入力を減らす方法を、部門の業務に合わせて検討しました。</p>
+          <p>富山を拠点とするSharpRiseは、現場の皆さんに伴走し、その会社に合う方法を一緒に見つけていくことを大切にしています。まずは普段の仕事を見せていただき、困っているところから小さく試します。実際に使った方の声を聞きながら、忙しい日にも無理なく続けられる形に整えていきます。</p>
+          <p>「月末になると、事務から現場に何度も電話している」。そんな身近なお困りごとから、どうぞご相談ください。</p>
+          <div class="construction-contact-links">
+            <a href="../inquiry/inquiry_top.html">DXコンサルティングについて相談する</a>
+            <a href="../business/business_consult.html">業務コンサルティングの内容を見る</a>
+          </div>
+        </section>
+      </div>
+
+      <footer class="c-articleFooter">
+        <section class="c-socialShare" aria-labelledby="article-share-heading">
+          <p class="c-socialShare_title" id="article-share-heading">この記事をシェアする：</p>
+          <ul class="c-socialShare_list">
+            <li class="c-socialShare_item">
+              <a href="https://x.com/intent/tweet?url=https%3A%2F%2Fsharprise.jp%2Fnews%2Fconstruction-dx-consulting.html" id="share-twitter" target="_blank" rel="noopener noreferrer" class="c-socialShare_link c-socialShare_link--twitter">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path d="M22.46,6c-0.77,0.35-1.6,0.58-2.46,0.69c0.88-0.53,1.56-1.37,1.88-2.38c-0.83,0.5-1.75,0.85-2.72,1.05C18.37,4.5,17.26,4,16,4c-2.35,0-4.27,1.92-4.27,4.29c0,0.34,0.04,0.67,0.11,0.98C8.28,9.09,5.11,7.38,3,4.79c-0.37,0.63-0.58,1.37-0.58,2.15c0,1.49,0.75,2.81,1.91,3.56c-0.71,0-1.37-0.2-1.95-0.5c0,0.02,0,0.03,0,0.05c0,2.08,1.48,3.82,3.44,4.21c-0.36,0.1-0.74,0.15-1.13,0.15c-0.27,0-0.54-0.03-0.8-0.08c0.54,1.69,2.11,2.95,4,2.98c-1.46,1.16-3.31,1.84-5.33,1.84c-0.34,0-0.68-0.02-1.02-0.06C3.44,20.29,5.7,21,8.12,21C16,21,20.33,14.46,20.33,8.79c0-0.19,0-0.37-0.01-0.56C21.22,7.78,21.9,6.96,22.46,6z" fill="currentColor"></path></svg>
+                <span class="c-socialShare_text">X（Twitter）</span>
+              </a>
+            </li>
+            <li class="c-socialShare_item">
+              <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fsharprise.jp%2Fnews%2Fconstruction-dx-consulting.html" id="share-facebook" target="_blank" rel="noopener noreferrer" class="c-socialShare_link c-socialShare_link--facebook">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path d="M20.9,2H3.1C2.5,2,2,2.5,2,3.1v17.8C2,21.5,2.5,22,3.1,22h9.58v-7.75h-2.6v-3h2.6V9c0-2.57,1.57-3.97,3.87-3.97c1.1,0,2.04,0.08,2.32,0.12v2.68l-1.59,0c-1.25,0-1.48,0.59-1.48,1.46v1.91h2.97l-0.39,3h-2.58V22h5.05c0.6,0,1.1-0.5,1.1-1.1V3.1C22,2.5,21.5,2,20.9,2z" fill="currentColor"></path></svg>
+                <span class="c-socialShare_text">Facebook</span>
+              </a>
+            </li>
+            <li class="c-socialShare_item">
+              <a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fsharprise.jp%2Fnews%2Fconstruction-dx-consulting.html" id="share-line" target="_blank" rel="noopener noreferrer" class="c-socialShare_link c-socialShare_link--line">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path d="M19.11,17.205c-0.372,0-0.713-0.144-0.969-0.404c-0.256-0.26-0.4-0.607-0.4-0.979c0-0.371,0.145-0.718,0.4-0.979c0.257-0.26,0.597-0.404,0.969-0.404s0.713,0.144,0.97,0.404c0.255,0.26,0.399,0.608,0.399,0.979c0,0.372-0.144,0.719-0.399,0.979C19.823,17.061,19.482,17.205,19.11,17.205 M12,2C6.486,2,2,5.589,2,10c0,2.908,1.898,5.515,5.153,6.923c0.425,0.188,0.95,0.468,1.076,1.095c0.103,0.578,0.045,1.148-0.011,1.597c-0.068,0.502-0.355,1.958,1.724,1.064c2.082-0.894,11.158-6.56,12.576-11.096C21.896,5.588,17.411,2,12,2 M6.412,10.925c0-1.699,1.377-3.078,3.078-3.078s3.078,1.379,3.078,3.078s-1.377,3.077-3.078,3.077S6.412,12.624,6.412,10.925 M13.188,14.002c-0.371,0-0.713-0.144-0.969-0.404c-0.256-0.26-0.399-0.607-0.399-0.979c0-0.371,0.144-0.718,0.399-0.978c0.256-0.261,0.598-0.405,0.969-0.405c0.372,0,0.713,0.144,0.97,0.405c0.255,0.26,0.399,0.607,0.399,0.978c0,0.372-0.144,0.719-0.399,0.979C13.901,13.858,13.56,14.002,13.188,14.002 M16.132,13.428h-2.566c-0.173,0-0.313-0.141-0.313-0.316v-0.319c0-0.174,0.141-0.315,0.313-0.315h2.566c0.174,0,0.314,0.142,0.314,0.315v0.319C16.446,13.287,16.307,13.428,16.132,13.428 M8.454,13.568c-0.172,0-0.312-0.14-0.312-0.315v-0.319c0-0.074,0.025-0.142,0.067-0.2l1.962-2.785L8.483,7.522c-0.043-0.056-0.068-0.126-0.068-0.2V7.002c0-0.174,0.14-0.316,0.312-0.316h1.924c0.172,0,0.312,0.142,0.312,0.316v0.319c0,0.075-0.026,0.145-0.07,0.201l-1.411,1.813L10.87,11.23c0.044,0.057,0.07,0.125,0.07,0.201v0.319c0,0.175-0.141,0.315-0.312,0.315L8.454,13.568z" fill="currentColor"></path></svg>
+                <span class="c-socialShare_text">LINE</span>
+              </a>
+            </li>
+            <li class="c-socialShare_item">
+              <button type="button" id="bookmark-page" class="c-socialShare_link c-socialShare_link--bookmark">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                  <path d="M17,3H7C5.9,3,5,3.9,5,5v16l7-3l7,3V5C19,3.9,18.1,3,17,3z M17,18l-5-2.2L7,18V5h10V18z" fill="currentColor"></path>
+                </svg>
+                <span class="c-socialShare_text">ブックマーク</span>
+              </button>
+            </li>
+            <li class="c-socialShare_item">
+              <button type="button" id="copy-link" class="c-socialShare_link c-socialShare_link--copy">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                  <path d="M3.9,12c0-1.71,1.39-3.1,3.1-3.1h4V7H7c-2.76,0-5,2.24-5,5s2.24,5,5,5h4v-1.9H7C5.29,15.1,3.9,13.71,3.9,12z M8,13h8v-2H8V13z M17,7h-4v1.9h4c1.71,0,3.1,1.39,3.1,3.1s-1.39,3.1-3.1,3.1h-4V17h4c2.76,0,5-2.24,5-5S19.76,7,17,7z" fill="currentColor"></path>
+                </svg>
+                <span class="c-socialShare_text">リンクコピー</span>
+              </button>
+            </li>
+          </ul>
+          <p class="c-copy-feedback" id="copy-link-status" role="status"></p>
+        </section>
+        <p class="c-articleTags">タグ：DXコンサルティング、建設業、工数管理、勤怠管理、現場別集計、請求書、北陸・富山</p>
+      </footer>
+    </article>
+
+    <aside class="sidebar right-sidebar construction-archive" aria-labelledby="construction-archive-heading">
+      <h2 id="construction-archive-heading">バックナンバー</h2>
+      <ul data-article-archive>
+        <li><a href="gemini-notebook-case.html">税理士事務所のGemini Notebook導入支援事例｜所内の知識共有からセキュリティ設計まで</a><time datetime="2026-12-16">2026年12月16日</time></li>
+        <li><a href="generative-ai-pricing.html">ChatGPTの料金・利用上限が変わるとき、企業が確認したい3つのこと</a><time datetime="2026-12-09">2026年12月9日</time></li>
+        <li><a href="procurement-dx-case.html">購買業務の効率化事例｜現場ヒアリングから始めた購買管理システム開発</a><time datetime="2026-12-07">2026年12月7日</time></li>
+        <li><a href="voice_y_hospital.html">北陸・石川県の法人向けDX研修事例｜生成AIとExcelで業務改善</a><time datetime="2026-08-16">2026年8月16日</time></li>
+      </ul>
+      <a class="construction-archive-link" href="news.html">ニュース記事一覧を見る</a>
+    </aside>
+  </main>
+
+  <footer class="l-footer">
+    <div class="s-footContent">
+      <nav class="c-footSitemap" aria-label="フッターナビゲーション">
+        <p class="c-footLogo"><a href="../"><img src="../img/Logo2.png" alt="シャープライズのホーム"></a></p>
+        <section>
+          <h3>会社について</h3>
+          <ul>
+            <li><a href="../company/company.html">会社概要</a></li>
+            <li><a href="../business/business.html">事業内容</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>お問い合わせ</h3>
+          <ul>
+            <li><a href="../inquiry/inquiry_top.html">業務コンサルティング事業</a></li>
+            <li><a href="../inquiry/inquiry_iotskill.html">スキルアップ研修事業</a></li>
+            <li><a href="../inquiry/inquiry_iotsolution.html">自社開発事業</a></li>
+            <li><a href="../privacypolicy/privacypolicy.html">プライバシーポリシー</a></li>
+          </ul>
+        </section>
+      </nav>
+      <div class="c-footMeta"><p class="c-footMeta_copy"><small>&copy;2024 sharprise</small></p></div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
