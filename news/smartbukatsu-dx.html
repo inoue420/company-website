@@ -39,8 +39,9 @@
   <!-- CSSファイルへのリンク -->
   <link href="../reset.css" rel="stylesheet">
   <link href="../style.css" rel="stylesheet">
-  <link rel="preconnect" href="https://fonts.gstatic.com">
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="article-headings.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@600&amp;family=Oswald:wght@400;600;700&amp;display=swap" rel="stylesheet">
 
   <!-- ファビコン -->
   <link rel="icon" href='../img/Logo2.png'>
@@ -53,10 +54,8 @@
   <style>
     .sb-case .content { min-width: 0; }
     .sb-case .right-sidebar h2 { font-size: 1.8rem; font-weight: 700; }
-    .sb-case .c-articleTitle { font-size: clamp(2.4rem, 4vw, 3.6rem); line-height: 1.4; }
     .sb-case .c-articleMeta { font-size: 1.4rem; }
     .sb-case .c-articleContent { font-size: 1.6rem; }
-    .sb-case .c-articleContent h2 { scroll-margin-top: 10rem; }
     .sb-case .c-articleContent p { font-size: inherit; line-height: 1.8; }
     .sb-case a:not(.c-socialShare_link) { color: #19566a; text-decoration: underline; text-underline-offset: .18em; }
     .sb-case a:focus-visible { outline: 2px solid #19566a; outline-offset: 4px; }
@@ -74,7 +73,6 @@
     .sb-case-table th { background: #ebf4f6; }
     .sb-case-table tr > :first-child { width: 25%; }
     .sb-case-cta { margin-top: 2.4rem; padding: 1.6rem; border: 1px solid #c8dce2; border-radius: 10px; background: #f3f8fa; }
-    .sb-case-cta h2 { margin-top: 0; }
     .sb-case .sb-case-links { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); margin: 0; padding: 0; list-style: none; }
     .sb-case .sb-case-links li { margin: 0; }
     .sb-case-links a { display: flex; align-items: center; min-height: 44px; height: 100%; padding: .55em .75em; border: 1px solid #adcbd5; border-radius: 6px; background: #fff; font-size: 1.5rem; font-weight: 700; }
@@ -82,8 +80,6 @@
     @media (max-width: 768px) {
       .sb-case .content { padding: 0 1rem; }
       .sb-case .c-article { padding: 1.6rem; }
-      .sb-case .c-articleContent h2 { font-size: 2.1rem; }
-      .sb-case .c-articleContent h3 { font-size: 1.8rem; }
       .sb-case-table th, .sb-case-table td { padding: .45em; }
     }
   </style>

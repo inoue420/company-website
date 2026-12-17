@@ -29,13 +29,11 @@
 
 .case-title-term { display: inline-block; }
 
-.case-section-heading {
-    margin: 0 0 30px;
-    padding-bottom: 10px;
-    border-bottom: 3px solid #e63946;
-    color: #1d3557;
-    font-size: 1.8rem;
-    font-weight: 700;
+.news-article > .article-header h1 { margin-top: 15px; }
+
+.case-title-subtitle {
+    display: block;
+    margin-top: 8px;
 }
 
 .case-results {
@@ -70,15 +68,6 @@
     box-shadow: 0 2px 8px color-mix(in srgb, var(--result-accent) 40%, transparent);
 }
 
-.case-result-card h3 {
-    margin: 15px 0;
-    padding-bottom: 10px;
-    border-bottom: 2px dashed #a8dadc;
-    color: #1d3557;
-    font-weight: 700;
-}
-
-.case-result-card h3 { font-size: 1.4rem; }
 .case-result-card p { color: #444; font-size: 1.05rem; line-height: 1.8; }
 
 @media (max-width: 620px) {

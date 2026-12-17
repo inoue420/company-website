@@ -47,15 +47,9 @@
   background: #fff;
 }
 
-.gemini-case .c-articleTitle {
-  color: var(--case-ink);
-  font-size: clamp(2.6rem, 4.1vw, 3.55rem);
-  line-height: 1.42;
-  overflow-wrap: anywhere;
-}
-
 .gemini-title-phrase {
-  white-space: nowrap;
+  display: inline-block;
+  max-width: 100%;
 }
 
 .gemini-title-separator {
@@ -69,8 +63,6 @@
 .gemini-title-subtitle {
   display: block;
   margin-top: .2em;
-  color: var(--case-accent);
-  font-size: .82em;
 }
 
 .gemini-case .c-articleMeta {
@@ -87,26 +79,6 @@
 
 .gemini-case .c-articleContent p {
   line-height: inherit;
-}
-
-.gemini-case .c-articleContent h2 {
-  margin: 4.2rem 0 1.5rem;
-  padding: .55em .7em;
-  border: 0;
-  border-left: 4px solid var(--case-accent);
-  background: var(--case-tint);
-  color: var(--case-ink);
-  font-family: inherit;
-  font-size: clamp(2rem, 3vw, 2.65rem);
-  line-height: 1.5;
-  scroll-margin-top: 10rem;
-}
-
-.gemini-case .c-articleContent h3 {
-  margin: 1.6rem 0 .65rem;
-  color: var(--case-ink);
-  font-family: inherit;
-  font-size: 1.85rem;
 }
 
 .gemini-lead {
@@ -438,18 +410,10 @@
 
 .gemini-case .gemini-contact {
   margin-top: 3rem;
-  padding: clamp(1.6rem, 4vw, 3.2rem);
+  padding: 0 clamp(1.6rem, 4vw, 3.2rem) clamp(1.6rem, 4vw, 3.2rem);
+  border: 1px solid var(--case-rule);
   border-radius: 8px;
-  background: #163f4a;
-  color: #fff;
-}
-
-.gemini-case .gemini-contact h2 {
-  margin: 0 0 .75em;
-  padding: 0;
-  border: 0;
-  background: none;
-  color: inherit;
+  background: var(--case-tint);
 }
 
 .gemini-contact-links {
@@ -463,11 +427,11 @@
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  color: #fff;
 }
 
 .gemini-case .gemini-contact-links a:first-child {
   padding: .7rem 1.2rem;
+  border: 1px solid var(--case-rule);
   border-radius: 5px;
   background: #fff;
   color: #163f4a;

@@ -88,13 +88,6 @@
   background: #fff;
 }
 
-.procurement-case .c-articleTitle {
-  font-size: clamp(2.6rem, 4.1vw, 3.8rem);
-  line-height: 1.43;
-  color: #132f3a;
-  overflow-wrap: anywhere;
-}
-
 .procurement-case .c-articleMeta {
   font-size: 1.4rem;
 }
@@ -108,27 +101,6 @@
 
 .procurement-case .c-articleContent p {
   line-height: inherit;
-}
-
-.procurement-case .c-articleContent h2 {
-  margin: 4.4rem 0 1.8rem;
-  padding: .6em .65em;
-  border: 0;
-  border-left: 4px solid #287990;
-  background: #eaf4f6;
-  color: #18343e;
-  font-family: inherit;
-  font-size: clamp(2.1rem, 3vw, 2.65rem);
-  line-height: 1.5;
-  scroll-margin-top: 10rem;
-}
-
-.procurement-case .c-articleContent h3 {
-  margin: 2.6rem 0 .8rem;
-  color: #18343e;
-  font-family: inherit;
-  font-size: 1.9rem;
-  line-height: 1.5;
 }
 
 .procurement-lead {
@@ -413,13 +385,6 @@
 
 .procurement-case .procurement-cta {
   margin-bottom: 0;
-}
-
-.procurement-case .procurement-cta h2 {
-  margin-top: 0;
-  padding: 0;
-  border: 0;
-  background: none;
 }
 
 .procurement-cta .procurement-photo {

@@ -36,10 +36,6 @@
   margin-bottom: 3.2rem;
 }
 
-.ai-pricing .ai-pricing-hero + section h2 {
-  margin-top: 0;
-}
-
 .ai-pricing .ai-pricing-cite {
   display: inline-block;
   margin-inline-start: .2em;
@@ -174,7 +170,6 @@
   line-height: 1.65;
 }
 
-.ai-pricing #sharprise-cases,
 .ai-pricing-sources li {
   scroll-margin-top: 10rem;
 }
