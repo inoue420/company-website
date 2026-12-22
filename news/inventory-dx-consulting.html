@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>中小企業のDXコンサルティング事例｜在庫管理の開発相談で、なぜ内製化を提案したのか | シャープライズ</title>
+  <meta name="description" content="SharpRiseが2拠点の在庫管理を支援した事例です。お客様との業務ヒアリングで月の工数を試算し、システム開発の外注とDX研修による内製化を比較した過程を紹介します。">
+  <link rel="canonical" href="https://sharprise.jp/news/inventory-dx-consulting.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SharpRise">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="中小企業のDXコンサルティング事例｜在庫管理の開発相談で、なぜ内製化を提案したのか">
+  <meta property="og:description" content="SharpRiseが2拠点の在庫管理を支援した事例です。お客様との業務ヒアリングで月の工数を試算し、システム開発の外注とDX研修による内製化を比較した過程を紹介します。">
+  <meta property="og:url" content="https://sharprise.jp/news/inventory-dx-consulting.html">
+  <link rel="icon" href="../img/Logo2.png">
+  <link rel="stylesheet" href="../reset.css">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="construction-dx-consulting.css">
+  <link rel="stylesheet" href="inventory-dx-consulting.css">
+  <link rel="stylesheet" href="article-headings.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@600&amp;display=swap">
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+  <script defer src="../style.js"></script>
+  <script defer src="article-list.js"></script>
+  <script defer src="article-sharing.js"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P5JNF2RSVK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-P5JNF2RSVK');
+  </script>
+</head>
+<body>
+<div class="wrapper">
+  <header class="l-header">
+    <div class="s-headPrimary">
+      <p class="c-primaryLogo"><a href="../"><img src="../img/Logo2.png" alt="シャープライズのホーム"></a></p>
+      <nav class="c-globalNav" aria-label="メインナビゲーション">
+        <ul class="c-globalNav_list">
+          <li><a href="../company/company.html" class="m-globalNav_listLink u-flxAlign_c">会社概要</a></li>
+          <li>
+            <a href="../business/business.html" class="m-globalNav_listLink u-flxAlign_c">事業内容<span class="m-arrow"></span></a>
+            <ul class="m-dropMenu">
+              <li><a href="../business/business_consult.html">業務コンサルティング事業</a></li>
+              <li><a href="../business/business_skillup.html">スキルアップ研修事業</a></li>
+              <li><a href="../business/business_iotsolution.html">自社開発事業</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div class="c-navIcon"><span></span></div>
+      <div class="c-primarySub">
+        <div class="c-urgeInquiry"><a href="../inquiry/inquiry_top.html" class="m-urgeInquiry_btn">お問い合わせ</a></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="construction-case">
+    <nav class="construction-breadcrumb" aria-label="パンくずリスト">
+      <ol>
+        <li><a href="../">ホーム</a></li>
+        <li><a href="news.html">ニュース</a></li>
+        <li aria-current="page">在庫管理のDXコンサルティング事例</li>
+      </ol>
+    </nav>
+
+    <article class="c-article" id="article">
+      <header class="c-articleHeader">
+        <h1 class="c-articleTitle">中小企業の<wbr>DXコンサルティング事例<span class="construction-title-separator">｜</span><span class="construction-title-subtitle">在庫管理の開発相談で、なぜ内製化を提案したのか</span></h1>
+        <p class="c-articleMeta"><time datetime="2026-12-22">2026年12月22日</time> 執筆 <a href="../company/company.html">合同会社SharpRise</a></p>
+      </header>
+
+      <div class="c-articleContent">
+        <p>今回SharpRiseにご相談いただいたのは、建設現場で使う足場材のレンタルや資材の販売を手がける企業です。貸出件数が増えるなか、Excelで貸出・返却を記録し、複数の拠点に分かれた在庫を確認していました。</p>
+        <p class="construction-lead">貸出と返却の登録に、合わせて月5時間。2拠点の在庫を確かめるのに、月7時間半。お客様と一緒に作業を書き出すと、登録よりも確認に時間がかかっていることが分かりました。</p>
+        <p>ご相談のきっかけは、在庫管理システムの見積もりでした。ご担当者は、開発にいくらかけると、どの仕事がどれだけ楽になるのか、社内で数字を示して説明したいと考えていました。</p>
+        <p><strong>システム開発を請け負う私たちSharpRiseが、今回ご提案したのは、お客様が研修で作り方を学び、自社で開発を進める方法です。</strong>なぜこの方法を選んだのか。打ち合わせで使った数字と、ご担当者とのやり取りを振り返ります。</p>
+        <figure class="construction-figure">
+          <img src="../img/inventory-dx-consultation.webp" width="1200" height="675" fetchpriority="high" decoding="async" alt="打ち合わせで担当者とコンサルタントが同じ資料を確認する様子">
+          <figcaption>作業ごとに件数と時間を聞き取り、表に書き込んでいきます。（AI生成イメージ）</figcaption>
+        </figure>
+        <p class="construction-source-note">この記事では、業務の聞き取りからご担当者と内製化の方針を確認するまでをご紹介します。作業時間は聞き取りに基づく概算です。</p>
+        <nav class="construction-toc" aria-label="記事の目次">
+          <p><strong>SharpRiseの支援事例</strong></p>
+          <ol>
+            <li><a href="#consulting">見積もりのご相談から、社内で判断するための材料づくりへ</a></li>
+            <li><a href="#hearing">試算から外した2項目と、現場から加わった3つの要望</a></li>
+            <li><a href="#hours">在庫管理の工数を一緒に計算して分かったこと</a></li>
+            <li><a href="#trust">取引先に約束した数量を、予定どおり届けられるか</a></li>
+            <li><a href="#choice">開発を請け負う当社が、今回は研修による内製化を提案した理由</a></li>
+            <li><a href="#steps">次の打ち合わせまでに、仕事の手順をExcelに書き出す</a></li>
+          </ol>
+          <p><strong>自社で試す方法とご相談</strong></p>
+          <ol>
+            <li><a href="#practice">自社で試すときは、直近の問い合わせを1件たどる</a></li>
+            <li><a href="#investment">DXの費用対効果を逆算する。月に何時間の短縮が必要か</a></li>
+            <li><a href="#options">内製と外注の分担を決め、既製品も同じ条件で試す</a></li>
+            <li><a href="#pilot">一つの業務から始めるなら、何を記録するか</a></li>
+            <li><a href="#consultation">見積もりを取る前に、社内で説明できる数字をそろえたい方へ</a></li>
+          </ol>
+        </nav>
+        <section aria-labelledby="consulting">
+          <h2 id="consulting">見積もりのご相談から、社内で判断するための材料づくりへ</h2>
+          <p>最初の打ち合わせで話題になったのは、足場材の貸出先と手元の在庫を管理する仕組みでした。貸し出した数量から返却分を引けば、取引先に何本残っているかは分かります。では、別の取引先から明日の出荷を頼まれたら、営業担当者はその場で返事ができるでしょうか。</p>
+          <p>ここで私たちが知りたかったのは、担当者が返事をするまでの手順です。台帳の数字を調べるところに時間がかかるのか、別の拠点に確かめる必要があるのか。その違いによって、見積もりに含める機能も、開発で短縮できそうな時間も変わります。</p>
+          <p>私たちは、次の打ち合わせで使うExcelのヒアリングシートに、貸出登録、返却登録、在庫確認、棚卸といった作業をあらかじめ並べました。横には、今のやり方、実現したいこと、月の件数、1件にかかる時間を記入する欄を設けました。開発費を入れる欄は、いったん空けておきました。</p>
+          <figure class="construction-figure dx-visual">
+            <figcaption>SharpRiseとお客様が一緒に進めたこと</figcaption>
+            <div class="dx-flow">
+              <div>仕事を聞く<b>手順の整理</b></div>
+              <div>件数 × 時間<b>工数の試算</b></div>
+              <div>外注と内製を比較<b>内製化の方針を確認</b></div>
+            </div>
+            <small>工数の試算をもとに、開発を外部に頼む場合と、自社で作る場合の負担をご担当者と比較しました。</small>
+          </figure>
+          <h3>どの拠点で、何人が同時に在庫を見るのか</h3>
+          <p>当日はシートを画面で共有し、利用する拠点と、同時に操作する可能性がある人数から伺いました。今回の想定は2拠点で、営業担当者が同時に使う場合は最大で3〜4人。ここで知りたいのは、会社の従業員数よりも、同じタイミングで誰と誰が同じ数字を見ているかです。</p>
+          <h3>先に8本を確保したら、もう一人の画面ではどう分かるか</h3>
+          <p>残り10本の資材に対して、別々の営業担当者が同じ日にそれぞれ8本の引き合いを受けたとします。二人とも一覧を開いたときには、10本と表示されていました。先に話がまとまった人は、いつ、どこに8本を確保したと記録するでしょうか。もう一人は、取引先に返事をする前に残り2本だと気づけるでしょうか。</p>
+          <p>こうして考えると、「全員が在庫を見られる」という要望から、誰が数量を確保し、いつほかの人の画面に反映させるかという、具体的な相談に進めます。既存の台帳を手直しする場合にも、開発会社に依頼する場合にも使える情報です。</p>
+        </section>
+
+        <section aria-labelledby="hearing">
+          <h2 id="hearing">試算から外した2項目と、現場から加わった3つの要望</h2>
+          <p>私たちは当初、返却期限を過ぎたら自動で知らせる機能が役立つと考えていました。</p>
+          <p>実際に運用を伺うと、貸出期間は取引先の事情によって変わり、一律に期限を決めて管理する場面がほとんどありません。通知を出すために日付を決め、延びるたびに入力し直すと、今までなかった仕事が増えます。そこで、期限確認は今回の工数試算から外しました。</p>
+          <p>もう一つは毎月の稼働率の集計です。こちらは、すでにお使いのExcelに日々の数字を入れれば、稼働率も出る仕組みでした。月末に別途集計する時間がほとんどないため、削減できる時間には含めませんでした。</p>
+          <p>自社で機能を絞り込むときにも、次の三つを聞いてみてください。<strong>「予定が変わったら誰が日付を更新しますか」「今の表で同じ数字を出せますか」「その作業に、今も時間を使っていますか」</strong>。便利そうな機能を足した結果、かえって毎日の入力が増えてしまうことがあります。</p>
+          <h3>貸出の話から、販売用の在庫管理へ</h3>
+          <p>貸出の話が進むうちに、販売用の在庫も一緒に管理したいというご要望が出ました。さらに、仕入れ単価を更新する仕事と、注文に合わせて材料を切断した後、残った材料を管理する仕事も加わりました。</p>
+          <div class="construction-table" role="region" aria-label="ヒアリングで変わった検討項目" tabindex="0">
+            <table>
+              <caption>ヒアリングで変わった検討項目</caption>
+              <thead><tr><th scope="col">項目</th><th scope="col">お客様から伺ったこと</th><th scope="col">検討への反映</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">返却期限の通知</th><td>返却日は取引先の都合で変わる</td><td>一律の通知は見送る</td></tr>
+                <tr><th scope="row">稼働率の集計</th><td>今のExcelで算出できる</td><td>追加の削減時間は見込まない</td></tr>
+                <tr><th scope="row">販売在庫</th><td>入出荷の予定も把握したい</td><td>予定と実績を分けて記録する</td></tr>
+                <tr><th scope="row">仕入れ単価</th><td>最新の単価で在庫を見直したい</td><td>新しく実現したい仕事として整理する</td></tr>
+                <tr><th scope="row">切断して売る商品</th><td>切った後にどの長さが残ったか追いたい</td><td>切断前後の寸法を管理対象に加える</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>特に話が具体的になったのは、貸出用の足場材とは別に扱っている、切って販売する商品です。お客様が挙げたのは、4メートルの材料から1メートルを切り出す例でした。切りしろを省いて考えると、手元には3メートルが1本残ります。</p>
+          <p><strong>切る前も後も、台帳では1本。変わるのは、次に受けられる注文です。</strong>次に4メートルの注文を受けた人が本数だけを見て受注すれば、いざ出荷するときに長さが足りません。逆に、3メートルの注文が来たとき、残りの置き場所まで分かれば、新しい材料を切らずに済むかもしれません。</p>
+          <p>そこで、切断前と切断後の寸法を記録する仕事を、通常の入出荷とは別の行に書き加えました。こうしておくと、日々の入出荷の登録と、残った材料を測って記録する手間を分けて見積もれます。</p>
+        </section>
+
+        <section aria-labelledby="hours">
+          <h2 id="hours">在庫管理の工数を一緒に計算して分かったこと</h2>
+          <p>お客様に月の作業時間をまとめてお尋ねしても、すぐに答えが出るとは限りません。今回の打ち合わせでは、ひと月に何件くらいあるか、1件に何分かかるか、という順に伺いました。件数を思い浮かべやすい貸出登録から始め、返却や在庫確認もその件数と照らしていきます。</p>
+          <p>貸出登録は月におよそ10件、返却登録はその半分ほど。どちらも1件につき約20分です。在庫の確認は貸出と返却の両方で発生すると考え、月15件と置きました。拠点ごとの数字を合わせるところまで含めると、1回あたり約30分かかるというお話でした。</p>
+          <div class="construction-table" role="region" aria-label="ヒアリングをもとにした4業務の概算" tabindex="0">
+            <table>
+              <caption>ヒアリングをもとにした4業務の概算</caption>
+              <thead><tr><th scope="col">作業</th><th scope="col">件数と所要時間</th><th scope="col">月あたりの時間</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">貸出登録</th><td>10件 × 20分</td><td>3時間20分</td></tr>
+                <tr><th scope="row">返却登録</th><td>5件 × 20分</td><td>1時間40分</td></tr>
+                <tr><th scope="row">拠点ごとの在庫確認・合算</th><td>15件 × 30分</td><td>7時間30分</td></tr>
+                <tr><th scope="row">棚卸報告を受けて数量を確定</th><td>年1回 × 16時間 ÷ 12か月</td><td>1時間20分</td></tr>
+                <tr><th scope="row">4業務の合計</th><td>月換算で830分</td><td>13時間50分</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figure class="construction-figure dx-visual">
+            <figcaption>在庫を調べる時間は、登録時間の1.5倍</figcaption>
+            <div class="dx-label">貸出・返却の登録<b>月5時間</b></div>
+            <div class="dx-track" aria-hidden="true"><span style="width:66.667%"></span></div>
+            <div class="dx-label">拠点間の在庫確認<b>月7時間30分</b></div>
+            <div class="dx-track" aria-hidden="true"><span></span></div>
+            <small>ヒアリングに基づく概算。毎月の差は2時間30分です。</small>
+          </figure>
+          <p><strong>貸出と返却の入力を仮に半分の時間にできれば、月に2時間30分が空きます。在庫確認を1回30分から20分に短縮しても、同じ2時間30分です。</strong> 登録画面を大幅に変える方法と、各拠点の数字を集める手間を10分減らす方法が、ここで初めて同じ単位で比べられます。</p>
+          <p>皆さんの職場なら、登録にかかる時間を半分にするのと、1回の確認を10分短くするのと、どちらが実現しやすいでしょうか。ここで比べたのは二つの仮説です。実際に短縮できる時間は、確認にかかる30分の内訳を調べてから見積もります。</p>
+          <h3>年に一度の16時間を、月1時間20分と読むときの注意点</h3>
+          <p>お聞きした16時間は、各拠点から報告を受けて在庫数を確定するまでの約2日分です。現場で資材を数える人の工数は別に考えます。</p>
+          <p>費用を年間で比べるときには12で割ると便利です。一方、担当者の予定を組むときには、年に一度、まとまった2日間が必要になる事実が重要です。締め日に差異の調査が集中するなら、前の週までに未処理の伝票を探せるようにするだけでも、当日の仕事の組み方は変わります。</p>
+          <h3>打ち合わせで出た「月約30時間」には、何が含まれるのか</h3>
+          <p>見積もりの作成、販売商品の入出荷、切断後の寸法管理も同じ方法で計算しました。ひと通り入力したところで、全体で月に約30時間という見立てをご担当者にお伝えし、普段の仕事の感覚と合うかを確かめました。</p>
+          <div class="construction-table" role="region" aria-label="月約30時間の内訳（ヒアリング項目を月単位で集計）" tabindex="0">
+            <table>
+              <caption>月約30時間の内訳（ヒアリング項目を月単位で集計）</caption>
+              <thead><tr><th scope="col">業務</th><th scope="col">月の時間</th><th scope="col">計算の根拠</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">貸出・返却・在庫確認・棚卸</th><td>13時間50分</td><td>先ほどの4業務</td></tr>
+                <tr><th scope="row">見積作成</th><td>1時間40分</td><td>10件 × 10分</td></tr>
+                <tr><th scope="row">販売商品の入出荷と予定管理</th><td>5時間50分</td><td>30件 × 10分 ＋ 10件 × 5分</td></tr>
+                <tr><th scope="row">切断販売商品の入出荷・予定・寸法管理</th><td>7時間5分</td><td>10件 × 15分 ＋ 5件 × 15分 ＋ 10件 × 20分</td></tr>
+                <tr><th scope="row">既存業務の小計</th><td><strong>28時間25分</strong></td><td>上記4区分の合計</td></tr>
+                <tr><th scope="row">今後始めたい仕入れ単価の更新</th><td>1時間15分</td><td>月5件 × 15分と仮定</td></tr>
+                <tr><th scope="row">シート上の合計</th><td>29時間40分</td><td>既存業務と新しい作業の合計</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>ここで注意したいのが、どの時間を削減効果の計算に含めるかです。<strong>今の仕事にかけている時間は、項目を足し上げると月約28時間半です。</strong>実際に短縮できる時間を調べる際は、複数の作業を同時に行っている時間が重なっていないかも確認します。</p>
+          <p>仕入れ単価の更新は、これから始めたい仕事です。仮に人が行えば月75分かかると見込みました。この75分を削減効果に加えると、実際に空く時間を多く見積もってしまいます。社内で説明するなら「これまで手が回らなかった単価の見直しを、どれだけ少ない負担で続けられるか」が評価のポイントです。</p>
+        </section>
+
+        <section aria-labelledby="trust">
+          <h2 id="trust">取引先に約束した数量を、予定どおり届けられるか</h2>
+          <p>工数をひと通り計算したところで、ご担当者がもう一つの懸念を挙げました。必要なときに資材が足りなくなることです。私たちは、取引先からの信用に関わる点として書き留めました。</p>
+          <p>約束した数量を出荷できなければ、担当者は代わりの資材を探し、納期を調整し、取引先に事情を説明することになります。その対応が年に何度あるのか、1回あたりいくらかかるのかは、普段の登録件数からは計算できません。だからこそ、取引先に返事をする前に、実際に出荷できる数量を把握しておくことが大切です。</p>
+          <figure class="construction-figure">
+            <img src="../img/inventory-dx-stock.webp" width="1200" height="675" loading="lazy" decoding="async" alt="資材棚の前でタブレットを確認する倉庫担当者">
+            <figcaption>台帳にある数量と、今すぐ出荷できる数量を照合する場面です。（AI生成イメージ）</figcaption>
+          </figure>
+          <h3>事業が伸びたとき、どの仕事が増えるのか</h3>
+          <p>私たちは、今後どの程度の事業拡大を見込んでいるかも伺いました。お客様は売上の伸びを見込む一方、どちらの拠点にも人を配置する必要があり、作業時間が減っても人員を大きく減らすのは難しいと考えていました。</p>
+          <p>そこで、今の人数でより多くの注文に対応するには、どの作業の負担を減らすとよいかを考えました。ヒアリングシートを一緒に見ながら、受注や販売が増えると件数が増えそうな仕事に印を付けていきました。</p>
+          <p>判断が分かれたのは、切断後の寸法管理です。ご担当者は当初、売上の増加とは直接関係しないと考えていました。残った材料の長さが分かって台帳に記録できるのは、売上を計上した後になることが多かったためです。</p>
+          <p>そこで私たちは、注文が増えて材料を切る回数が増えたら、残りの長さを確かめて記録する回数も増えるのではないかと伺いました。</p>
+          <p>先ほどの例では、4メートルの材料から1メートルを切り出して販売すると、残った3メートルを次の注文に使えるよう、台帳に長さを記録します。ご担当者と作業の順番をたどり直し、寸法管理も、切断を伴う注文が増えるほど手間が増える仕事として整理しました。</p>
+          <p>事業が伸びたときにどこが忙しくなるかを見通すには、<strong>今の作業に何分かかるかに加えて、何をきっかけにその作業が発生するのか</strong>も確かめます。</p>
+        </section>
+
+        <section aria-labelledby="choice">
+          <h2 id="choice">開発を請け負う当社が、今回は研修による内製化を提案した理由</h2>
+          <p>初回の打ち合わせでご説明したのは、当社がシステムを開発する方法と、研修で作り方を学んでいただく方法でした。次の打ち合わせで、どちらの案を検討されているかをお尋ねしました。</p>
+          <p>ご担当者は、どちらも検討したいと考えていました。在庫管理のシステム化と社員研修は、もともと別々のご相談だったのです。開発を外部に任せても、社員が身につけた技能はほかの仕事で使えます。</p>
+          <h3>毎月15回繰り返す仕事が、研修の題材になる</h3>
+          <p>一緒にシートを埋めたことで、研修で取り組めそうな仕事が具体的に見えてきました。そこで私たちは、今回洗い出した在庫管理の仕事を題材に、社員の方が自分たちで仕組みを作る方法をご提案しました。</p>
+          <p>例えば、2拠点の在庫確認を題材にするなら、まずは普段の台帳から同じ品番を探し、拠点ごとの数と合計を表示するところまで作ってみます。完成したら、過去に問い合わせを受けた品番で試します。普段は1件に約30分。試作した表があれば、どこまで一人で答えられるでしょうか。</p>
+          <p>合計がすぐに出ても倉庫に電話するなら、次に聞きたいのは電話で何を確認したかです。直前の出荷が未入力かもしれないと分かれば、次の課題は入力のタイミングです。これは研修の進め方の一例で、どの機能から作るかは、手順を確認したうえで決める段階でした。</p>
+          <h3>開発を任せる費用と、社内で作り続ける負担</h3>
+          <p>打ち合わせでは、外注時の初期開発費に加えて、データの読み書きの回数など、利用状況によって運用費が変わる仕組みをご説明しました。研修費については、支援制度を利用できる場合の負担も検討しました。</p>
+          <p>内製でも、サービスの利用料や社員が作業する時間はかかります。一方、今回のように、商品ごとに異なる寸法の扱いや単価の見直しなど、現場で試したい課題が複数あれば、一つの仕事で学んだことを次の改善にも使えます。</p>
+          <p><strong>今の業務量に対してどこまで開発費をかけられるか。担当者が手順を見直し、自分で直せる範囲をどこまで広げたいか。</strong>費用と人材育成の両面から検討し、ご担当者とは研修を通じて内製化を進める方向で合意しました。</p>
+          <figure class="construction-figure">
+            <img src="../img/inventory-dx-training.webp" width="1200" height="675" loading="lazy" decoding="async" alt="講師と受講者がパソコンの表を見ながら操作を確認する様子">
+            <figcaption>研修風景のイメージ（AI生成）</figcaption>
+          </figure>
+          <h3>社員が自分で作れるものと、当社が開発を担ったもの</h3>
+          <p>別の支援先である石川県の医療機関では、職員3名が勤務表の作成、備品使用量の集計、CSVからの提出資料作成をそれぞれ題材に、生成AIとExcel VBAを使って改善ツールを作りました。<a href="voice_y_hospital.html">現場の職員が自分の仕事を持ち寄ったDX研修事例</a></p>
+          <p>同じ企業でも、仕事によって答えは変わります。当社が別のお客様からお引き受けした勤怠・工数管理アプリの開発では、社員本人が登録した内容を上司が確認し、その後の集計に反映する流れを設計しました。入力する人、承認する人、集計を受け取る人にまたがる仕事を、どこまで一つの仕組みにするかを検討した例です。<a href="construction-dx-consulting.html">SharpRiseの受託開発事例「勤怠・工数管理アプリの開発と請求書出力の設計」</a></p>
+        </section>
+
+        <section aria-labelledby="steps">
+          <h2 id="steps">次の打ち合わせまでに、仕事の手順をExcelに書き出す</h2>
+          <p>内製化の方向が決まった後、私たちからお願いしたのは、今の仕事を、誰がどう進めているのか分かるように書き出していただくことでした。お客様の社内では、それまで作業手順書を作る機会がなく、どこまで詳しく書くのかイメージしづらいというお話がありました。</p>
+          <p>そこで、当社からヒアリングで挙がった作業項目をお渡しし、お客様にはExcelに文章で手順を並べていただくという分担を決めました。すべての業務を書き終えるまで待つ必要はありません。一つずつ共有いただければ、こちらでも届いた業務から必要な処理や開発の規模を検討できます。</p>
+          <h3>経営者に説明するなら、この一枚に何を載せるか</h3>
+          <p>ご担当者が社内で説明したかったのは、開発費に見合う効果があるかどうかです。打ち合わせで分かったことと、投資を決める前に確かめたいことを、社内報告の形にまとめ直しました。</p>
+          <div class="construction-table" role="region" aria-label="社内説明用のメモ（打ち合わせ内容を記事用に再構成した例）" tabindex="0">
+            <table>
+              <caption>社内説明用のメモ（打ち合わせ内容を記事用に再構成した例）</caption>
+              <thead><tr><th scope="col">経営者からの質問</th><th scope="col">担当者からの説明</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">どこに時間がかかる？</th><td>2拠点の在庫確認に月7時間半。貸出と返却の登録は合わせて月5時間。</td></tr>
+                <tr><th scope="row">何を守りたい？</th><td>取引先に約束した数量を、予定どおり用意できること。</td></tr>
+                <tr><th scope="row">何を見送った？</th><td>一律の返却期限通知は見送り。Excelで算出済みの稼働率には追加の削減時間を見込まない。</td></tr>
+                <tr><th scope="row">なぜ研修を検討する？</th><td>在庫管理を改善しながら、ほかの業務でも使える技能を社内に残せる。</td></tr>
+                <tr><th scope="row">何を確かめてから投資を決める？</th><td>改善後に残る作業時間、開発と保守に割ける人員・時間、実際の費用と回収期間。</td></tr>
+                <tr><th scope="row">次に誰が何をする？</th><td>SharpRiseが作業項目を共有し、在庫管理の担当者が手順を書き出す。順次、必要な処理を両社で検討する。</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>打ち合わせでは、費用や効果のほかに、経営層への説明についてもう一つ話題が出ました。生成AIを業務に使うとき、社内の情報がどう扱われるのかという懸念に、どう答えるかです。</p>
+          <p>こうした技術的な内容をご担当者だけで説明するのが難しい場合は、<strong>SharpRiseのコンサルタントも社内説明の場に加わることをご提案しました。</strong></p>
+          <p>ここからは、皆さんの会社で同じ検討を進める際に役立つよう、手順の書き方、投資の目安、開発の分担を具体例でご紹介します。</p>
+        </section>
+
+        <section aria-labelledby="practice">
+          <h2 id="practice">自社で試すときは、直近の問い合わせを1件たどる</h2>
+          <p>手順書の「在庫を確認する」という一行を「品番を照合し、台帳の最終更新時刻を見る。今朝の出荷より古ければ倉庫に確認する」と書き換えます。どこで人の判断が必要になるか、初めて担当する人にも伝わります。</p>
+          <div class="construction-table" role="region" aria-label="手順書の記入例｜明日の出荷可否を問い合わせられたら" tabindex="0">
+            <table>
+              <caption>手順書の記入例｜明日の出荷可否を問い合わせられたら</caption>
+              <thead><tr><th scope="col">誰が</th><th scope="col">何をするか</th><th scope="col">判断に迷うとき</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">営業担当</th><td>品番・必要数・希望日・受け取り場所を聞く</td><td>呼び名が違えば寸法を聞いて品番を照合する</td></tr>
+                <tr><th scope="row">営業担当</th><td>拠点別の台帳で使用可能数と確保済みの数を見る</td><td>最終更新が出荷前なら倉庫に確認する</td></tr>
+                <tr><th scope="row">倉庫担当</th><td>未入力の出荷と検品待ちの数量を確認する</td><td>未検品分は回答に含めず、検品予定を伝える</td></tr>
+                <tr><th scope="row">営業担当</th><td>確保した数量と相手先を記録し、返答する</td><td>不足分は別拠点からの到着予定を確認する</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>右端の「判断に迷うとき」に、担当者が長年の経験で補ってきたことが出てきます。台帳の最終更新時刻を見る習慣は、新しい人に伝えて初めて、チームで共有できる手順になります。研修で画面を作るなら、更新時刻を数量の横に出す理由も、ここから説明できます。</p>
+          <p>同じ手順は、出来上がったものを試すときにも役立ちます。出荷直後でまだ台帳を更新していない状態を用意し、普段その仕事をしていない人にも操作してもらう。迷った場所を聞けば、画面の説明を直すのか、更新の担当を決め直すのかを具体的に話せます。</p>
+          <h3>同じ30分でも、どこで時間を使うかによって対策が変わる</h3>
+          <p>問い合わせに30分かかったとき、どの段階で時間を使ったかを聞いてみます。原因が違えば、先に直したい箇所も変わります。</p>
+          <div class="construction-table" role="region" aria-label="在庫の確認に時間がかかる三つの理由" tabindex="0">
+            <table>
+              <caption>在庫の確認に時間がかかる三つの理由</caption>
+              <thead><tr><th scope="col">手が止まる場面</th><th scope="col">原因</th><th scope="col">最初に試すこと</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">台帳を見比べて足す</th><td>拠点によって品番の書き方が違う</td><td>品番を統一し、拠点別の数と合計を並べる</td></tr>
+                <tr><th scope="row">台帳の更新を待つ</th><td>今朝の出荷が反映済みか分からない</td><td>出荷を記録する担当とタイミングを決め、更新時刻を表示する</td></tr>
+                <tr><th scope="row">検品を待つ</th><td>戻った数に補修が必要な分も含まれる</td><td>受領した数と貸せる数を分ける</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section aria-labelledby="investment">
+          <h2 id="investment">DXの費用対効果を逆算する。月に何時間の短縮が必要か</h2>
+          <p>打ち合わせでは、最初にかかる開発費と毎月の運用費を分け、作業時間を金額に換算して、何か月で初期費用に相当するかを考える方法を説明しました。ここでは読者の皆さんが計算を試せるよう、架空の会社の例を使います。以下の金額は当社の見積額や今回のお客様の実績とは別のものです。</p>
+          <p>初期費用を36万円、月額利用料を1万円、社内の作業時間を1時間あたり2,500円とします。運用開始後は、利用者からの質問や台帳の修正に毎月2時間かかります。初期費用には、準備や移行に使う社内の時間も金額に換算して含めたとします。</p>
+          <div class="construction-table" role="region" aria-label="業務時間の短縮幅による3年間の比較（架空例）" tabindex="0">
+            <table>
+              <caption>業務時間の短縮幅による3年間の比較（架空例）</caption>
+              <thead><tr><th scope="col">項目</th><th scope="col">月12時間短縮</th><th scope="col">月6時間短縮</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">短縮した時間の月額換算</th><td>3万円</td><td>1万5,000円</td></tr>
+                <tr><th scope="row">月額利用料と社内運用2時間分</th><td>1万5,000円</td><td>1万5,000円</td></tr>
+                <tr><th scope="row">毎月の差し引き</th><td>1万5,000円</td><td>0円</td></tr>
+                <tr><th scope="row">初期費用を含む3年間の収支（時間を金額に換算）</th><td>プラス18万円</td><td>マイナス36万円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>月12時間なら、差し引き月1万5,000円の24か月分が初期費用の36万円に相当します。短縮時間が半分の月6時間にとどまると、毎月の利用料と運用の手間で効果を使い切る計算です。</p>
+          <p>逆算もできます。3年間で初期費用をまかなうには、36万円を36か月で割った月1万円と、毎月の運用分1万5,000円を合わせて月2万5,000円分が必要です。1時間2,500円なら、目安は<strong>月10時間の短縮</strong>です。これが分かれば、「今挙げた作業のどこを変えれば10時間になるのか」と現場に持ち帰れます。</p>
+          <figure class="construction-figure dx-visual">
+            <figcaption>3年で初期費用をまかなうには？</figcaption>
+            <div class="dx-flow">
+              <div>初期費用の月割り<b>月1万円</b></div>
+              <div>運用分を加える<b>月2万5,000円</b></div>
+              <div>2,500円で割る<b>月10時間</b></div>
+            </div>
+            <small>試算例　初期費用36万円、月の運用費と社内作業分は計1万5,000円、1時間あたり2,500円と仮定。</small>
+          </figure>
+          <p>月10時間という目安は、架空の費用を使った計算結果です。今回のお客様と確認できたのは、在庫確認に月約7時間半かかっているという現状です。実際の投資判断には、どの手順を変えれば何分短くなるかを確かめ、自社の費用で計算し直す必要があります。</p>
+          <h3>空いた時間に何をするかまで、社内の提案に書く</h3>
+          <p>元の作業が月12時間短くなっても、新しい仕組みの運用に2時間使うので、ほかの仕事に回せるのは月10時間です。給与の支払いがその分減るとは限りません。残業が減ったなら勤怠記録や支払額を、見積もりを早く返せたなら問い合わせから回答までの時間を確かめます。</p>
+          <p>今回のように取引先への約束を重視する会社なら、在庫を理由に返答を訂正した件数も記録しておきたいところです。社内報告に「確認時間は短くなったが、返事をやり直す件数が増えた」とあれば、何を直せばよいかを話し合えます。時間と信用の両方を、普段の仕事の中で確かめる方法です。</p>
+        </section>
+
+        <section aria-labelledby="options">
+          <h2 id="options">内製と外注の分担を決め、既製品も同じ条件で試す</h2>
+          <h3>導入後の修正を誰が担い、いつ時間を取れるか</h3>
+          <p>研修を受ける時間は確保できても、その後の修正に使える時間はどうでしょう。週明けに新商品を扱うことになり、金曜の夕方に入力項目の追加を頼まれたとします。変更してよい人は誰か。古いデータも開けるか。担当者が休みなら、どの方法で受注を続けるか。ここまで考えると、社内で引き受けられる範囲が見えてきます。</p>
+          <p>社内で月次帳票の列や並び順は直せても、複数人で同時に操作する仕組みまで検証する余裕がない場合があります。冒頭の例なら、残り10本を見た2人がほぼ同時に8本ずつ確保しようとしたとき、2件目の確定を止め、残り2本と知らせる必要があります。画面を開いた後に数量が変わるため、確定時にもう一度残数を確かめ、数量の更新までを一つの処理にします。</p>
+          <p>こうした在庫の更新処理と同時操作のテストを外部に任せ、帳票は社内で変更できるようにするのも一案です。修正を担当する人の時間が取れない場合は、変更の受付や障害時の対応も見積もりに含めてもらいましょう。</p>
+          <p>今回の商談で比較したのは受託開発と研修による内製の二案です。自社のDXをこれから検討する方は、今ある表や既製サービスも含めて、変更が必要になった日の動きを比べてみてください。</p>
+          <div class="construction-table" role="region" aria-label="在庫管理の仕組みを誰が作り、誰が直すか" tabindex="0">
+            <table>
+              <caption>在庫管理の仕組みを誰が作り、誰が直すか</caption>
+              <thead><tr><th scope="col">進め方</th><th scope="col">向いている状況</th><th scope="col">最初に確かめたいこと</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">今のExcelを改善する</th><td>拠点ごとの表を集計する手間が大きい</td><td>品番と更新方法を統一できるか</td></tr>
+                <tr><th scope="row">既製サービスを使う</th><td>日常の処理が標準機能に収まる</td><td>一部返却や取消を自社の手順で試せるか</td></tr>
+                <tr><th scope="row">研修を受けて内製する</th><td>現場で試しながら項目や帳票を変えたい</td><td>担当者と引き継ぐ人に時間を確保できるか</td></tr>
+                <tr><th scope="row">個別開発を依頼する</th><td>複数部署の承認や基幹システムとの連携が必要</td><td>例外処理と保守の範囲を合意できるか</td></tr>
+                <tr><th scope="row">外部と社内で分担する</th><td>在庫の更新処理は共通で、部門ごとに帳票が違う</td><td>社内で変更できる範囲を切り分けられるか</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>既製品のデモで試すこと。今日、B拠点で45本の注文を受けられるか</h3>
+          <p>説明用に、A拠点から貸し出した50本のうち、20本がB拠点に返ってくる例を考えます。B拠点にはもともと検品済みの在庫が40本あり、うち10本は別の注文に確保済みです。返ってきた20本は検品後に18本が使用可能、2本は補修が必要と分かったとします。</p>
+          <p>下の表では、各時点で初めて45本の問い合わせが来たと仮定します。前の行で注文を確定せず、B拠点からすぐに出せる数量だけで判断してください。</p>
+          <div class="construction-table" role="region" aria-label="一部が別の拠点に返却された場合の数量例" tabindex="0">
+            <table>
+              <caption>一部が別の拠点に返却された場合の数量例</caption>
+              <thead><tr><th scope="col">時点</th><th scope="col">取引先に残る貸出数</th><th scope="col">B拠点で新たに貸せる数</th><th scope="col">45本の注文</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">返却の直前</th><td>50本</td><td>40 − 10 ＝ 30本</td><td>不足</td></tr>
+                <tr><th scope="row">20本が到着、受領を記録</th><td>30本</td><td>検品を待つため30本</td><td>不足</td></tr>
+                <tr><th scope="row">検品が完了</th><td>30本</td><td>30 ＋ 18 ＝ 48本</td><td>受けられる</td></tr>
+                <tr><th scope="row">さらに8本をA拠点へ発送</th><td>30本</td><td>48 − 8 ＝ 40本</td><td>不足</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>最後の8本を、A拠点では受領時に使える数へ加えると決めた場合、輸送中はどちらの拠点でも新しい注文に回せません。移動の途中で問い合わせが来たら、担当者は「今ここにある分」と「到着したら使える分」を分けて案内できます。</p>
+          <p>営業と倉庫の両方に、同じ時点の画面を見てもらい、「今、新たに何本まで貸し出せますか」と聞いてみます。答えが違ったら、それぞれがどの在庫を数えたかを確かめます。続いて、倉庫担当者には補修が必要な2本の所在も確認してもらいます。</p>
+          <p>製品の機能を調べるときは、返却後の検収・整備、移動中の数量、切断後の残りの長さと棚番号がどこに記録されるかに注目してください。次の各社の公開資料で、具体的な機能例を確認できます。</p>
+          <p class="construction-source-note">参考　<a href="https://www.astem.com/fukuroupk/product_kasetu/">ふくろう仮設資材レンタル（検収・整備）</a>、<a href="https://www.cammacs.jp/solution/multi-warehouse/">キャムマックス（移動中の在庫）</a>、<a href="https://soft.mile-stone.co.jp/original-product/hazai-2/">HAZAI（残りの長さと棚番号）</a></p>
+        </section>
+
+        <section aria-labelledby="pilot">
+          <h2 id="pilot">一つの業務から始めるなら、何を記録するか</h2>
+          <p>今回のお客様のように拠点をまたぐ確認が多い場合、最初の試行を小さくする方法があります。問い合わせを受ける窓口は1拠点に絞り、よく動く品番を一つ選びます。その品番については、相手の拠点から出た数や返ってきた数も追います。窓口を絞っても、回答に必要な情報は両方から集めるのがポイントです。</p>
+          <p>変更の前後でそれぞれ1か月、次の三つを同じ条件で記録します。月によって件数に差があるときは、所要時間や訂正率と併せて、問い合わせ件数も記録します。以下は、自社で試す際の測り方の例です。</p>
+          <div class="construction-table" role="region" aria-label="試行前後に比べる三つの数字" tabindex="0">
+            <table>
+              <caption>試行前後に比べる三つの数字</caption>
+              <thead><tr><th scope="col">見たいこと</th><th scope="col">記録する数字</th><th scope="col">読み取り方</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">返事の早さ</th><td>受付から回答までの分数を並べた中央値</td><td>いつもの問い合わせで待ち時間が短くなったか</td></tr>
+                <tr><th scope="row">確認の負担</th><td>担当者全員が手を動かした延べ時間 ÷ 問い合わせ件数</td><td>営業から倉庫へ手間が移っただけかどうか</td></tr>
+                <tr><th scope="row">返事の確かさ</th><td>在庫を理由に数量や納期を訂正した件数 ÷ 回答件数</td><td>速く答えた分、訂正が増えていないか</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>記録例（架空）　受付9時、回答9時20分。営業5分、倉庫5分。回答の訂正なし。</strong></p>
+          <p>営業が倉庫へ電話し、二人で5分間話したとします。取引先が待つ時間はその間の5分、社内で使ったのは二人合わせて10分です。その後、折り返しを待つ15分間に営業が別の見積もりを作っていれば、取引先の待ち時間には15分を加えますが、営業の在庫確認作業に同じ15分を加えると二重に数えてしまいます。</p>
+          <figure class="construction-figure dx-visual">
+            <figcaption>電話で5分話し、折り返しを15分待つとき</figcaption>
+            <div class="dx-label">取引先の待ち時間<b>20分</b></div>
+            <div class="dx-time dx-wait"><span>通話 5分</span><span>折り返し待ち 15分</span></div>
+            <div class="dx-label">社内の延べ作業時間<b>10分</b></div>
+            <div class="dx-time"><span>営業 5分</span><span>倉庫 5分</span></div>
+            <small>通話中は2人が対応。折り返しを待つ間は、別の業務に使えたと仮定しています。</small>
+          </figure>
+          <p>試した結果、営業は早く回答できても倉庫の入力が増えたなら、まず一緒に入力欄を見直します。訂正が増えたなら、その一件を手順書に沿ってたどり直します。どの時点で数字がずれたかが分かると、次の拠点に広げる前に直すべき箇所も絞れます。</p>
+        </section>
+        <p class="construction-source-note">中小企業のDXを外部の支援機関が継続して支える方法については、<a href="https://www.meti.go.jp/policy/it_policy/investment/dx-shien/dx-shien.html">経済産業省「DX支援ガイダンス」</a>も参考になります。</p>
+        <section class="construction-contact" aria-labelledby="consultation">
+          <h2 id="consultation">見積もりを取る前に、社内で説明できる数字をそろえたい方へ</h2>
+          <p>今回のご相談で見えてきたのは、2拠点の在庫確認に月7時間半かかっていたことと、取引先に約束した数量をきちんと届けたいというご担当者の思いでした。どちらも、どこまでシステムに任せるかを考える手がかりです。</p>
+          <p>「納期を答えるたびに倉庫へ電話する」「見積もりのたびに前の担当者に聞く」。帳票が手元になくても、直近で確認に時間がかかった一件をお話しください。誰が何を確かめ、どこに時間がかかり、どんなミスを防ぎたいのかを一緒に整理します。</p>
+          <p>富山を拠点とする合同会社SharpRiseは、中小企業のDXコンサルティングから、システムの受託開発、社員の方が自分で業務を改善するための研修まで手がけています。今の表を手直しするか、自社で作るか、外部に開発を頼むか。進め方を決める前からご相談いただけます。</p>
+          <div class="construction-contact-links">
+            <a href="../inquiry/inquiry_top.html">DXコンサルティングについて相談する</a>
+            <a href="../business/business_consult.html">業務コンサルティングの内容を見る</a>
+          </div>
+        </section>
+      </div>
+
+      <footer class="c-articleFooter">
+        <section class="c-socialShare" aria-labelledby="article-share-heading">
+          <p class="c-socialShare_title" id="article-share-heading">この記事をシェアする：</p>
+          <ul class="c-socialShare_list">
+            <li class="c-socialShare_item">
+              <a href="https://x.com/intent/tweet?url=https%3A%2F%2Fsharprise.jp%2Fnews%2Finventory-dx-consulting.html" id="share-twitter" target="_blank" rel="noopener noreferrer" class="c-socialShare_link c-socialShare_link--twitter">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path d="M22.46,6c-0.77,0.35-1.6,0.58-2.46,0.69c0.88-0.53,1.56-1.37,1.88-2.38c-0.83,0.5-1.75,0.85-2.72,1.05C18.37,4.5,17.26,4,16,4c-2.35,0-4.27,1.92-4.27,4.29c0,0.34,0.04,0.67,0.11,0.98C8.28,9.09,5.11,7.38,3,4.79c-0.37,0.63-0.58,1.37-0.58,2.15c0,1.49,0.75,2.81,1.91,3.56c-0.71,0-1.37-0.2-1.95-0.5c0,0.02,0,0.03,0,0.05c0,2.08,1.48,3.82,3.44,4.21c-0.36,0.1-0.74,0.15-1.13,0.15c-0.27,0-0.54-0.03-0.8-0.08c0.54,1.69,2.11,2.95,4,2.98c-1.46,1.16-3.31,1.84-5.33,1.84c-0.34,0-0.68-0.02-1.02-0.06C3.44,20.29,5.7,21,8.12,21C16,21,20.33,14.46,20.33,8.79c0-0.19,0-0.37-0.01-0.56C21.22,7.78,21.9,6.96,22.46,6z" fill="currentColor"></path></svg>
+                <span class="c-socialShare_text">X（Twitter）</span>
+              </a>
+            </li>
+            <li class="c-socialShare_item">
+              <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fsharprise.jp%2Fnews%2Finventory-dx-consulting.html" id="share-facebook" target="_blank" rel="noopener noreferrer" class="c-socialShare_link c-socialShare_link--facebook">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path d="M20.9,2H3.1C2.5,2,2,2.5,2,3.1v17.8C2,21.5,2.5,22,3.1,22h9.58v-7.75h-2.6v-3h2.6V9c0-2.57,1.57-3.97,3.87-3.97c1.1,0,2.04,0.08,2.32,0.12v2.68l-1.59,0c-1.25,0-1.48,0.59-1.48,1.46v1.91h2.97l-0.39,3h-2.58V22h5.05c0.6,0,1.1-0.5,1.1-1.1V3.1C22,2.5,21.5,2,20.9,2z" fill="currentColor"></path></svg>
+                <span class="c-socialShare_text">Facebook</span>
+              </a>
+            </li>
+            <li class="c-socialShare_item">
+              <a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fsharprise.jp%2Fnews%2Finventory-dx-consulting.html" id="share-line" target="_blank" rel="noopener noreferrer" class="c-socialShare_link c-socialShare_link--line">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path d="M19.11,17.205c-0.372,0-0.713-0.144-0.969-0.404c-0.256-0.26-0.4-0.607-0.4-0.979c0-0.371,0.145-0.718,0.4-0.979c0.257-0.26,0.597-0.404,0.969-0.404s0.713,0.144,0.97,0.404c0.255,0.26,0.399,0.608,0.399,0.979c0,0.372-0.144,0.719-0.399,0.979C19.823,17.061,19.482,17.205,19.11,17.205 M12,2C6.486,2,2,5.589,2,10c0,2.908,1.898,5.515,5.153,6.923c0.425,0.188,0.95,0.468,1.076,1.095c0.103,0.578,0.045,1.148-0.011,1.597c-0.068,0.502-0.355,1.958,1.724,1.064c2.082-0.894,11.158-6.56,12.576-11.096C21.896,5.588,17.411,2,12,2 M6.412,10.925c0-1.699,1.377-3.078,3.078-3.078s3.078,1.379,3.078,3.078s-1.377,3.077-3.078,3.077S6.412,12.624,6.412,10.925 M13.188,14.002c-0.371,0-0.713-0.144-0.969-0.404c-0.256-0.26-0.399-0.607-0.399-0.979c0-0.371,0.144-0.718,0.399-0.978c0.256-0.261,0.598-0.405,0.969-0.405c0.372,0,0.713,0.144,0.97,0.405c0.255,0.26,0.399,0.607,0.399,0.978c0,0.372-0.144,0.719-0.399,0.979C13.901,13.858,13.56,14.002,13.188,14.002 M16.132,13.428h-2.566c-0.173,0-0.313-0.141-0.313-0.316v-0.319c0-0.174,0.141-0.315,0.313-0.315h2.566c0.174,0,0.314,0.142,0.314,0.315v0.319C16.446,13.287,16.307,13.428,16.132,13.428 M8.454,13.568c-0.172,0-0.312-0.14-0.312-0.315v-0.319c0-0.074,0.025-0.142,0.067-0.2l1.962-2.785L8.483,7.522c-0.043-0.056-0.068-0.126-0.068-0.2V7.002c0-0.174,0.14-0.316,0.312-0.316h1.924c0.172,0,0.312,0.142,0.312,0.316v0.319c0,0.075-0.026,0.145-0.07,0.201l-1.411,1.813L10.87,11.23c0.044,0.057,0.07,0.125,0.07,0.201v0.319c0,0.175-0.141,0.315-0.312,0.315L8.454,13.568z" fill="currentColor"></path></svg>
+                <span class="c-socialShare_text">LINE</span>
+              </a>
+            </li>
+            <li class="c-socialShare_item">
+              <button type="button" id="bookmark-page" class="c-socialShare_link c-socialShare_link--bookmark">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                  <path d="M17,3H7C5.9,3,5,3.9,5,5v16l7-3l7,3V5C19,3.9,18.1,3,17,3z M17,18l-5-2.2L7,18V5h10V18z" fill="currentColor"></path>
+                </svg>
+                <span class="c-socialShare_text">ブックマーク</span>
+              </button>
+            </li>
+            <li class="c-socialShare_item">
+              <button type="button" id="copy-link" class="c-socialShare_link c-socialShare_link--copy">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                  <path d="M3.9,12c0-1.71,1.39-3.1,3.1-3.1h4V7H7c-2.76,0-5,2.24-5,5s2.24,5,5,5h4v-1.9H7C5.29,15.1,3.9,13.71,3.9,12z M8,13h8v-2H8V13z M17,7h-4v1.9h4c1.71,0,3.1,1.39,3.1,3.1s-1.39,3.1-3.1,3.1h-4V17h4c2.76,0,5-2.24,5-5S19.76,7,17,7z" fill="currentColor"></path>
+                </svg>
+                <span class="c-socialShare_text">リンクコピー</span>
+              </button>
+            </li>
+          </ul>
+          <p class="c-copy-feedback" id="copy-link-status" role="status"></p>
+        </section>
+        <p class="c-articleTags">タグ：中小企業のDXコンサルティング、在庫管理DX、業務改善コンサルティング、DX研修、システム内製化、北陸・富山</p>
+      </footer>
+    </article>
+
+    <aside class="sidebar right-sidebar construction-archive" aria-labelledby="construction-archive-heading">
+      <h2 id="construction-archive-heading">バックナンバー</h2>
+      <ul data-article-archive>
+        <li><a href="gemini-notebook-case.html">税理士事務所のGemini Notebook導入支援事例｜所内の知識共有からセキュリティ設計まで</a><time datetime="2026-12-16">2026年12月16日</time></li>
+        <li><a href="generative-ai-pricing.html">ChatGPTの料金・利用上限が変わるとき、企業が確認したい3つのこと</a><time datetime="2026-12-09">2026年12月9日</time></li>
+        <li><a href="procurement-dx-case.html">購買業務の効率化事例｜現場ヒアリングから始めた購買管理システム開発</a><time datetime="2026-12-07">2026年12月7日</time></li>
+        <li><a href="voice_y_hospital.html">北陸・石川県の法人向けDX研修事例｜生成AIとExcelで業務改善</a><time datetime="2026-08-16">2026年8月16日</time></li>
+      </ul>
+      <a class="construction-archive-link" href="news.html">ニュース記事一覧を見る</a>
+    </aside>
+  </main>
+
+  <footer class="l-footer">
+    <div class="s-footContent">
+      <nav class="c-footSitemap" aria-label="フッターナビゲーション">
+        <p class="c-footLogo"><a href="../"><img src="../img/Logo2.png" alt="シャープライズのホーム"></a></p>
+        <section>
+          <h3>会社について</h3>
+          <ul>
+            <li><a href="../company/company.html">会社概要</a></li>
+            <li><a href="../business/business.html">事業内容</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>お問い合わせ</h3>
+          <ul>
+            <li><a href="../inquiry/inquiry_top.html">業務コンサルティング事業</a></li>
+            <li><a href="../inquiry/inquiry_iotskill.html">スキルアップ研修事業</a></li>
+            <li><a href="../inquiry/inquiry_iotsolution.html">自社開発事業</a></li>
+            <li><a href="../privacypolicy/privacypolicy.html">プライバシーポリシー</a></li>
+          </ul>
+        </section>
+      </nav>
+      <div class="c-footMeta"><p class="c-footMeta_copy"><small>&copy;2024 sharprise</small></p></div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
+
+

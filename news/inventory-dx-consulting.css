@@ -1,0 +1,110 @@
+.dx-visual {
+  background: #f1f6fa;
+  color: #173956;
+  border-radius: 10px;
+  padding: clamp(14px, 3vw, 30px);
+}
+
+.dx-visual figcaption {
+  color: inherit;
+  margin: 0 0 1em;
+  font-size: clamp(17px, 2vw, 21px);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.dx-visual small {
+  display: block;
+  margin-top: 1.2em;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.dx-flow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.dx-flow div {
+  position: relative;
+  padding: 14px 6px;
+  background: white;
+  border-radius: 6px;
+}
+
+.dx-flow b {
+  display: block;
+  font-size: 18px;
+}
+
+.dx-flow div:last-child {
+  background: #066d69;
+  color: white;
+}
+
+.dx-flow div + div::before {
+  content: "";
+  position: absolute;
+  top: calc(50% - 5px);
+  left: -20px;
+  width: 9px;
+  height: 9px;
+  border-top: 2px solid #55758e;
+  border-right: 2px solid #55758e;
+  transform: rotate(45deg);
+}
+
+.dx-label {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 1em 0 .4em;
+  font-size: 15px;
+}
+
+.dx-track, .dx-time {
+  display: flex;
+  background: #dae6ef;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.dx-track span {
+  width: 100%;
+  height: 18px;
+  background: #066d69;
+}
+
+.dx-time span {
+  width: 25%;
+  text-align: center;
+  padding: 7px 0;
+  font-size: clamp(12px, 2vw, 15px);
+  background: #066d69;
+  color: white;
+}
+
+.dx-wait span + span {
+  flex: 1;
+}
+
+.dx-track span[style],
+.dx-time span:first-child {
+  background: #28577d;
+}
+
+@media (max-width: 720px) {
+  .dx-flow {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .dx-flow div + div::before {
+    top: -20px;
+    left: calc(50% - 5px);
+    transform: rotate(135deg);
+  }
+}
