@@ -1774,6 +1774,22 @@ a:hover {
   font-size: 1.25rem;
 }
 
+.article-cards .p-postList__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: .5rem 0;
+}
+
+.article-cards .p-postList__tags span {
+  color: #075951;
+  background: #dcf0ea;
+  padding: .15rem .75rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  border-radius: 2rem;
+}
+
 .article-cards .p-postList__title {
   margin: .4rem 0;
   font-size: clamp(1.75rem, 2.6vw, 2.1rem);

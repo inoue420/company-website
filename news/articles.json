@@ -1,5 +1,21 @@
 [
   {
+    "title": "DX伴走支援で何を一緒に決めるのか｜食品卸の「明日20本送れますか」を追う",
+    "date": "2026-12-25",
+    "link": "/news/food-dx-support.html",
+    "image": {
+      "src": "/img/food-dx-support.png",
+      "width": 1200,
+      "height": 630
+    },
+    "tags": [
+      "DX伴走支援",
+      "食品卸",
+      "在庫管理"
+    ],
+    "summary": "明日20本送れますか？ 食品卸の在庫管理を例に、限られた在庫を3店舗に配分する判断と、現場で業務ルールを確かめる方法を紹介します。"
+  },
+  {
     "title": "建設業のDXコンサルティング事例｜勤怠・工数管理アプリの開発と請求書出力の設計",
     "date": "2026-12-17",
     "link": "/news/construction-dx-consulting.html",

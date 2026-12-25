@@ -22,6 +22,17 @@
       link.href = article.url.href;
       entry.querySelector('.p-postList__title').textContent = article.title;
       setDate(entry.querySelector('time'), article.date);
+      entry.querySelector('.p-postList__tags')?.remove();
+      if (article.tags?.length) {
+        const tags = document.createElement('span');
+        tags.className = 'p-postList__tags';
+        for (const name of article.tags) {
+          const tag = document.createElement('span');
+          tag.textContent = '#' + name;
+          tags.append(tag);
+        }
+        entry.querySelector('time').after(tags);
+      }
 
       if (article.image?.src) {
         image.src = new URL(`..${article.image.src}`, source).href;

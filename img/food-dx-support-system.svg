@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1030" viewBox="0 0 800 1030" role="img" aria-labelledby="title desc">
+<title id="title">食品卸の発注・在庫管理Webアプリ</title>
+<desc id="desc">店舗の補充希望から倉庫での発注、検品、出庫、店舗での受領、管理者による差異の確認まで。仕入先へのメール送信は担当者が行う。</desc>
+<rect width="800" height="1030" rx="20" fill="#f0f6f6"/>
+<path d="M0 20Q0 0 20 0H780Q800 0 800 20V112H0Z" fill="#123649"/>
+<g font-family="Meiryo,Yu Gothic,sans-serif" font-weight="700" fill="#123649">
+<text x="400" y="71" font-size="40" fill="white" text-anchor="middle">補充の依頼から、店に届くまで</text>
+<path d="M54 179V946" stroke="#92b5b9" stroke-width="6"/>
+<g transform="translate(0 132)">
+<circle cx="54" cy="55" r="29" fill="#007869"/><text x="54" y="66" fill="white" font-size="32" text-anchor="middle">1</text>
+<rect x="104" width="673" height="112" rx="12" fill="white"/>
+<rect x="120" y="13" width="122" height="43" rx="8" fill="#007869"/><text x="181" y="45" font-size="30" text-anchor="middle" fill="white">店舗</text>
+<text x="263" y="46" font-size="34">店舗の補充希望</text>
+<text x="122" y="94" font-size="30">商品・希望数・必要日を登録</text></g>
+<g transform="translate(0 265)">
+<circle cx="54" cy="55" r="29" fill="#34668a"/><text x="54" y="66" fill="white" font-size="32" text-anchor="middle">2</text>
+<rect x="104" width="673" height="112" rx="12" fill="white"/>
+<rect x="120" y="13" width="122" height="43" rx="8" fill="#34668a"/><text x="181" y="45" font-size="30" text-anchor="middle" fill="white">倉庫</text>
+<text x="263" y="46" font-size="34">発注案・引当</text>
+<text x="122" y="94" font-size="30">使える在庫を確保し、不足分を発注</text></g>
+<g transform="translate(0 508)">
+<circle cx="54" cy="55" r="29" fill="#34668a"/><text x="54" y="66" fill="white" font-size="32" text-anchor="middle">3</text>
+<rect x="104" width="673" height="112" rx="12" fill="white"/>
+<rect x="120" y="13" width="122" height="43" rx="8" fill="#34668a"/><text x="181" y="45" font-size="30" text-anchor="middle" fill="white">倉庫</text>
+<text x="263" y="46" font-size="34">倉庫入荷・検品</text>
+<text x="122" y="94" font-size="30">分納ごとにロット・期限・良品数を記録</text></g>
+<g transform="translate(0 640)">
+<circle cx="54" cy="55" r="29" fill="#34668a"/><text x="54" y="66" fill="white" font-size="32" text-anchor="middle">4</text>
+<rect x="104" width="673" height="112" rx="12" fill="white"/>
+<rect x="120" y="13" width="122" height="43" rx="8" fill="#34668a"/><text x="181" y="45" font-size="30" text-anchor="middle" fill="white">倉庫</text>
+<text x="263" y="46" font-size="34">店舗出庫・受領</text>
+<text x="122" y="94" font-size="30">出庫できるロットを期限順に選ぶ</text></g>
+<g transform="translate(0 772)">
+<circle cx="54" cy="55" r="29" fill="#007869"/><text x="54" y="66" fill="white" font-size="32" text-anchor="middle">5</text>
+<rect x="104" width="673" height="112" rx="12" fill="white"/>
+<rect x="120" y="13" width="122" height="43" rx="8" fill="#007869"/><text x="181" y="45" font-size="30" text-anchor="middle" fill="white">店舗</text>
+<text x="263" y="46" font-size="34">店舗出庫・受領</text>
+<text x="122" y="94" font-size="30">到着数を確認し、破損や不足を申請</text></g>
+<g transform="translate(0 904)">
+<circle cx="54" cy="55" r="29" fill="#74491d"/><text x="54" y="66" fill="white" font-size="32" text-anchor="middle">6</text>
+<rect x="104" width="673" height="112" rx="12" fill="white"/>
+<rect x="120" y="13" width="122" height="43" rx="8" fill="#74491d"/><text x="181" y="45" font-size="30" text-anchor="middle" fill="white">管理者</text>
+<text x="263" y="46" font-size="34">差異がある場合</text>
+<text x="122" y="94" font-size="30">申請を承認、または理由を付けて差し戻す</text></g>
+<path d="M150 377V390" stroke="#c5892d" stroke-width="5"/>
+<rect x="104" y="390" width="673" height="100" fill="#ffebc6" rx="12"/>
+<text x="123" y="431" font-size="30" fill="#72450e">注文書PDFを保存 → 担当者がメール送信</text>
+<text x="123" y="473" font-size="30" fill="#72450e">送った後に、アプリで「送付済みを記録」</text>
+</g></svg>

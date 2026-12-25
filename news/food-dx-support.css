@@ -1,0 +1,52 @@
+.food-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .7rem;
+  margin: 1.4rem 0;
+}
+.construction-case .food-tags a {
+  border-radius: 2rem;
+  background: #e0f3ed;
+  padding: .5rem 1.3rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: #065e55;
+}
+.construction-case .food-tags a:is(:hover,:focus-visible) {
+  background: #075951;
+  color: white;
+}
+.construction-case h2 { scroll-margin-top: 9rem; }
+.construction-case .c-articleTitle { text-wrap: balance; }
+.construction-case .construction-diagram a { display: block; cursor: zoom-in; }
+.construction-case .construction-title-subtitle { word-break: normal; }
+.construction-case .c-articleContent p { margin-bottom: 1.4em; }
+.construction-case .reply { background: #edf8f5; padding: 1.6rem; border-left: 4px solid #007869; }
+.construction-case .cta a {
+  display: block;
+  text-align: center;
+  padding: 1.6rem;
+  color: white;
+  font-weight: bold;
+  background: #00675c;
+  border-radius: .6rem;
+}
+.construction-case .hint { display: none; }
+.construction-case .construction-table tr > :first-child { width: 28%; }
+@media (max-width: 600px) {
+  .construction-case .hint { display: block; margin-bottom: -1rem; }
+  .construction-case table:has(th:nth-child(4)) { min-width: 56rem; }
+  .construction-case .construction-table :is(th,td) { padding: .7rem .5rem; }
+  .construction-case .construction-diagram { margin-inline: -1rem; }
+}
+.support-guide { background:#eef7f5; border-left:4px solid #08756b; padding:1em 1.2em; margin:1.5em 0; }
+.support-guide ul { list-style:none; margin:.5em 0 0; padding:0; }
+.support-guide a { display:block; padding:.4em 0; text-decoration:underline; }
+.support-guide li + li { border-top:1px solid #cbdedc; }
+.support-guide li { margin:0; }
+.support-guide a::before { content:"↓ "; color:#007869; }
+.support-note { background:#f3f6fa; padding:1em 1.2em; margin:1.5em 0; border-radius:8px; }
+.support-note h3 { margin-top:0!important; }
+.support-contents summary { color:#155970; cursor:pointer; font-weight:bold; padding:.6em 0; }
+#system, #verify-order { scroll-margin-top:9rem; }
