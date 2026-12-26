@@ -82,13 +82,7 @@
         .map(article => ({ ...article, url: new URL(`..${article.link}`, source) }))
         .sort((a, b) => b.date.localeCompare(a.date));
 
-      if (homeList) {
-        const featured = homeList.querySelector('a').href;
-        const first = articles.find(article => article.url.href === featured);
-        const remaining = articles.filter(article => article !== first);
-        const homeArticles = first ? [first, ...remaining.slice(0, 2)] : remaining.slice(0, 3);
-        showCards(homeList, homeArticles);
-      }
+      if (homeList) showCards(homeList, articles.slice(0, 3));
 
       if (newsIndex) showCards(newsIndex, articles);
       if (archive) showArchive(articles);
