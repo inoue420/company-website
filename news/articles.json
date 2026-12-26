@@ -1,5 +1,21 @@
 [
   {
+    "title": "製造業のDX伴走支援｜生成AIでマクロを作り、作業日報はExcelで自動集計する",
+    "date": "2026-12-26",
+    "link": "/news/manufacturing-dx-ai.html",
+    "image": {
+      "src": "/img/manufacturing-dx-ai.png",
+      "width": 1200,
+      "height": 630
+    },
+    "tags": [
+      "製造業",
+      "DX伴走支援",
+      "生成AI研修"
+    ],
+    "summary": "生成AIに処理の設計とコード作成を任せ、毎日の集計は検証済みのマクロで実行。製造業の作業日報を例に、社員が自分で自動化に取り組むSharpRiseの生成AI研修とDX伴走支援を紹介します。"
+  },
+  {
     "title": "DX伴走支援で何を一緒に決めるのか｜食品卸の「明日20本送れますか」を追う",
     "date": "2026-12-25",
     "link": "/news/food-dx-support.html",
