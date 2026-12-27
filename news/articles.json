@@ -1,5 +1,21 @@
 [
   {
+    "title": "総務DXの伴走支援｜生成AIとExcelで見直す多言語の有給休暇通知",
+    "date": "2026-12-27",
+    "link": "/news/general-affairs-dx.html",
+    "image": {
+      "src": "/img/general-affairs-dx.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "tags": [
+      "総務DX",
+      "生成AI活用",
+      "DX伴走支援"
+    ],
+    "summary": "北陸に拠点を置く製造業のお客様と、有給休暇の通知を作る手順を見直しました。研修で作った3言語対応のExcel帳票をもとに、生成AIで見落としを探す方法と、後任者への引き継ぎで試したいことを紹介します。"
+  },
+  {
     "title": "製造業のDX伴走支援｜生成AIでマクロを作り、作業日報はExcelで自動集計する",
     "date": "2026-12-26",
     "link": "/news/manufacturing-dx-ai.html",

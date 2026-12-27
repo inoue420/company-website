@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>総務DXの伴走支援｜生成AIとExcelで見直す多言語の有給休暇通知 | シャープライズ</title>
+  <meta name="description" content="北陸に拠点を置く製造業のお客様と、有給休暇の通知を作る手順を見直しました。研修で作った3言語対応のExcel帳票をもとに、生成AIで見落としを探す方法と、後任者への引き継ぎで試したいことを紹介します。">
+  <link rel="canonical" href="https://sharprise.jp/news/general-affairs-dx.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SharpRise">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="総務DXの伴走支援｜生成AIとExcelで見直す多言語の有給休暇通知">
+  <meta property="og:description" content="北陸に拠点を置く製造業のお客様と、有給休暇の通知を作る手順を見直しました。研修で作った3言語対応のExcel帳票をもとに、生成AIで見落としを探す方法と、後任者への引き継ぎで試したいことを紹介します。">
+  <meta property="og:url" content="https://sharprise.jp/news/general-affairs-dx.html">
+  <meta property="og:image" content="https://sharprise.jp/img/general-affairs-dx.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="総務DX × 生成AI。合計は14日。このまま配れる？ 4人分の通知を照合する様子（AI生成イメージ）">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="../img/Logo2.png">
+  <link rel="stylesheet" href="../reset.css">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="construction-dx-consulting.css">
+  <link rel="stylesheet" href="article-headings.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@600&amp;display=swap">
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+  <script defer src="../style.js"></script>
+  <script defer src="article-list.js"></script>
+  <script defer src="article-sharing.js"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P5JNF2RSVK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-P5JNF2RSVK');
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://sharprise.jp/#organization",
+        "name": "合同会社SharpRise",
+        "alternateName": "シャープライズ",
+        "url": "https://sharprise.jp/company/company.html",
+        "logo": "https://sharprise.jp/img/Logo2.png"
+      },
+      {
+        "@type": "BlogPosting",
+        "@id": "https://sharprise.jp/news/general-affairs-dx.html#article",
+        "mainEntityOfPage": "https://sharprise.jp/news/general-affairs-dx.html",
+        "headline": "総務DXの伴走支援｜生成AIとExcelで見直す多言語の有給休暇通知",
+        "description": "北陸に拠点を置く製造業のお客様と、有給休暇の通知を作る手順を見直しました。研修で作った3言語対応のExcel帳票をもとに、生成AIで見落としを探す方法と、後任者への引き継ぎで試したいことを紹介します。",
+        "image": "https://sharprise.jp/img/general-affairs-dx.jpg",
+        "datePublished": "2026-12-27",
+        "keywords": ["総務DX","生成AI活用","DX伴走支援","Excelマクロ","多言語対応","再発行・引き継ぎ"],
+        "inLanguage": "ja",
+        "author": {"@id": "https://sharprise.jp/#organization"},
+        "publisher": {"@id": "https://sharprise.jp/#organization"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://sharprise.jp/"},
+          {"@type": "ListItem", "position": 2, "name": "ニュース", "item": "https://sharprise.jp/news/news.html"},
+          {"@type": "ListItem", "position": 3, "name": "総務DXの伴走支援", "item": "https://sharprise.jp/news/general-affairs-dx.html"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="general-affairs-dx.css">
+</head>
+<body>
+<div class="wrapper">
+  <header class="l-header">
+    <div class="s-headPrimary">
+      <p class="c-primaryLogo"><a href="../"><img src="../img/Logo2.png" alt="シャープライズのホーム"></a></p>
+      <nav class="c-globalNav" aria-label="メインナビゲーション">
+        <ul class="c-globalNav_list">
+          <li><a href="../company/company.html" class="m-globalNav_listLink u-flxAlign_c">会社概要</a></li>
+          <li>
+            <a href="../business/business.html" class="m-globalNav_listLink u-flxAlign_c">事業内容<span class="m-arrow"></span></a>
+            <ul class="m-dropMenu">
+              <li><a href="../business/business_consult.html">業務コンサルティング事業</a></li>
+              <li><a href="../business/business_skillup.html">スキルアップ研修事業</a></li>
+              <li><a href="../business/business_iotsolution.html">自社開発事業</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div class="c-navIcon"><span></span></div>
+      <div class="c-primarySub">
+        <div class="c-urgeInquiry"><a href="../inquiry/inquiry_top.html" class="m-urgeInquiry_btn">お問い合わせ</a></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="construction-case">
+    <nav class="construction-breadcrumb" aria-label="パンくずリスト">
+      <ol>
+        <li><a href="../">ホーム</a></li>
+        <li><a href="news.html">ニュース</a></li>
+        <li aria-current="page">総務DXの伴走支援</li>
+      </ol>
+    </nav>
+
+    <article class="c-article" id="article">
+      <header class="c-articleHeader">
+        <h1 class="c-articleTitle">総務DXの伴走支援<span class="construction-title-separator">｜</span><span class="construction-title-subtitle">生成AIとExcelで見直す多言語の有給休暇通知</span></h1>
+<p class="c-articleMeta"><time datetime="2026-12-27">2026年12月27日</time> 執筆 <a href="../company/company.html">合同会社SharpRise</a></p><nav class="leave-tags" aria-label="タグから関連する章へ"><a href="#c1">#総務DX</a><a href="#c2">#生成AI活用</a><a href="#c1">#DX伴走支援</a></nav></header>
+<div class="c-articleContent">
+<figure class="construction-figure"><img src="../img/general-affairs-dx.jpg" width="1200" height="630" fetchpriority="high" alt="総務DX × 生成AI。合計は14日。このまま配れる？ 4人分の通知を照合する様子（AI生成イメージ）"></figure>
+<p>SharpRiseは、北陸に拠点を置く製造業のお客様と一緒に、<strong>総務が有給休暇の通知を作る手順を見直しました。</strong></p>
+<p>研修で作ったのは、日本語・ベトナム語・インドネシア語の3言語に対応したExcel帳票です。マクロを使って、従業員ごとの氏名と休暇日数を差し込み、1枚の用紙に4人分ずつ印刷できます。</p>
+<p>印刷を終えた総務の方は、どこを確かめてから本人に渡せばよいでしょうか。</p>
+<p>ここからは、研修で作った帳票をもとに、普段の読み合わせで見落としやすいミスを生成AIで洗い出す方法をご紹介します。人物や日数、印刷ミスは架空のものです。生成AIへの質問と検証手順も、この記事のために用意しました。</p>
+<figure class="construction-figure construction-diagram"><a href="../img/general-affairs-dx-check.svg" aria-label="図を拡大　一覧と印刷結果で繰越と新規付与が逆でも、合計は同じです。"><img src="../img/general-affairs-dx-check.svg" width="900" height="420" loading="lazy" decoding="async" alt="確認済みの一覧は繰越4日、新規付与10日。印刷結果は繰越10日、新規付与4日。ともに合計14日。"></a><figcaption>一覧と印刷結果で繰越と新規付与が逆でも、合計は同じです。</figcaption></figure>
+<p>一覧では、前年度からの繰越が4日、今年度の新規付与が10日です。ところが、印刷した通知では繰越が10日、新規付与が4日。合計はどちらも14日なので、合計欄を読み合わせただけでは気づけません。</p>
+<p>この1通は渡せません。では、隣に積んである通知は配ってもいいのでしょうか。</p>
+<p>判断の分かれ目は、どこで数字が入れ替わったかです。まず、総務の担当者が一覧と通知をどう照らし合わせているか、普段の作業をたどってみます。</p>
+<nav class="construction-toc" aria-label="記事の目次"><b>目次</b><a href="#c1">1．総務とSharpRiseは何を一緒に決めるか</a><a href="#c2">2．生成AIで探す、合計だけでは分からないミス</a><a href="#c3">3．なぜ、あえてExcelマクロを選ぶのか</a><a href="#c4">4．8人のうち、先に7人分を印刷する</a><a href="#c5">5．後任の方に、Bさんの通知だけを刷り直してもらう</a></nav>
+<h2 id="c1">1．総務とSharpRiseは何を一緒に決めるか</h2>
+<p>たとえば、年に一度、従業員に有給休暇の通知を配る工場を考えてみましょう。総務の担当者は、前年のファイルに今年の数字を貼り付けます。外国語版の印刷方法だけは、前任者に電話で聞いています。印刷が終わると、一人が一覧を読み上げ、もう一人が手元の通知と照らし合わせます。</p>
+<p>「差し込みを自動化したい」とご相談を受けたとき、私たちがまず伺うのは、この読み合わせで何を確かめているかです。</p>
+<p>二人で電卓をたたいて合計を確かめる作業なら、Excelに任せられます。では、読み合わせの途中で「この人、先月、希望の言語を変えましたよね」と気づいたときはどうでしょう。変更の連絡が一覧に反映されていなければ、何度刷り直しても通知は去年と同じ言語のままです。</p>
+<figure class="construction-figure"><img src="../img/general-affairs-dx-meeting.webp" width="1200" height="675" loading="lazy" decoding="async" alt="総務担当者が紙の帳票を指し、支援担当者と確認している様子"><figcaption>普段の読み合わせでどこを見ているか、実際の帳票に沿って伺います。（AI生成イメージ）</figcaption></figure>
+<p>研修で使った一覧には、「名前」「言語」「前年度残数」「今年度付与」の4列があります。通知は3言語とも両面印刷で、表面には休暇日数の合計と内訳のほか、本人が休暇を取った日を書き込む欄も設けています。</p>
+<p>外国語版の一部の見出しは、上の行が日本語、下の行が現地語です。日本語だけを見て数字を確かめていると、下の行に古い表現が残っていても気づけません。</p>
+<p>一方、印刷した通知をいくら見ても分からないことが、元の一覧に二つあります。</p>
+<p><strong>「前年度残数」の数字を、そのまま今年度の繰越欄に入れてよいですか。</strong></p>
+<p>年度末に残っていた日数と、翌年度に繰り越せる日数。「前年度残数」という列名だけでは、どちらの数字か分かりません。別の台帳で確認が必要なら、誰が照合し、どの段階で通知用の数字を確定するかを決めます。</p>
+<p><strong>「言語」が空欄の人には、どの用紙を用意しますか。</strong></p>
+<p>研修で使った一覧には、「言語」が空欄の行もあります。空欄なら日本語で印刷する決まりなのか、まだ本人の希望を聞いていないのか。まず、普段この欄に入力している方に尋ねます。ここでは特に決まりがないと仮定し、本人の希望が分かるまで、その人の通知は印刷しません。</p>
+<p>一覧の各列が通知のどの欄に当たるかを、総務の方と一緒に対応表にまとめます。対応表には、言語が空欄だったときに誰が本人に希望を聞くかも書いておきます。</p>
+<div class="construction-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>担当</th>
+<th>受け持つこと</th>
+<th>結果を確かめる方法</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>SharpRise</td>
+<td>今の手順を聞き取り、差し込み用のExcelを試作する</td>
+<td>言語が未確認の人も一覧に加え、想定どおり印刷を保留できるか総務と試す</td>
+</tr>
+<tr>
+<td>総務</td>
+<td>数字の出所、発行を保留する条件、訂正の承認者を決める</td>
+<td>元の記録と本人に渡す紙を突き合わせる</td>
+</tr>
+<tr>
+<td>各言語を確認できる人</td>
+<td>現地語の見出しと説明文を読む</td>
+<td>印刷見本を見て、どの欄に何日と書いてあるかを答える</td>
+</tr>
+</tbody></table></div>
+<p>担当者が替わっても、対応表と発行条件を見れば、どの通知を配ってよいか、どれを保留すべきかが分かるようにします。Excelで差し込みを自動化する前に、今の読み合わせではどんなミスを見逃しそうか、生成AIにも尋ねてみます。</p>
+<h2 id="c2">2．生成AIで探す、合計だけでは分からないミス</h2>
+<h3>従業員の名簿を使わずに試す</h3>
+<p>読み合わせの練習には、架空の従業員2人のデータを使います。AさんもBさんも、使える有給休暇は合計14日です。ただし、繰越と新規付与の内訳は違います。</p>
+<p>社内のExcelから氏名の列だけを消しても、別のシートに名簿が残っていたり、部署や日付の組み合わせから個人が分かったりすることがあります。そこで、新しい文書に必要な項目だけを書き出し、数字も一から作ります。</p>
+<p>実務で個人情報の入力を検討するときは、<a href="https://www.ppc.go.jp/files/pdf/230602_alert_generative_AI_service.pdf">個人情報保護委員会の注意喚起</a>を参照し、特定した利用目的の範囲や、入力した個人データが応答の生成以外に利用されるかを確認します。社内で利用を認めた環境か、履歴を誰が閲覧できるか、どこまで保存されるかも事前に確認しておきます。</p>
+<h3>AさんとBさんの内訳を入れ替えてみる</h3>
+<p>まず、総務の方に一覧と通知を見比べてもらい、どの欄で取り違えに気づいたかを伺います。生成AIには、あらかじめ取り違えの内容を伝え、どの確認方法ならミスを見つけられるかを整理してもらいます。</p>
+<blockquote>
+<p>Aさんは繰越4日、新規付与10日。Bさんは繰越2日、新規付与12日です。印刷した通知には、Aさんの氏名の下にBさんの内訳が、Bさんの氏名の下にAさんの内訳が入っています。発行件数、合計日数、本人ごとの内訳のうち、どれを確かめれば間違いに気づけますか。一覧の数字と印刷した数字を表に並べてください。</p>
+</blockquote>
+<div class="construction-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>検査</th>
+<th>正しい状態</th>
+<th>入れ替えた状態</th>
+<th>判定</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>発行件数</td>
+<td>2人</td>
+<td>2人</td>
+<td>見つからない</td>
+</tr>
+<tr>
+<td>2人の総日数</td>
+<td>28日</td>
+<td>28日</td>
+<td>見つからない</td>
+</tr>
+<tr>
+<td>繰越だけの合計</td>
+<td>6日</td>
+<td>6日</td>
+<td>見つからない</td>
+</tr>
+<tr>
+<td>新規付与だけの合計</td>
+<td>22日</td>
+<td>22日</td>
+<td>見つからない</td>
+</tr>
+<tr>
+<td>Aさんの繰越と新規</td>
+<td>4日と10日</td>
+<td>2日と12日</td>
+<td>不一致</td>
+</tr>
+<tr>
+<td>Bさんの繰越と新規</td>
+<td>2日と12日</td>
+<td>4日と10日</td>
+<td>不一致</td>
+</tr>
+</tbody></table></div>
+<p>繰越の合計は6日、新規付与の合計は22日。AさんとBさんの内訳をそっくり入れ替えても、列ごとの合計は変わりません。総務の二人が従業員ごとに合計を読み合わせても、どちらの通知も「14日」で通ってしまいます。</p>
+<p>そこで、手順書には「氏名を照合したら、繰越、新規付与の順に読み合わせる」と書きます。Aさんの行で、一覧を読む人が「繰越4日」と言えば、通知を見ている人は「こちらは2日です」と、その場で違いに気づけます。</p>
+<p>Excelに照合を任せるときも、同じ取り違えをわざと起こしてみます。AさんとBさんの両方に不一致の印が付けば、合計だけでは拾えなかったミスも見つけられます。</p>
+<h3>補足｜同じ14日でも、内訳を残す理由</h3>
+<p>次の2人も合計は14日です。今度はどちらの通知も正しく印刷されています。会社が年5日の年休を取得させる義務を負うのは、このうち一人だけです。</p>
+<div class="construction-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>架空の従業員</th>
+<th align="right">確認済みの繰越</th>
+<th align="right">今回の法定の新規付与</th>
+<th align="right">付与直後の合計</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>甲さん</td>
+<td align="right">4日</td>
+<td align="right">10日</td>
+<td align="right">14日</td>
+</tr>
+<tr>
+<td>乙さん</td>
+<td align="right">6日</td>
+<td align="right">8日</td>
+<td align="right">14日</td>
+</tr>
+</tbody></table></div>
+<p>ここでは、法定の年次有給休暇を年に一度まとめて付与する場合を考えます。分割付与などの特別な事情はないものとします。</p>
+<p>甲さんの法定の新規付与は10日なので、会社は甲さんに年5日の年休を取得させる必要があります。乙さんの新規付与は8日です。対象かどうかを判断する際に繰越分は含めないため、乙さんは対象外です。詳しくは<a href="https://www.check-roudou.mhlw.go.jp/lp/hatarakikata/">厚生労働省「確かめよう労働条件」</a>をご覧ください。</p>
+<p>対象者については、原則として基準日から1年以内に5日を取得させるのが使用者の義務です。本人が請求して取得した日数や、計画的付与で取得した日数はその5日から差し引きます。すでに本人が3日取得し、計画的付与で別の2日を取得していれば、会社がさらに5日を指定する必要はありません。</p>
+<p>本人に渡す通知で伝えたいのは、いつ、何日増えたかです。一方、会社が従業員ごとに取得の時季、日数、基準日を記録するのが年次有給休暇管理簿です。<a href="https://www.mhlw.go.jp/content/11201250/000487338.pdf">厚生労働省の解説資料の5〜6ページ</a>では、使用者の対応と管理簿の記載事項を確認できます。</p>
+<h3>印刷見本からは分からないこと</h3>
+<p>氏名も日数も正しいのに、本人に渡せないのはどんなときでしょうか。今度は、印刷見本を見れば気づけるミスと、ほかの記録を調べないと分からないミスを、生成AIに分けてもらいます。</p>
+<blockquote>
+<p>通知には3種類の言語版があり、1枚に4人分ずつ両面印刷します。1人目と5人目の表面を見たところ、氏名も日数も正しく印刷されていました。それでも配布を見合わせる理由を三つ挙げてください。手元の見本で分かることと、ほかの資料が必要なものを分けてください。</p>
+</blockquote>
+<p>次の表は、見落としそうな点を三つ挙げ、誰が何を確かめるかを整理した例です。</p>
+<div class="construction-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>生成AIの提案例</th>
+<th>SharpRiseが確かめること</th>
+<th>総務が決めること</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>見ていない位置に誤りが残る</td>
+<td>1人目と5人目の位置を調べ、枠ごとの見出しの参照先を追う</td>
+<td>誰が文言を直し、どの版を承認するか</td>
+</tr>
+<tr>
+<td>裏面だけ言語が違う</td>
+<td>両面で印刷し、切り分けて表裏を照合する</td>
+<td>誰が言語を確認し、どこまで配布を止めるか</td>
+</tr>
+<tr>
+<td>希望言語の変更が一覧に反映されていない</td>
+<td>変更の受付記録と一覧の言語欄を照合する</td>
+<td>誰が一覧を直し、保留を解除するか</td>
+</tr>
+</tbody></table></div>
+<p>第1章で「この人、先月、希望の言語を変えましたよね」と気づく場面を例に挙げました。一覧が去年のままなら、そこから印刷した通知も去年と同じ言語です。一覧と通知の内容が一致していても、本人の希望とは違います。</p>
+<p>そこで、印刷前に変更の受付記録と一覧の「言語」欄を照らし合わせます。使う言語が決まったら、次は、言語ごとに対象者を分けて印刷する作業です。</p>
+<h2 id="c3">3．なぜ、あえてExcelマクロを選ぶのか</h2>
+<p>年に一度、数人分を印刷する程度なら、まず照合表を直してみます。それで十分に手間が減れば、マクロを新たに作る必要はありません。</p>
+<p>一方、名簿を言語別に分けて4人分ずつ転記する作業を何度も繰り返すなら、マクロを使うと年間で何時間短縮できるかを見積もります。短縮できる時間を人件費に換算し、開発費と毎年の保守費に見合うかを検討します。</p>
+<div class="construction-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>選択肢</th>
+<th>任せられる作業</th>
+<th>費用をかける判断の目安</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Excelの標準機能</td>
+<td>見出しをセル参照でそろえ、数式で内訳を照合する</td>
+<td>更新箇所を減らすだけなら、ここで十分</td>
+</tr>
+<tr>
+<td>Excelマクロ</td>
+<td>言語別に対象者を分け、4枠ずつ差し込み、次の用紙に移る前に枠をクリアする</td>
+<td>転記や印刷準備にかかる時間を毎年短縮できる</td>
+</tr>
+<tr>
+<td>専用システム・アプリ</td>
+<td>本人による残日数の照会や複数拠点の申請・承認を扱う</td>
+<td>紙を作る前後の業務まで一緒に変えたい</td>
+</tr>
+</tbody></table></div>
+<p>従業員がスマートフォンで残日数を確認したり、複数の拠点から休暇を申請したりするところまで見直すなら、専用のデスクトップシステムやアプリも検討します。</p>
+<p>今回の業務で手間がかかるのは、一覧から対象者を選び、言語ごとに4人分ずつ転記する作業です。<strong>開発費や翌年以降の保守費、担当者の使いやすさを考え、私たちはあえてExcelマクロを選びました。</strong> 使い慣れた一覧とひな型を生かせば、総務の方はいつものExcelで氏名と日数を確かめ、そのまま印刷できます。</p>
+<h3>1人目も5人目も正しい。では、3人目は？</h3>
+<p>第2章の印刷見本で確認したのは、1人目と5人目の通知でした。</p>
+<p>練習用のひな型では、左上、右上、左下、右下の順に4人分を並べます。<strong>1人目も、次の用紙に移った5人目も、印刷されるのは左上です。</strong> 2枚の用紙を見たのに、確かめたのは4枠のうち1か所だけ。左下にある3人目の通知は、まだ見ていません。</p>
+<figure class="construction-figure"><img src="../img/general-affairs-dx-proof.webp" width="1200" height="675" loading="lazy" decoding="async" alt="4人分の案内を並べた印刷見本の左下をペンで指す手元"><figcaption>左上だけでなく、下段の見出しにも修正が反映されたかを確かめます。（AI生成イメージ）</figcaption></figure>
+<p>外国語版の「今年度、新しく付与された日数」という見出しは、どの枠も同じに見えます。ところが、右上の枠は左上のセルを参照し、下の2枠には同じ文言を直接入力してあります。</p>
+<p>左上の見出しだけを書き換えて、AさんからEさんまでの5人分を印刷します。</p>
+<div class="construction-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>見出しの更新方法</th>
+<th>左上 A</th>
+<th>右上 B</th>
+<th>左下 C</th>
+<th>右下 D</th>
+<th>次の紙の左上 E</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>左上だけを変更</td>
+<td>新</td>
+<td>新</td>
+<td>旧</td>
+<td>旧</td>
+<td>新</td>
+</tr>
+<tr>
+<td>4枠の参照先をそろえて変更</td>
+<td>新</td>
+<td>新</td>
+<td>新</td>
+<td>新</td>
+<td>新</td>
+</tr>
+</tbody></table></div>
+<figure class="construction-figure construction-diagram"><a href="../img/general-affairs-dx-slots.svg" aria-label="図を拡大　上段だけが連動する例。左上を直しても、CさんとDさんの見出しは旧表記です。"><img src="../img/general-affairs-dx-slots.svg" width="900" height="420" loading="lazy" decoding="async" alt="上段だけが連動する例。左上を直しても、CさんとDさんの見出しは旧表記です。"></a><figcaption>上段だけが連動する例。左上を直しても、CさんとDさんの見出しは旧表記です。</figcaption></figure>
+<p>3人目のCさんと4人目のDさんの通知には、古い外国語の見出しが残りました。日本語の行は正しいので、そこだけを読み合わせても気づけません。</p>
+<p>翌年からは総務の方が一か所直せば済むように、言語ごとに見出しの入力欄を一つにまとめ、4枠とも同じセルを参照するようにします。これにはExcelの標準機能を使います。マクロに任せるのは、一覧から対象者を順に読み込み、4人ごとに用紙を切り替える作業です。</p>
+<p>最後に、総務の方に見出しを一度だけ書き換えてもらいます。1枚目の4枠も、2枚目の左上も変わっていれば、来年からは文言を直すたびに開発者に修正を依頼せずに済みます。</p>
+<h3>年度と付与日は、どの記録で確かめるか</h3>
+<p>前年のファイルを使うときは、見出しのほかにも注意が必要です。元の一覧にあるのは、名前、言語、前年度残数、今年度付与の4列です。今年の数字を貼り付けても、通知の年度や付与日、裏面の説明は去年のままです。</p>
+<p>そこで、印刷見本を総務の方と見ながら、各欄の内容をどの記録と照合するか、誰がいつ確認するかを決めます。</p>
+<div class="construction-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>用紙の項目</th>
+<th>どこを見て決めるか</th>
+<th>いつ、誰が確認するか</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>宛名</td>
+<td>対象者一覧の氏名と、本人を特定するための社内の識別情報</td>
+<td>発行ごとに総務が照合</td>
+</tr>
+<tr>
+<td>使う言語</td>
+<td>本人の希望を確認した記録</td>
+<td>初回と変更時に受付担当が更新</td>
+</tr>
+<tr>
+<td>繰越・新規付与</td>
+<td>総務が確定した二つの内訳</td>
+<td>差し込み前に年休担当が確認</td>
+</tr>
+<tr>
+<td>年度・基準日</td>
+<td>対象者ごとの付与記録</td>
+<td>一括で同じ日を入れられるか年休担当が判断</td>
+</tr>
+<tr>
+<td>裏面の説明</td>
+<td>確認済みの原稿と各言語版</td>
+<td>改訂時に総務と言語確認者が照合</td>
+</tr>
+</tbody></table></div>
+<p>たとえば、全員の付与日が4月1日なら、日付は一度入力すれば済みます。入社日によって付与日が違う会社なら、個人ごとの記録から取り込むか、付与日ごとに印刷を分けます。社員を識別する情報や確認記録は、必要に応じて新たに加える項目です。</p>
+<h2 id="c4">4．8人のうち、先に7人分を印刷する</h2>
+<p>AさんからHさんまでの8人に通知を配ります。ベトナム語版を希望するのは5人、インドネシア語版と日本語版を希望するのはそれぞれ1人です。Hさんだけは、まだ希望の言語が分かりません。Hさんの分はいったん保留し、残る7人分を言語ごとに印刷します。</p>
+<h3>5人目を印刷したら、残りの3枠も見る</h3>
+<p>まず、ベトナム語の5人分です。用紙1枚に4人分が入るので、2枚目に印刷するのはEさんだけです。表のかっこ内は、繰越日数と新規付与日数を順に示しています。</p>
+<div class="construction-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>用紙</th>
+<th>左上</th>
+<th>右上</th>
+<th>左下</th>
+<th>右下</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1枚目</td>
+<td>A（4＋10）</td>
+<td>B（2＋12）</td>
+<td>C（0＋10）</td>
+<td>D（3＋11）</td>
+</tr>
+<tr>
+<td>2枚目</td>
+<td>E（1＋10）</td>
+<td>空き</td>
+<td>空き</td>
+<td>空き</td>
+</tr>
+</tbody></table></div>
+<p>2枚目で見るのは、Eさんの通知が入る左上以外の3枠です。1枚目のBさん、Cさん、Dさんの氏名や日数が残っていないかを確かめます。続いてインドネシア語版を1人分印刷し、裏面の説明もベトナム語からインドネシア語に切り替わったかを確かめます。</p>
+<p>もう一つ試したいのが、Cさんの繰越欄です。Cさんは、繰越がないと確認できているので「0日」です。では、まだ確認できず、欄が空白だったらどうなるでしょう。試しに「0」を消し、Cさんの通知が印刷されず、保留の一覧に名前が載るかを確かめます。</p>
+<h3>用紙は4枚、通知は7通</h3>
+<p>Cさんの繰越を0日に戻し、7人分の印刷に必要な用紙を数えます。前の用紙に空きがあっても、言語が変わるたびに新しい用紙を使います。</p>
+<div class="construction-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>対象</th>
+<th>通知言語</th>
+<th align="right">予定人数</th>
+<th align="right">用紙</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A〜E</td>
+<td>ベトナム語</td>
+<td align="right">5人</td>
+<td align="right">2枚</td>
+<td>発行</td>
+</tr>
+<tr>
+<td>F</td>
+<td>インドネシア語</td>
+<td align="right">1人</td>
+<td align="right">1枚</td>
+<td>発行</td>
+</tr>
+<tr>
+<td>G</td>
+<td>日本語</td>
+<td align="right">1人</td>
+<td align="right">1枚</td>
+<td>発行</td>
+</tr>
+<tr>
+<td>H</td>
+<td>未確認</td>
+<td align="right">1人</td>
+<td align="right">0枚</td>
+<td>保留</td>
+</tr>
+</tbody></table></div>
+<figure class="construction-figure construction-diagram"><a href="../img/general-affairs-dx-batch.svg" aria-label="図を拡大　A〜Gさんの7通を4枚に印刷。Hさんの分は希望言語の確認まで保留します。"><img src="../img/general-affairs-dx-batch.svg" width="900" height="420" loading="lazy" decoding="async" alt="A〜Gさんの7通を4枚に印刷。Hさんの分は希望言語の確認まで保留します。"></a><figcaption>A〜Gさんの7通を4枚に印刷。Hさんの分は希望言語の確認まで保留します。</figcaption></figure>
+<p>4枚に16人分の枠があり、9枠は空いたままです。日本語版に空きがあっても、希望を聞く前にHさんの分をそこへ入れるわけにはいきません。</p>
+<p>保留の一覧には、誰がいつまでにHさんの希望を聞き、返事が来たら誰が印刷するかを書いておきます。後日、Hさんがベトナム語を希望していると分かったら、新しい用紙の左上にHさんの分だけを印刷します。</p>
+<p>Bさんの通知が2通あり、Hさんの分が抜けていても、合計は同じ8通です。そこで、通知を1通ずつ仕分けながら、名簿の氏名の横に印を付けます。印のない人や、印が二つ付いた人がいれば、どの通知が足りないか、どれが重複しているかが分かります。</p>
+<h3>誰の分まで配布を止めるか</h3>
+<p>Hさんの希望が分からない間も、ほかの7人分は印刷できました。一方、Aさんの通知で繰越と新規付与が逆になっていたら、まず、同じ処理で印刷した分の配布を止めます。ひな型に原因があれば、ほかの人の通知にも同じ誤りがあるかもしれません。</p>
+<div class="construction-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>見つかったこと</th>
+<th>いったん配布を止める範囲</th>
+<th>再開前の確認</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1人の通知言語が未確認</td>
+<td>本人分</td>
+<td>希望言語の記録と使用する版を照合</td>
+</tr>
+<tr>
+<td>一つの言語版の裏面が旧版</td>
+<td>その版を使った分</td>
+<td>新しい説明と表裏の組み合わせを確認</td>
+</tr>
+<tr>
+<td>内訳が逆で原因が分からない</td>
+<td>共通処理を通った分をいったん保留</td>
+<td>原因と影響範囲を特定し、修正後に再照合</td>
+</tr>
+</tbody></table></div>
+<p>試作の段階で、総務責任者と印刷担当者に、机の上で見本を二つの束に分けてもらいます。すぐに配れる分と、確認が済むまで配布を保留する分です。</p>
+<p>保留した分については、総務責任者が元の記録と修正後の見本を照らし合わせます。そのうえで、誰の分から配ってよいかを印刷担当者に伝えます。</p>
+<h3>「14日」と読んだ人は、何日増えたと思うか</h3>
+<p>本人の希望どおりの言語で印刷しても、日数の伝え方には注意が要ります。「今年度は14日です」とだけ書くと、今年新しく14日もらえたと受け取る人もいるでしょう。翻訳する前に、まず総務の方と日本語の文面を見直します。</p>
+<blockquote>
+<p>4月1日時点で使える年次有給休暇は、合計14日です。前年度から繰り越した分が4日、4月1日に新しく付与された分が10日です。</p>
+</blockquote>
+<p>生成AIには、日付や日数を読み違えそうな表現を挙げてもらいます。各言語の印刷見本ができたら、その言語を読める方に、次の二つを尋ねます。</p>
+<ul>
+<li>新しく付与されたのは何日ですか。</li>
+<li>前年度から繰り越した分は、どの欄にありますか。</li>
+</ul>
+<p>一問目の答えは「10日」です。二問目では、繰越の「4日」の欄を指してもらいます。もし、新しく付与された日数を「14日」と読み取った方がいれば、新規付与と合計の見出しを見直します。</p>
+<p>次に、使用日欄に「4月10日」と書き込み、1日分の年休を使った場合を考えます。それ以外に増減がなければ、4月1日の付与直後は14日、4月11日の残りは13日です。二つの数字が区別しにくいときは、日本語の原稿に戻り、付与日と使用日を見分けられるかを確かめます。</p>
+<h3>問い合わせ先が変わったときのために</h3>
+<p>問い合わせ先が総務の内線から専用窓口に変わったとします。日本語版は直しても、ベトナム語版やインドネシア語版の裏面に古い番号が残っているかもしれません。</p>
+<p>たとえば「第3版で裏面の問い合わせ先を変更」と記録し、言語ごとに確認者と確認日を残します。総務と各言語の担当者が確認を終えたものだけを発行用のフォルダーに入れておけば、印刷担当者が更新日時を頼りにファイルを選ぶ必要はありません。</p>
+<h3>補足｜公的な用語例と、自社で確認する文言を分ける</h3>
+<p>「年次有給休暇」の訳語は、厚生労働省の資料でも確認できます。</p>
+<div class="construction-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>言語</th>
+<th>資料に出てくる表現</th>
+<th>使われている場面</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ベトナム語</td>
+<td>Nghỉ phép năm</td>
+<td><a href="https://www.mhlw.go.jp/new-info/kobetu/roudou/gyousei/kantoku/dl/vietnam.pdf">労働条件ハンドブック（PDFの8枚目、紙面07）</a>で年休制度を説明する見出し</td>
+</tr>
+<tr>
+<td>インドネシア語</td>
+<td>Cuti tahunan berbayar</td>
+<td><a href="https://www.mhlw.go.jp/new-info/kobetu/roudou/gyousei/kantoku/dl/040325-7.pdf">労働条件通知書（PDFの2枚目）</a>で休暇の日数を示す項目</td>
+</tr>
+</tbody></table></div>
+<p>ただし、この2か所だけでは「繰越」と「残日数」の訳し分けまでは分かりません。訳を相談するときは、「前年度から持ち越した日数」「その日までに使った分を引いた残り」と、欄ごとの意味を添えます。</p>
+<h2 id="c5">5．後任の方に、Bさんの通知だけを刷り直してもらう</h2>
+<p>8人分の通知がそろったところで、再発行の練習です。Bさんの繰越を2日から1日に訂正し、新規付与は12日のままとします。後任の方には、次の手順でBさんの分だけを刷り直してもらいます。</p>
+<ol>
+<li>訂正が承認されたことを確かめ、一覧でBさんの繰越が1日、新規付与が12日、合計が13日になっているかを見る。</li>
+<li>Bさんの通知をベトナム語で1通印刷する。表裏の言語を確かめ、ほかの3枠に氏名や日数が残っていないかを調べる。</li>
+<li>訂正前の14日の通知を配布用の束から外す。すでに本人に渡していた場合に備え、誰が連絡し、どう差し替えるかも決めておく。</li>
+</ol>
+<h3>どちらの通知にも「第3版」と書いてある</h3>
+<p>Bさんの通知には、訂正前も訂正後も「第3版」と印刷されています。変わったのは繰越日数だけで、通知のひな型は同じだからです。</p>
+<p>訂正後の一覧を見れば、正しい合計は13日だと分かります。ただ、手元の通知がどの承認記録に対応するかは、「第3版」という表示だけでは分かりません。</p>
+<p>通知と承認記録を1通ずつ照合できる受付番号がすでにあれば、それを使います。ここでは、発行や訂正を承認するたびに新しい番号を付ける方法を試します。用紙を切り分けても一人分ずつ番号が残るように、4枠それぞれに発行番号を印刷します。</p>
+<div class="construction-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Bさんの通知</th>
+<th>ひな型の版</th>
+<th>発行番号の例</th>
+<th>承認記録での扱い</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>訂正前の14日</td>
+<td>第3版</td>
+<td>041</td>
+<td>差し替え済み</td>
+</tr>
+<tr>
+<td>訂正後の13日</td>
+<td>第3版</td>
+<td>052</td>
+<td>有効</td>
+</tr>
+</tbody></table></div>
+<figure class="construction-figure construction-diagram"><a href="../img/general-affairs-dx-issue.svg" aria-label="図を拡大　Bさんの承認記録で有効な番号を確認し、古い通知を取り分けます。"><img src="../img/general-affairs-dx-issue.svg" width="900" height="420" loading="lazy" decoding="async" alt="Bさんの承認記録で有効な番号を確認し、古い通知を取り分けます。"></a><figcaption>Bさんの承認記録で有効な番号を確認し、古い通知を取り分けます。</figcaption></figure>
+<p>Bさんの承認記録で有効なのは052です。後任の方には、氏名と内訳も照らし合わせたうえで、041の通知を配布用の束から外してもらいます。</p>
+<h3>8人に配るのに、なぜ9通印刷したのか</h3>
+<p>最初に7通、Hさんの追加で1通、Bさんの訂正でもう1通。使った用紙は計6枚です。印刷した9通からBさんの古い通知を除くと、配るのは8通です。</p>
+<div class="construction-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>作業を終えた時点</th>
+<th align="right">印刷した通知の累計</th>
+<th align="right">無効にした通知の累計</th>
+<th align="right">有効な通知がある人数</th>
+<th align="right">保留中の人数</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>初回</td>
+<td align="right">7通</td>
+<td align="right">0通</td>
+<td align="right">7人分</td>
+<td align="right">1人</td>
+</tr>
+<tr>
+<td>Hさんを追加</td>
+<td align="right">8通</td>
+<td align="right">0通</td>
+<td align="right">8人分</td>
+<td align="right">0人</td>
+</tr>
+<tr>
+<td>Bさんを訂正</td>
+<td align="right">9通</td>
+<td align="right">1通</td>
+<td align="right">8人分</td>
+<td align="right">0人</td>
+</tr>
+</tbody></table></div>
+<p>たとえば、夜勤の方の通知を所属部署に預け、本人には翌日渡す場合、いつ「配布済み」と記録するでしょうか。部署に預けた時点か、本人に渡った時点か。担当者によって扱いが変わらないように決めておきます。配布状況の確認に日数が要らなければ、記録は氏名と配布状況だけで済みます。</p>
+<h3>翌年の引き継ぎで試すこと</h3>
+<p>翌年、初めて通知を発行する場面を想定し、後任の方に次の三つを試してもらいます。前任者には、すぐに答えを教えず、隣で見守ってもらいます。</p>
+<figure class="construction-figure"><img src="../img/general-affairs-dx-handover.webp" width="1200" height="675" loading="lazy" decoding="async" alt="後任の担当者が手元の通知とパソコンの記録を照合する様子"><figcaption>引き継ぎでは、後任の方が自分で有効な通知を選べるかを試します。（AI生成イメージ）</figcaption></figure>
+<ol>
+<li>連絡先を確かめる。裏面の電話番号だけが違う見本を2枚渡し、今年使う1枚を改訂記録から選んでもらいます。</li>
+<li>必要な用紙の枚数を数える。Hさんの希望言語がまだ分からない時点の一覧を使い、用紙が何枚必要か、誰の分を保留するかを書いてもらいます。</li>
+<li>Bさんの通知を選ぶ。今度は繰越を1日から2日に増やします。承認記録を見ながら、なぜ今回は13日の通知を外し、14日の通知を残すのかを説明してもらいます。</li>
+</ol>
+<p>前年のファイルを開いたまま印刷まで進んだら、手順書の冒頭に、今年使うひな型の保存場所と、各言語の確認状況を調べる方法を書き足します。</p>
+<p>承認記録を開くところで手が止まったら、私たちも一緒に画面を見ます。保存場所が分からないのか、ファイルは見つかっても開く権限がないのか。原因に合わせて手順書や閲覧権限を見直し、もう一度、後任の方に試してもらいます。</p>
+<p>別の練習問題が必要になったら、生成AIに「訂正で日数が増える例と減る例を、架空の数字で一つずつ作ってください」と頼めます。練習を始める前に、総務の方にも正しい日数を計算してもらいます。</p>
+<p>効果を比べるときは、人数と訂正内容をそろえ、従来の手順と新しい手順で、再発行にかかった時間と前任者に尋ねた回数を記録します。どれだけ早く印刷できても、古い通知が束に残るなら、仕分けの手順を見直します。</p>
+<h3>隣に積んだ通知は、配ってもいいのか</h3>
+<p>冒頭の通知は、繰越4日、新規付与10日で刷り直します。隣に積んだ分も、数字がどこで入れ替わったかが分かるまでは配布を止めます。</p>
+<p>その人の分だけを手直ししたときに、二つの欄を取り違えたと分かれば、刷り直すのは1通です。ひな型が参照する列を取り違えていたら、そのひな型で印刷した全員分を照合し直します。</p>
+<p>今回の研修で作ったのは、3言語の通知を印刷できるExcel帳票です。翌年の担当者に使い方を伝えるときは、印刷の手順に加えて、こんな判断も練習しておきたいと考えています。</p>
+<p><strong>「この束はまだ配れません」</strong></p>
+<p>後任の方がこう判断したら、次は数字が入れ替わった箇所を突き止め、総務責任者の確認を受けて配布を再開します。ここまでを総務の方と一緒に試すのが、私たちの考えるDX伴走支援です。</p>
+<blockquote>
+<p>「年に一度、外国語の案内を出すときだけ前任者に電話しています」</p>
+</blockquote>
+<p>ご相談は、こんな一文からで十分です。従業員の氏名や実際の付与日数は書かずに、普段どんなことでお困りかをお聞かせください。</p>
+<p class="cta"><a href="../inquiry/inquiry_top.html">総務の業務改善について相談する</a></p>
+<p>関連記事　<a href="../business/business_consult.html">SharpRiseの業務改善支援の流れ</a> ／ <a href="voice_y_hospital.html">石川県の医療機関で、職員の方が生成AIを使って業務ツールを作った研修事例</a></p>
+</div>
+<footer class="c-articleFooter">
+        <section class="c-socialShare" aria-labelledby="article-share-heading">
+          <p class="c-socialShare_title" id="article-share-heading">この記事をシェアする：</p>
+          <ul class="c-socialShare_list">
+            <li class="c-socialShare_item">
+              <a href="https://x.com/intent/tweet?url=https%3A%2F%2Fsharprise.jp%2Fnews%2Fgeneral-affairs-dx.html" id="share-twitter" target="_blank" rel="noopener noreferrer" class="c-socialShare_link c-socialShare_link--twitter">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path d="M22.46,6c-0.77,0.35-1.6,0.58-2.46,0.69c0.88-0.53,1.56-1.37,1.88-2.38c-0.83,0.5-1.75,0.85-2.72,1.05C18.37,4.5,17.26,4,16,4c-2.35,0-4.27,1.92-4.27,4.29c0,0.34,0.04,0.67,0.11,0.98C8.28,9.09,5.11,7.38,3,4.79c-0.37,0.63-0.58,1.37-0.58,2.15c0,1.49,0.75,2.81,1.91,3.56c-0.71,0-1.37-0.2-1.95-0.5c0,0.02,0,0.03,0,0.05c0,2.08,1.48,3.82,3.44,4.21c-0.36,0.1-0.74,0.15-1.13,0.15c-0.27,0-0.54-0.03-0.8-0.08c0.54,1.69,2.11,2.95,4,2.98c-1.46,1.16-3.31,1.84-5.33,1.84c-0.34,0-0.68-0.02-1.02-0.06C3.44,20.29,5.7,21,8.12,21C16,21,20.33,14.46,20.33,8.79c0-0.19,0-0.37-0.01-0.56C21.22,7.78,21.9,6.96,22.46,6z" fill="currentColor"></path></svg>
+                <span class="c-socialShare_text">X（Twitter）</span>
+              </a>
+            </li>
+            <li class="c-socialShare_item">
+              <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fsharprise.jp%2Fnews%2Fgeneral-affairs-dx.html" id="share-facebook" target="_blank" rel="noopener noreferrer" class="c-socialShare_link c-socialShare_link--facebook">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path d="M20.9,2H3.1C2.5,2,2,2.5,2,3.1v17.8C2,21.5,2.5,22,3.1,22h9.58v-7.75h-2.6v-3h2.6V9c0-2.57,1.57-3.97,3.87-3.97c1.1,0,2.04,0.08,2.32,0.12v2.68l-1.59,0c-1.25,0-1.48,0.59-1.48,1.46v1.91h2.97l-0.39,3h-2.58V22h5.05c0.6,0,1.1-0.5,1.1-1.1V3.1C22,2.5,21.5,2,20.9,2z" fill="currentColor"></path></svg>
+                <span class="c-socialShare_text">Facebook</span>
+              </a>
+            </li>
+            <li class="c-socialShare_item">
+              <a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fsharprise.jp%2Fnews%2Fgeneral-affairs-dx.html" id="share-line" target="_blank" rel="noopener noreferrer" class="c-socialShare_link c-socialShare_link--line">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path d="M19.11,17.205c-0.372,0-0.713-0.144-0.969-0.404c-0.256-0.26-0.4-0.607-0.4-0.979c0-0.371,0.145-0.718,0.4-0.979c0.257-0.26,0.597-0.404,0.969-0.404s0.713,0.144,0.97,0.404c0.255,0.26,0.399,0.608,0.399,0.979c0,0.372-0.144,0.719-0.399,0.979C19.823,17.061,19.482,17.205,19.11,17.205 M12,2C6.486,2,2,5.589,2,10c0,2.908,1.898,5.515,5.153,6.923c0.425,0.188,0.95,0.468,1.076,1.095c0.103,0.578,0.045,1.148-0.011,1.597c-0.068,0.502-0.355,1.958,1.724,1.064c2.082-0.894,11.158-6.56,12.576-11.096C21.896,5.588,17.411,2,12,2 M6.412,10.925c0-1.699,1.377-3.078,3.078-3.078s3.078,1.379,3.078,3.078s-1.377,3.077-3.078,3.077S6.412,12.624,6.412,10.925 M13.188,14.002c-0.371,0-0.713-0.144-0.969-0.404c-0.256-0.26-0.399-0.607-0.399-0.979c0-0.371,0.144-0.718,0.399-0.978c0.256-0.261,0.598-0.405,0.969-0.405c0.372,0,0.713,0.144,0.97,0.405c0.255,0.26,0.399,0.607,0.399,0.978c0,0.372-0.144,0.719-0.399,0.979C13.901,13.858,13.56,14.002,13.188,14.002 M16.132,13.428h-2.566c-0.173,0-0.313-0.141-0.313-0.316v-0.319c0-0.174,0.141-0.315,0.313-0.315h2.566c0.174,0,0.314,0.142,0.314,0.315v0.319C16.446,13.287,16.307,13.428,16.132,13.428 M8.454,13.568c-0.172,0-0.312-0.14-0.312-0.315v-0.319c0-0.074,0.025-0.142,0.067-0.2l1.962-2.785L8.483,7.522c-0.043-0.056-0.068-0.126-0.068-0.2V7.002c0-0.174,0.14-0.316,0.312-0.316h1.924c0.172,0,0.312,0.142,0.312,0.316v0.319c0,0.075-0.026,0.145-0.07,0.201l-1.411,1.813L10.87,11.23c0.044,0.057,0.07,0.125,0.07,0.201v0.319c0,0.175-0.141,0.315-0.312,0.315L8.454,13.568z" fill="currentColor"></path></svg>
+                <span class="c-socialShare_text">LINE</span>
+              </a>
+            </li>
+            <li class="c-socialShare_item">
+              <button type="button" id="bookmark-page" class="c-socialShare_link c-socialShare_link--bookmark">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                  <path d="M17,3H7C5.9,3,5,3.9,5,5v16l7-3l7,3V5C19,3.9,18.1,3,17,3z M17,18l-5-2.2L7,18V5h10V18z" fill="currentColor"></path>
+                </svg>
+                <span class="c-socialShare_text">ブックマーク</span>
+              </button>
+            </li>
+            <li class="c-socialShare_item">
+              <button type="button" id="copy-link" class="c-socialShare_link c-socialShare_link--copy">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                  <path d="M3.9,12c0-1.71,1.39-3.1,3.1-3.1h4V7H7c-2.76,0-5,2.24-5,5s2.24,5,5,5h4v-1.9H7C5.29,15.1,3.9,13.71,3.9,12z M8,13h8v-2H8V13z M17,7h-4v1.9h4c1.71,0,3.1,1.39,3.1,3.1s-1.39,3.1-3.1,3.1h-4V17h4c2.76,0,5-2.24,5-5S19.76,7,17,7z" fill="currentColor"></path>
+                </svg>
+                <span class="c-socialShare_text">リンクコピー</span>
+              </button>
+            </li>
+          </ul>
+          <p class="c-copy-feedback" id="copy-link-status" role="status"></p>
+        </section>
+        <p class="c-articleTags">タグから関連する章へ</p><nav class="leave-tags" aria-label="タグから関連する章へ"><a href="#c1">#総務DX</a><a href="#c2">#生成AI活用</a><a href="#c1">#DX伴走支援</a><a href="#c3">#Excelマクロ</a><a href="#c4">#多言語対応</a><a href="#c5">#再発行・引き継ぎ</a></nav>
+      </footer>
+    </article>
+
+    <aside class="sidebar right-sidebar construction-archive" aria-labelledby="construction-archive-heading">
+      <h2 id="construction-archive-heading">バックナンバー</h2>
+      <ul data-article-archive>
+        <li><a href="manufacturing-dx-ai.html">製造業のDX伴走支援｜生成AIでマクロを作り、作業日報はExcelで自動集計する</a><time datetime="2026-12-26">2026年12月26日</time></li>
+        <li><a href="food-dx-support.html">DX伴走支援で何を一緒に決めるのか｜食品卸の「明日20本送れますか」を追う</a><time datetime="2026-12-25">2026年12月25日</time></li>
+        <li><a href="construction-dx-consulting.html">建設業のDXコンサルティング事例｜勤怠・工数管理アプリの開発と請求書出力の設計</a><time datetime="2026-12-17">2026年12月17日</time></li>
+        <li><a href="gemini-notebook-case.html">税理士事務所のGemini Notebook導入支援事例｜所内の知識共有からセキュリティ設計まで</a><time datetime="2026-12-16">2026年12月16日</time></li>
+        <li><a href="generative-ai-pricing.html">ChatGPTの料金・利用上限が変わるとき、企業が確認したい3つのこと</a><time datetime="2026-12-09">2026年12月9日</time></li>
+        <li><a href="procurement-dx-case.html">購買業務の効率化事例｜現場ヒアリングから始めた購買管理システム開発</a><time datetime="2026-12-07">2026年12月7日</time></li>
+        <li><a href="voice_y_hospital.html">北陸・石川県の法人向けDX研修事例｜生成AIとExcelで業務改善</a><time datetime="2026-08-16">2026年8月16日</time></li>
+      </ul>
+      <a class="construction-archive-link" href="news.html">ニュース記事一覧を見る</a>
+    </aside>
+  </main>
+
+  <footer class="l-footer">
+    <div class="s-footContent">
+      <nav class="c-footSitemap" aria-label="フッターナビゲーション">
+        <p class="c-footLogo"><a href="../"><img src="../img/Logo2.png" alt="シャープライズのホーム"></a></p>
+        <section>
+          <h3>会社について</h3>
+          <ul>
+            <li><a href="../company/company.html">会社概要</a></li>
+            <li><a href="../business/business.html">事業内容</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>お問い合わせ</h3>
+          <ul>
+            <li><a href="../inquiry/inquiry_top.html">業務コンサルティング事業</a></li>
+            <li><a href="../inquiry/inquiry_iotskill.html">スキルアップ研修事業</a></li>
+            <li><a href="../inquiry/inquiry_iotsolution.html">自社開発事業</a></li>
+            <li><a href="../privacypolicy/privacypolicy.html">プライバシーポリシー</a></li>
+          </ul>
+        </section>
+      </nav>
+      <div class="c-footMeta"><p class="c-footMeta_copy"><small>&copy;2024 sharprise</small></p></div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

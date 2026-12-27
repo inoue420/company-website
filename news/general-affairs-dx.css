@@ -1,0 +1,21 @@
+.leave-tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.leave-tags a,.construction-case .leave-tags a{background:#e1f4ee;color:#005d52;padding:5px 13px;border-radius:24px;font:bold 15px/1.6 sans-serif;text-decoration:none}
+.leave-tags a:is(:hover,:focus-visible){background:#075951;color:white}
+.construction-diagram a{display:block;cursor:zoom-in}
+figure{margin:26px auto}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-size:.9em;color:#3a5666}
+h3[id],h2[id]{scroll-margin-top:100px}
+
+.construction-toc a{display:block;margin:.45em 0}
+.construction-case .c-articleContent p{margin-bottom:1.4em}
+.construction-case .c-articleTitle{text-wrap:balance}
+.construction-case .construction-title-subtitle{word-break:normal}
+.construction-case pre{max-width:100%;overflow:auto;background:#123649;color:white;padding:1em;font:15px/1.8 monospace;border-radius:8px;margin-bottom:2rem}
+.construction-case blockquote{background:#edf8f5;padding:1em;border-left:4px solid #007869;margin:1em 0}
+.construction-case .cta a{display:block;background:#00675c;color:white;text-align:center;padding:1em;border-radius:8px;font-weight:bold}
+@media(max-width:600px){.construction-case table:has(th:nth-child(4)){min-width:56rem}
+.construction-case .construction-table :is(th,td){padding:.7rem .5rem}
+.construction-case .construction-diagram{margin-inline:-1rem}
+}
+
