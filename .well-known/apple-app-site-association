@@ -5,7 +5,9 @@
         "appIDs": ["83427FXVCY.com.sharprise.smartbukatsu"],
         "components": [
           { "/": "/smartbukatsu/invite/" },
-          { "/": "/smartbukatsu/invite" }
+          { "/": "/smartbukatsu/invite" },
+          { "/": "/smartbukatsu/web-login/" },
+          { "/": "/smartbukatsu/web-login" }
         ]
       }
     ]
