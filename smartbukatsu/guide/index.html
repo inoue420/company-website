@@ -60,6 +60,7 @@
       <a href="#communication">03 全体連絡・公開範囲</a>
       <a href="#notifications">通知先・受信の確認</a>
       <a href="#video-create">04 動画を登録する</a>
+      <a href="#video-settings">動画の編集権限・リンク共有</a>
       <a href="#video-clip">タグを付けて切り抜く</a>
       <a href="#video-share">公開・切り抜き時間の調整</a>
       <a href="#video-watch">05 閲覧用プロジェクト</a>
@@ -67,8 +68,9 @@
       <a href="#tactics">06 戦術ノートを作る</a>
       <a href="#tactics-more">画像・行動タスク</a>
       <a href="#tactics-read">確認・質問・完了報告</a>
+      <a href="#video-question">動画で質問する</a>
       <a href="#faq">困ったときのQ＆A</a>
-      <a href="#faq-invitation-links">招待リンクで困ったとき</a>
+      <a href="#faq-invitation-links">招待リンク・動画で困ったとき</a>
       <a href="#workshop">講習用の練習課題</a>
       <a href="#glossary">用語・お問い合わせ</a>
     </nav>
@@ -115,9 +117,9 @@
           <h3>目次・必要なページを開く</h3>
           <table><tbody>
             <tr><td><a href="#members">01 招待・参加・権限</a>：p.3-8</td><td><a href="#calendar">02 スケジュール</a>：p.9-12</td></tr>
-            <tr><td><a href="#communication">03 全体連絡・通知</a>：p.13-16</td><td><a href="#video-create">04 動画登録・切り抜き</a>：p.17-22</td></tr>
-            <tr><td><a href="#video-watch">05 動画閲覧</a>：p.23-26</td><td><a href="#tactics">06 戦術ノート</a>：p.27-32</td></tr>
-            <tr><td><a href="#faq">困ったときのQ＆A</a>：p.33-37</td><td><a href="#workshop">講習の課題</a>：p.38 ／ <a href="#glossary">用語</a>：p.39</td></tr>
+            <tr><td><a href="#communication">03 全体連絡・通知</a>：p.13-16</td><td><a href="#video-create">04 動画登録・切り抜き</a>：p.17-23</td></tr>
+            <tr><td><a href="#video-watch">05 動画閲覧</a>：p.24-27</td><td><a href="#tactics">06 戦術ノート</a>：p.28-34</td></tr>
+            <tr><td><a href="#faq">困ったときのQ＆A</a>：p.35-39</td><td><a href="#workshop">講習の課題</a>：p.40 ／ <a href="#glossary">用語</a>：p.41</td></tr>
           </tbody></table>
         </div>
         <p class="sbg-next">次は <a href="#members">01 メンバーを招待して参加する</a></p>
@@ -126,6 +128,7 @@
       <section class="sbg-sheet" id="members" aria-labelledby="members-title">
         <p class="sbg-eyebrow">01 / MEMBERS</p><h2 id="members-title">メンバーを招待して参加する</h2><p class="sbg-no-print sbg-image-link"><a href="#screens-members">番号付きの実画面を見る</a></p>
         <div class="sbg-meta"><span>招待：監督・管理者・スタッフ</span><span>参加：招待された方全員</span></div>
+        <p>初めてチームを作る方は、招待を受けていない状態でログインし、チーム管理の「招待コードで参加」より上にある「監督としてチームを作成」から必要事項を入力して「作成する」を押します。</p>
         <h3>招待する方の操作</h3>
         <div class="sbg-route"><b>ホームの歯車</b><span>→</span><b>所属チーム情報・入部用コード</b><span>→</span><b>部員を招待（LINE・メールなど）</b></div>
         <ol class="sbg-steps">
@@ -263,10 +266,14 @@
         <ol class="sbg-steps">
           <li><strong class="sbg-step-title">管理者・スタッフの通知先を選び、保存します</strong><p>連絡タブの設定で「管理者・スタッフの通知先（複数選択可）」をONにします。共有範囲の「スタッフ」もONにし、「保存する」で確定します。新しいタブの場合は「作成する」を押します。</p></li>
           <li><strong class="sbg-step-title">参加者が自分の通知設定を確認します</strong><p>ホームの歯車→「プッシュ通知」→「通知設定を開く」へ進みます。全体の「プッシュ通知」、通知する項目の「チャンネルの新規投稿」、対象チームをONにします。端末の通知許可も確認します。</p></li>
-          <li><strong class="sbg-step-title">「全体連絡」を開いてテスト投稿します</strong><p>ホームでタブを選び、下の入力欄に本文を入力して「投稿」を押します。入力欄がない場合は、投稿できる役割か確認します。</p><div class="sbg-example"><strong>投稿例</strong><br>【導入テスト】明日の練習は16時からです。この連絡を開けるか確認をお願いします。</div></li>
+          <li><strong class="sbg-step-title">「全体連絡」を開いてテスト投稿します</strong><p>ホームでタブを選び、下の入力欄に本文を入力します。写真を添える場合は入力欄の左にある写真アイコンを押して画像を選び、内容を確認して「投稿」を押します。入力欄がない場合は、投稿できる役割か確認します。</p><div class="sbg-example"><strong>投稿例</strong><br>【導入テスト】明日の練習は16時からです。この連絡を開けるか確認をお願いします。</div></li>
           <li><strong class="sbg-step-title">投稿者以外の端末で確認します</strong><p>公開対象の部員・キャプテン・保護者と、通知先に選んだ管理側の人に確認してもらいます。投稿者本人には新規投稿の通知は届きません。ホーム上部のベルから通知センターも確認します。</p></li>
         </ol>
         <div class="sbg-callout"><strong>通知が来ない場合は、この順で確認します</strong><p>①正しいチーム・連絡タブか → ②公開対象か → ③管理側の人は通知先に選ばれているか → ④アプリの全体・項目別・チーム別設定 → ⑤端末の通知許可。</p></div>
+        <h3>掲示板の写真を投稿する前に</h3>
+        <p>オンラインで1投稿につき3枚まで添付できます。圧縮後の上限は1枚3MBです。投稿後の差し替えはできません。画像の保存期間は3カ月です。必要な原本は手元に残してください。</p>
+        <h3>通知をまとめて既読にする</h3>
+        <p>ホームのベルから「選択」を押し、未読の通知を選んで「選択した○件を既読」を押します。「すべて既読」→「既読にする」では、まだ読み込んでいない未読通知も対象になります。履歴は残ります。</p>
         <p class="sbg-small">通知設定をOFFにすると、該当する通知は通知センターと未読件数にも表示されません。履歴は保存され、ONに戻すと再表示されます。通知の受信可否だけで、投稿の公開範囲は変わりません。</p>
         <p class="sbg-next">次は <a href="#video-create">04 動画を登録する</a></p>
       </section>
@@ -285,16 +292,36 @@
           <li><strong class="sbg-step-title">「作成する」を押し、追加された動画を開きます</strong><p>一覧の「種類」「月」が閉じている場合は見出しを押して展開します。動画を開き、再生できることを確認します。</p></li>
         </ol>
         <div class="sbg-callout"><strong>ここまでの完了確認</strong><p>編集側の動画一覧に名前が表示され、元動画を再生できれば登録完了です。次に、その動画の中で「見返したい時点」をタグとして記録します。</p></div>
-        <p class="sbg-next">次は <a href="#video-clip">タグを付けて場面を切り抜く</a></p>
+        <p class="sbg-next">次は <a href="#video-settings">動画の編集権限とリンク共有</a> ／ <a href="#video-clip">タグを付けて場面を切り抜く</a></p>
       </section>
 
       <section class="sbg-sheet sbg-gallery-page" id="screens-video-create" aria-labelledby="screens-video-create-title"><p class="sbg-eyebrow">実画面 / ANDROID</p><h2 id="screens-video-create-title">元動画の登録</h2><p class="sbg-small">Android開発版・練習用データ（2026年10月22日撮影）。赤枠と番号は押す場所の目印です。番号は各画像内で対応します。画像を押すと拡大できます。</p><div class="sbg-shots"><figure class="sbg-shot"><a href="images/video-entry.svg" target="_blank" rel="noopener" aria-label="元動画を登録する入口を拡大"><img src="images/video-entry.svg" width="1080" height="950" alt="元動画を登録する入口。赤枠の番号は下の説明と対応します。" loading="lazy"></a><figcaption><strong>元動画を登録する入口</strong><ol><li>「動画編集（タグ付け）」を選びます。</li><li>「新規追加」で登録フォームを開きます。</li><li>登録済み動画を押すとタグ付け画面が開きます。</li></ol></figcaption></figure>
 <figure class="sbg-shot"><a href="images/video-add.svg" target="_blank" rel="noopener" aria-label="動画の登録フォームを拡大"><img src="images/video-add.svg" width="920" height="1840" alt="動画の登録フォーム。赤枠の番号は下の説明と対応します。" loading="lazy"></a><figcaption><strong>動画の登録フォーム</strong><ol><li>動画名を入力します。</li><li>試合・練習・その他から種類を選びます。</li><li>共有範囲と使用するタグリストを選びます。</li><li>参加者が再生できる元動画のURLを入力します。</li><li>「作成する」で登録します。</li></ol></figcaption></figure></div><p class="sbg-next"><a href="#video-create">この操作の説明へ戻る</a></p></section>
 
+      <section class="sbg-sheet" id="video-settings" aria-labelledby="video-settings-title">
+        <p class="sbg-eyebrow">04 / VIDEO SETTINGS</p><h2 id="video-settings-title">動画の編集権限とリンク共有</h2>
+        <div class="sbg-route"><b>動画</b><span>→</span><b>動画編集（タグ付け）</b><span>→</span><b>対象動画の歯車</b></div>
+        <h3>歯車から変更できること</h3>
+        <p>自分が閲覧できる動画のうち、編集できるものに歯車が表示されます。一般部員・保護者の個別権限は<a href="#permissions">部員リスト・権限・担当管理</a>で確認します。</p>
+        <ul>
+          <li><strong>監督・管理者・スタッフ・キャプテン</strong>は動画名とタグリストを変更できます。</li>
+          <li><strong>一般部員・保護者で「タグ編集」がON</strong>なら、他の人が登録した動画でも動画名とタグリストを変更できます。</li>
+          <li><strong>「動画追加」だけがON</strong>なら、自分が登録した動画の名前を変更できます。タグリストは変更できません。</li>
+        </ul>
+        <h3>元動画のリンクをコピーする・LINEで送る</h3>
+        <div class="sbg-meta"><span>監督・管理者・スタッフ</span></div>
+        <ol class="sbg-steps">
+          <li><strong class="sbg-step-title">チームの設定を保存します</strong><p>ホームの歯車から「動画設定」を開き、「動画リンクを表示」をONにして「動画リンクの表示設定を保存」を押します。</p></li>
+          <li><strong class="sbg-step-title">動画の歯車を開きます</strong><p>「動画編集（タグ付け）」に戻り、対象の動画の歯車を押します。「動画リンク」で「リンクをコピー」または「LINEで送る」を選びます。</p></li>
+        </ol>
+        <div class="sbg-callout"><strong>送信前に元動画の公開設定と送信先を確認してください</strong><p>元動画の公開設定によっては、チーム外の人も視聴できます。「動画リンクを表示」をOFFに戻しても、共有済みのリンクは無効になりません。</p></div>
+        <p class="sbg-next">次は <a href="#video-clip">タグを付けて場面を切り抜く</a></p>
+      </section>
+
       <section class="sbg-sheet" id="video-clip" aria-labelledby="video-clip-title">
         <p class="sbg-eyebrow">04 / RECORD A SCENE</p><h2 id="video-clip-title">タグを付けて場面を切り抜く</h2><p class="sbg-no-print sbg-image-link"><a href="#screens-video-clip">番号付きの実画面を見る</a></p>
         <div class="sbg-meta"><span>監督・管理者・スタッフ・キャプテン</span><span>一般部員・保護者は「タグ編集」の許可が必要</span></div>
-        <p>「タグ」は場面につける目印です。記録した時点の前後を指定して再生することで、見たいプレーだけを振り返れます。</p>
+        <p>「タグ」は場面につける目印です。記録した時点の前後を指定して再生することで、見たいプレーだけを振り返れます。動画編集画面を横向きの全画面にすると、YouTubeの映像は縦横比を保ったまま表示領域に収まります。</p>
         <div class="sbg-flow"><div><em>① 見る位置</em><strong>時点を決める</strong>例：動画の1分00秒。</div><div><em>② 前後の長さ</em><strong>前5秒・後3秒</strong>例：0分55秒〜1分03秒。</div><div><em>③ 検索の目印</em><strong>タグで記録</strong>例：その競技の技術名・判断。</div></div>
         <ol class="sbg-steps">
           <li><strong class="sbg-step-title">元動画を再生し、残したい場面で止めます</strong><p>プレーが起きた時点を基準にします。必要に応じて前後への移動で位置を調整します。</p></li>
@@ -363,6 +390,8 @@
         </ol>
         <div class="sbg-table-wrap"><table><caption>ORとANDの違い（タグ名は説明用の例です）</caption><thead><tr><th scope="col">条件</th><th scope="col">タグA・タグBを選んだとき</th></tr></thead><tbody><tr><th scope="row">OR（いずれか）</th><td>AまたはBのどちらかが付いた場面。広く探すときに使います。</td></tr><tr><th scope="row">AND（すべて）</th><td>同じ場面にAとBの両方が付いたもの。条件を絞るときに使います。</td></tr></tbody></table></div>
         <div class="sbg-callout"><strong>その場面を指導につなげたいとき</strong><p>戦術ノートを作成できる方は、「戦術ノート」を開いて場面を選択できます。動画閲覧側で「戦術ノート」を展開し、場面の左にチェックして「選択した○件でノートを作成」へ進む方法もあります。</p></div>
+        <h3>横向きの全画面で見ながらタグを直す</h3>
+        <p>「[&nbsp;&nbsp;]」を押すと横向きの全画面になり、リストが自動で隠れます。「◀ プレイリスト等」を押して一覧を表示し、編集できる場面のカードを長押しします。横向きのままタグや切り抜き時間を直し、「保存」を押します。</p>
         <p class="sbg-next">次は <a href="#tactics">06 戦術ノートを作る</a></p>
       </section>
 
@@ -422,14 +451,29 @@
         </ol>
         <div class="sbg-callout"><strong>「未確認」と「未完了」は意味が違います</strong><p>「未確認」は、自分に求められているノートの確認待ちです。「未完了／完了済み」は、ノート全体のタスク進捗です。ノートを確認しても、タスクを実施するまでは完了報告を行いません。</p></div>
         <p class="sbg-small">ノートの編集・削除は、監督・管理者または作成者が行えます。スタッフ・キャプテンでも、他の人が作成したノートを一律に編集できるわけではありません。</p>
-        <p class="sbg-next">困ったら <a href="#faq">Q＆A</a>、講習では <a href="#workshop">練習課題</a>を使えます。</p>
+        <p class="sbg-next">次は <a href="#video-question">動画で質問する</a>。困ったら <a href="#faq">Q＆A</a>、講習では <a href="#workshop">練習課題</a>を使えます。</p>
       </section>
 
       <section class="sbg-sheet sbg-gallery-page" id="screens-tactics-read" aria-labelledby="screens-tactics-read-title"><p class="sbg-eyebrow">実画面 / ANDROID</p><h2 id="screens-tactics-read-title">ノートの動画場面を確認する</h2><p class="sbg-small">Android開発版・練習用データ（2026年10月22日撮影）。赤枠と番号は押す場所の目印です。番号は各画像内で対応します。画像を押すと拡大できます。</p><div class="sbg-shots sbg-shots--single"><figure class="sbg-shot"><a href="images/note-play.svg" target="_blank" rel="noopener" aria-label="ノートに添付された場面を見るを拡大"><img src="images/note-play.svg" width="1080" height="1860" alt="ノートに添付された場面を見る。赤枠の番号は下の説明と対応します。" loading="lazy"></a><figcaption><strong>ノートに添付された場面を見る</strong><ol><li>場面カードを押して、コメントと動画を確認します。確認・質問・完了報告は本文の手順で別に登録します。</li></ol></figcaption></figure></div><p class="sbg-next"><a href="#tactics-read">この操作の説明へ戻る</a></p></section>
+      <section class="sbg-sheet" id="video-question" aria-labelledby="video-question-title">
+        <p class="sbg-eyebrow">06 / VIDEO QUESTIONS</p><h2 id="video-question-title">動画の場面を選んで先生に質問する</h2>
+        <div class="sbg-meta"><span>質問する人は一般部員・キャプテン</span><span>先生は監督・管理者</span></div>
+        <p>自分で選んだプレーについて、相手と二人でやり取りできます。届いたノートの内容について質問するときは、<a href="#tactics-read">ノートの確認・質問</a>を使います。</p>
+        <div class="sbg-route"><b>戦術ノート</b><span>→</span><b>動画で質問</b><span>→</span><b>先生に質問する</b></div>
+        <ol class="sbg-steps">
+          <li><strong class="sbg-step-title">先生を1人選びます</strong><p>相手の名前を確認します。この会話を読めるのは自分と相手だけです。</p></li>
+          <li><strong class="sbg-step-title">「動画閲覧から場面を選ぶ」を押します</strong><p>質問したい場面を1件以上選びます。場面コメントまたは全体コメントに質問を書き、宛先の名前が入った送信ボタンを押します。</p></li>
+          <li><strong class="sbg-step-title">場面を指定して返信します</strong><p>受け取った先生は「動画で質問」の「未返信」から会話を開けます。「この場面に返信」を押し、内容を入力して「返信を送る」を押します。</p></li>
+        </ol>
+        <div class="sbg-example"><strong>ボールを失った直後の場面で</strong><br>選手「ここは相手に寄せた方がよかったですか？」<br>先生「一度止めて、味方の位置を見てみよう。近くに味方がいるから、中央に戻ってパスコースを切ろう。」</div>
+        <h3>選手同士で話したいとき</h3>
+        <p>監督・管理者が設定の「戦術ノートの動画で質問」で「戦術ノートで選手同士のやり取りを許可」をONにすると、「選手に送る」から相手を1人選べます。OFFの間も過去の会話は読めます。先生への質問と返信は引き続き使えます。</p>
+      </section>
+
       <section class="sbg-sheet" id="faq" aria-labelledby="faq-title">
         <p class="sbg-eyebrow">Q&amp;A / ACCOUNT &amp; MEMBERS</p><h2 id="faq-title">困ったとき：参加・役割</h2>
         <p>質問を押すと回答を開けます。PDFでは回答をすべて掲載しています。</p>
-        <div class="sbg-search sbg-no-print" hidden><label for="faq-search">Q＆A全体を言葉で探す</label><input type="search" id="faq-search" placeholder="例：通知 来ない、タグ、保護者" autocomplete="off"><p class="sbg-small" id="faq-status" role="status" aria-live="polite">全36件の質問を表示しています。</p></div>
+        <div class="sbg-search sbg-no-print" hidden><label for="faq-search">Q＆A全体を言葉で探す</label><input type="search" id="faq-search" placeholder="例：通知 来ない、タグ、保護者" autocomplete="off"><p class="sbg-small" id="faq-status" role="status" aria-live="polite">全38件の質問を表示しています。</p></div>
         <details class="sbg-faq" id="faq-invite" data-keywords="招待 入れない 参加できない エラー リンク 自動入力"><summary>Q01 招待コードを入れても参加できません。</summary><div>自動入力された場合も、招待文と同じコードか確認します。大文字・小文字、前後の空白、別チームのコードではないかを確認し、手入力よりコピーを使います。参加の上限や通信エラーの案内が出ていれば、その内容も確認します。解決しない場合は管理者に現在の招待コードを確認してください。<a href="#members">招待・参加の手順へ</a></div></details>
         <details class="sbg-faq" id="faq-email" data-keywords="メール 来ない 届かない"><summary>Q02 確認メールが届きません。</summary><div>迷惑メールフォルダと登録したメールアドレスを確認し、アプリの「確認メールを再送」を試します。短時間に繰り返すと再送できない場合があるため、時間をおいて試してください。</div></details>
         <details class="sbg-faq" id="faq-verified"><summary>Q03 メールのリンクを開いたのに、確認画面のままです。</summary><div>アプリへ戻り「確認状態を再取得」を押します。メール内のリンクを開く操作と、アプリで確認状態を読み直す操作の両方が必要です。</div></details>
@@ -477,11 +521,13 @@
       </section>
 
       <section class="sbg-sheet" id="faq-invitation-links" aria-labelledby="faq-invitation-links-title">
-        <p class="sbg-eyebrow">Q&amp;A / INVITATION LINKS</p><h2 id="faq-invitation-links-title">困ったとき：招待リンク・引き継ぎ</h2>
+        <p class="sbg-eyebrow">Q&amp;A / INVITATION LINKS &amp; VIDEO</p><h2 id="faq-invitation-links-title">困ったとき：招待リンク・動画</h2>
         <details class="sbg-faq" id="faq-invite-browser" data-keywords="招待 リンク LINE メール ブラウザ 開けない 自動入力"><summary>Q33 招待リンクを押してもアプリが開かず、コードも入りません。</summary><div>②の参加専用ページで「アプリを開いて参加する」を押します。LINEなどのアプリ内で開けない場合は、メニューからSafari・Chromeなどの外部ブラウザで開き直します。ストアにアプリの更新があれば更新してください。それでも開けない場合は、招待文のコードをコピーします。初めての方は「新規登録」→「部員として参加」のコード欄へ、既存の方はログイン後にホーム上部のチーム名→「招待コードで参加」へ入力します。リンク先でコードが無効と出る場合は、管理者から招待文を送り直してもらいます。</div></details>
         <details class="sbg-faq" id="faq-invite-install" data-keywords="招待 iPhone Android App Store Google Play インストール 取得 引き継ぎ 再タップ"><summary>Q34 アプリを取得しましたが、招待コードが入力されていません。</summary><div>元のLINE・メールなどの招待文に戻り、②の参加リンクをもう一度押してください。iPhoneは取得後の再タップが必要です。AndroidもGoogle Play経由の引き継ぎが利用できない環境では、再タップまたはコードの手入力を使います。コードがすでに入っている場合は、そのまま登録・参加の操作へ進めます。</div></details>
         <details class="sbg-faq" id="faq-invite-cancel" data-keywords="招待 取り消す キャンセル 再起動 保存 所属チーム 一覧 作成 消えた"><summary>Q35 アプリを開き直しても招待が表示されます。取り消せますか。</summary><div>登録・参加を終えるまで招待は通常、端末に保持されます。別の操作へ戻る場合は「この招待を取り消す」を押してください。ログイン中は通常のホームやチーム管理へ戻れます。チーム管理を開くと、所属一覧・新規チーム作成が表示されます。取り消しても既存チームから退会することはありません。再開するときは、参加したいチームの招待リンクをもう一度開きます。端末への保存エラーが出た場合も、再起動後にリンクを開き直してください。</div></details>
         <details class="sbg-faq" id="faq-invite-share" data-keywords="招待 共有 コピー ボタン 押せない 無効 スタッフ 管理者"><summary>Q36 「部員を招待」が見つからない／押せません。</summary><div>招待できるのは監督・管理者・スタッフです。正しいチームの設定で「所属チーム情報・入部用コード」を開いてください。チーム名とコードの読み込み中は押せないため、通信状態を確認して待ちます。旧版では従来の「招待コードをコピー」を使えます。ストアに更新がある場合は更新してください。<a href="#members">招待する手順へ</a></div></details>
+        <details class="sbg-faq" id="faq-video-gear"><summary>Q37 動画の歯車があるのにリンクが見えません。</summary><div>リンクを表示できるのは監督・管理者・スタッフです。「動画設定」で表示をONにし、設定を保存してください。<a href="#video-settings">編集権限とリンク共有へ</a></div></details>
+        <details class="sbg-faq" id="faq-video-question"><summary>Q38 「選手に送る」が見つかりません。</summary><div>一般部員・キャプテンが使える機能です。選手同士のやり取りが許可されているか、監督・管理者に確認してください。<a href="#video-question">動画で質問する手順へ</a></div></details>
       </section>
 
       <section class="sbg-sheet" id="workshop" aria-labelledby="workshop-title">

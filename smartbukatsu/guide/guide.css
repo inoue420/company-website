@@ -156,6 +156,13 @@
   .sbg-cover .sbg-callout { margin-top: 8mm; }
   .sbg-body a { color: #14486c; }
   .sbg-sheet h2, .sbg-sheet h3 { break-after: avoid; }
+  #permissions .sbg-steps > li, #notifications .sbg-steps > li { padding-block: 1.6mm; }
+  #permissions .sbg-steps > li::before, #notifications .sbg-steps > li::before { top: 2mm; }
+  #permissions { zoom: 0.86; }
+  #permissions .sbg-callout p, #permissions .sbg-steps p, #permissions td { line-height: 1.5; }
+  #permissions th, #permissions td { padding-block: 1.5mm; }
+  #permissions .sbg-callout, #notifications .sbg-callout { margin: 2mm 0; padding-block: 2mm; }
+  #notifications h3 { margin-top: 3mm; }
   /* Keep the workshop instructions and closing note on the same printed page. */
   #workshop .sbg-callout { margin: 3mm 0; }
   #workshop .sbg-checks li { margin: 1mm 0; }
